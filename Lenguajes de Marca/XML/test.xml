@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?> <!--Se abre una unica vez-->
+<Persona>
+    <nombre>Nombre</nombre>
+    <apellido>Apellido</apellido>
+    <rangoEdad>mayor </rangoEdad>
+</Persona>
+<paises>
+    <pais continente="America" idioma="ingles"> <!-- Atributo -->
+        <nombre>EEUU</nombre>
+        <Poblacion>2500000</Poblacion>
+    </pais>
+    <pais continente="America" idioma="castellano"> <!-- Atributo -->
+        <nombre>Mexico</nombre>
+        <Poblacion>150000</Poblacion>
+    </pais>
+    <pais continente="Asia" idioma="japones"> <!-- Atributo -->
+        <nombre>Japon</nombre>
+        <Poblacion>190000</Poblacion>
+    </pais>
+</paises>

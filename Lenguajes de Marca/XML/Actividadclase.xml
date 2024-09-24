@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Escuela>
+    <Grados grado="DAM, DAW o SMR">
+        <Cursos> 1r o 2n anno</Cursos>
+        <asignaturas>Lenguaje de marcas, prog...</asignaturas>
+        <Evaluaciones>Fechas de examanes</Evaluaciones>
+        <Nota>nota?</Nota>
+    </Grados>
+    <Estudiante>
+        <Nombre>ieva</Nombre>
+        <OtrosDatos>correo, edad...</OtrosDatos>
+    </Estudiante>
+    <Profesor>
+        <Nombre>Nombre profe</Nombre>
+        <OtrosDatos>asignaturas, cursos</OtrosDatos>
+    </Profesor>
+</Escuela>
