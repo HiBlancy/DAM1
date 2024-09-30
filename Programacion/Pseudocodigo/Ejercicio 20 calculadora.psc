@@ -15,10 +15,10 @@ Funcion LeerOperacion(operacion)
 FinFuncion
 
 Funcion FuncionCorrecta(operacion)
-	Si operacion != 5
+	Si operacion = 5
 		Escribir  "Adios"			
 	SiNo
-		Si operacion < 5
+		Si operacion < 5 y operacion > 0
 			Calcular(operacion)
 		SiNo
 			Limpiar Pantalla
@@ -44,14 +44,26 @@ Funcion Calcular(operacion)
 		Caso 3:
 			resultado = num1 % num2
 		Caso 4:
-			Si num2 > 0
+			Si num2 > 0 Y num2 <= 4
 				resultado = num1 / num2
 			SiNo
-				Escribir "No se puede dividir entre 0 o negativo"
-				Escribir "Ingresa otro 2do numero" //?????????
-				Leer num2
+				Divison(num2)				
 			FinSi
 	FinSegun
 	
 	Escribir "El resultado es: ", resultado
 FinFuncion
+
+Funcion Divison(num2)
+	Escribir "Opcion no valida"
+	Escribir "Dame otro denominador"	
+	Leer num2
+	
+	Si num2 > 0 Y num2 <= 4
+		resultado = num1 / num2
+	SiNo
+		Divison(num2)				
+	FinSi
+	
+FinFuncion
+	
