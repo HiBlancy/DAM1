@@ -4,7 +4,7 @@
     <apellido>Apellido</apellido>
     <rangoEdad>mayor </rangoEdad>
 </Persona>
-<paises>
+<Paises>
     <pais continente="America" idioma="ingles"> <!-- Atributo -->
         <nombre>EEUU</nombre>
         <Poblacion>2500000</Poblacion>
@@ -17,4 +17,4 @@
         <nombre>Japon</nombre>
         <Poblacion>190000</Poblacion>
     </pais>
-</paises>
+</Paises>
