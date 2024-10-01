@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Frutas>
+    <Fruta>
+        <Nombre>Cereza</Nombre>
+    </Fruta>
+    <Fruta>
+        <Nombre>Naranja </Nombre>
+    </Fruta>
+
+</Frutas>
+
+
+
+<!-- < frutas >
+< fruta >
+< nombre >cereza< nombre \>
+< fruta \>
+< fruta >
+< nombre >naranja< nombre \>
+< fruta \>
+< frutas \> -->

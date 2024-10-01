@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Escribir un documento XML bien formado que guarde información de dos equipos
+de fútbol (nombre, ciudad y entrenador) con dos jugadores (nombre, posición y
+nacionalidad) cada uno. La posición (portero, defensa, medio, delantero) deberá
+representarse mediante un atributo del jugador. Utilizar datos reales para los equipos
+y jugadores. No obstante, no deberá indicarse el nombre del entrenador.-->
+
+<EquiposDeFutbol>
+    <Equipo>
+        <Nombre>Girona</Nombre>
+        <Ciudad>Girona</Ciudad>
+        <Entrenador></Entrenador>
+        <Jugadores posicion = "defensa central">
+            <Nombre>Ladislav Krejčí</Nombre>
+            <Nacionalidad>Republica Checa</Nacionalidad>
+        </Jugadores>
+        <Jugadores posicion = "delantero">
+            <Nombre>Viktor Tsygankov</Nombre>
+            <Nacionalidad>Ucraniano</Nacionalidad>
+        </Jugadores>
+    </Equipo>
+    <Equipo>
+        <Nombre>Osasuna</Nombre>
+        <Ciudad>Pamplona</Ciudad>
+        <Entrenador></Entrenador>
+        <Jugadores posicion = "defensa">
+            <Nombre>Enzo Boyomo</Nombre>
+            <Nacionalidad>Camerún</Nacionalidad>
+        </Jugadores>
+        <Jugadores posicion = "central">
+            <Nombre>Iker Muñoz</Nombre>
+            <Nacionalidad>España</Nacionalidad>
+        </Jugadores>
+    </Equipo>
+
+</EquiposDeFutbol>
