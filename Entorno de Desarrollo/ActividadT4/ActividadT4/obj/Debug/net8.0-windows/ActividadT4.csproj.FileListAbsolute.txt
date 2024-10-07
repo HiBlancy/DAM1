@@ -1,0 +1,17 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\bin\Debug\net8.0-windows\ActividadT4.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\bin\Debug\net8.0-windows\ActividadT4.deps.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\bin\Debug\net8.0-windows\ActividadT4.runtimeconfig.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\bin\Debug\net8.0-windows\ActividadT4.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\bin\Debug\net8.0-windows\ActividadT4.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.Form1.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.AssemblyInfoInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.AssemblyInfo.cs
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.sourcelink.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\refint\ActividadT4.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ActividadT4.genruntimeconfig.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\ActividadT4\ActividadT4\obj\Debug\net8.0-windows\ref\ActividadT4.dll
