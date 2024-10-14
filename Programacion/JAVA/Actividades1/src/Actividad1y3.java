@@ -1,0 +1,11 @@
+import java.util.Scanner;
+
+public class Actividad1y3 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Como te llamas?");
+        String nombre = sc.nextLine();
+        System.out.println("tu nombre es: " + nombre);
+    }
+}
