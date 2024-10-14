@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="file.css" type="text/css"?>
+<!DOCTYPE Escuela[
+    <!ELEMENT Escuela (Grado+, Estudiante+, Profesor+)>
+    <!ELEMENT Grado (NombreGrado, Curso)>
+    <!ELEMENT NombreGrado (DAM | DAW | SMR)*>
+    <!ELEMENT Curso (#PCDATA)>
+
+    <!ELEMENT Estudiante (NombreEstudiante, DtsDemograficosAlumnos)>
+    <!ELEMENT NombreEstudiante (#PCDATA)>
+    <!ELEMENT DtsDemograficosAlumnos (#PCDATA)>
+    <!ATTLIST DtsDemograficosAlumnos Curso CDATA #REQUIRED>
+    <!ATTLIST DtsDemograficosAlumnos Grado CDATA #REQUIRED>
+
+    <!ELEMENT Profesor (NombreProfesor, DtsDemograficosProfes, AnnosExperiencia, Salario)>
+    <!ATTLIST Profesor Asignatura CDATA #REQUIRED>
+    <!ELEMENT NombreProfesor (#PCDATA)>
+    <!ELEMENT DtsDemograficosProfes (#PCDATA)>
+    <!ELEMENT AnnosExperiencia (#PCDATA)>
+    <!ELEMENT Salario (#PCDATA)>
+]>
+
+
+<Escuela>
+    <Grado>
+        <NombreGrado>
+
+        </NombreGrado>
+        <Curso>
+
+        </Curso>
+
+    </Grado>
+    <Estudiante>
+        <NombreEstudiante>
+
+        </NombreEstudiante>
+        <DtsDemograficosAlumnos Curso = "" Grado = "">
+
+        </DtsDemograficosAlumnos>
+
+    </Estudiante>
+    <Profesor Asignatura = "">
+        <NombreProfesor>
+
+        </NombreProfesor>
+        <DtsDemograficosProfes>
+
+        </DtsDemograficosProfes>
+        <AnnosExperiencia>
+
+        </AnnosExperiencia>
+        <Salario>
+
+        </Salario>
+
+    </Profesor>
+</Escuela>
