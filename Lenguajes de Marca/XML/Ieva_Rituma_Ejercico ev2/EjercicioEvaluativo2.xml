@@ -1,58 +1,259 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet href="file.css" type="text/css"?>
-<!DOCTYPE Escuela[
-    <!ELEMENT Escuela (Grado+, Estudiante+, Profesor+)>
-    <!ELEMENT Grado (NombreGrado, Curso)>
-    <!ELEMENT NombreGrado (DAM | DAW | SMR)*>
-    <!ELEMENT Curso (#PCDATA)>
+<!DOCTYPE Escuela [
+    <!ELEMENT Escuela (Grados, Estudiantes, Profesores)>
 
-    <!ELEMENT Estudiante (NombreEstudiante, DtsDemograficosAlumnos)>
+    <!ELEMENT Grados (Grado+)>
+    <!ELEMENT Grado (NombreGrado, Curso, Asignaturas+)>
+    <!ELEMENT NombreGrado (#PCDATA)>
+    <!ELEMENT Curso (#PCDATA)>
+    <!ELEMENT Asignaturas (NombreAsignatura, Evaluaciones)>
+    <!ELEMENT NombreAsignatura (#PCDATA)>
+    <!ELEMENT Evaluaciones (Evaluacion1?, Evaluacion2?, Evaluacion3?)>
+    <!ELEMENT Evaluacion1 (Dia?, Mes?, Anno?)>
+    <!ELEMENT Evaluacion2 (Dia?, Mes?, Anno?)>
+    <!ELEMENT Evaluacion3 (Dia?, Mes?, Anno?)>
+    <!ELEMENT Dia (#PCDATA)>
+    <!ELEMENT Mes (#PCDATA)>
+    <!ELEMENT Anno (#PCDATA)>
+
+    <!ELEMENT Estudiantes (Estudiante+)>
+    <!ELEMENT Estudiante (NombreEstudiante, DtsDemograficosAlumnos, Notas)>
     <!ELEMENT NombreEstudiante (#PCDATA)>
-    <!ELEMENT DtsDemograficosAlumnos (#PCDATA)>
+    <!ELEMENT DtsDemograficosAlumnos (EdadA, GeneroA)>
     <!ATTLIST DtsDemograficosAlumnos Curso CDATA #REQUIRED>
     <!ATTLIST DtsDemograficosAlumnos Grado CDATA #REQUIRED>
+    <!ELEMENT EdadA (#PCDATA)>
+    <!ELEMENT GeneroA (#PCDATA)>
+    <!ELEMENT Notas (Evaluacion1Nota?, Evaluacion2Nota?, Evaluacion3Nota?)>
+    <!ELEMENT Evaluacion1Nota (Asignatura+, Nota)>
+    <!ELEMENT Evaluacion2Nota (Asignatura+, Nota)>
+    <!ELEMENT Evaluacion3Nota (Asignatura+, Nota)>
+    <!ELEMENT Asignatura (#PCDATA)>
+    <!ELEMENT Nota (#PCDATA)>
 
+    <!ELEMENT Profesores (Profesor+)>
     <!ELEMENT Profesor (NombreProfesor, DtsDemograficosProfes, AnnosExperiencia, Salario)>
     <!ATTLIST Profesor Asignatura CDATA #REQUIRED>
     <!ELEMENT NombreProfesor (#PCDATA)>
-    <!ELEMENT DtsDemograficosProfes (#PCDATA)>
+    <!ELEMENT DtsDemograficosProfes (EdadP, GeneroP)>
+    <!ELEMENT EdadP (#PCDATA)>
+    <!ELEMENT GeneroP (#PCDATA)>
     <!ELEMENT AnnosExperiencia (#PCDATA)>
     <!ELEMENT Salario (#PCDATA)>
 ]>
 
 
 <Escuela>
-    <Grado>
-        <NombreGrado>
+    <Grados>
+        <Grado>
+            <NombreGrado> DAM </NombreGrado>
+            <Curso> 1r </Curso>
+            <Asignaturas>
+                <NombreAsignatura> Lenguajes de Marca </NombreAsignatura>
+                <Evaluaciones>
+                    <Evaluacion1>
+                        <Dia>12</Dia>
+                        <Mes>Noviembre</Mes>
+                        <Anno>2024</Anno>
+                    </Evaluacion1>
+                    <Evaluacion2>
+                        <Dia>23</Dia>
+                        <Mes>Enero</Mes>
+                        <Anno>2025</Anno>
+                    </Evaluacion2>
+                    <Evaluacion3>
+                        <Dia>8</Dia>
+                        <Mes>Marzo</Mes>
+                        <Anno>2025</Anno>
+                    </Evaluacion3>
+                </Evaluaciones>
+            </Asignaturas>
+        </Grado>
 
-        </NombreGrado>
-        <Curso>
+        <Grado>
+            <NombreGrado> DAM </NombreGrado>
+            <Curso> 2n </Curso>
+            <Asignaturas>
+                <NombreAsignatura> Programacion </NombreAsignatura>
+                <Evaluaciones>
+                    <Evaluacion1>
+                        <Dia>13</Dia>
+                        <Mes>Noviembre</Mes>
+                        <Anno>2024</Anno>
+                    </Evaluacion1>
+                    <Evaluacion2>
+                        <Dia>24</Dia>
+                        <Mes>Enero</Mes>
+                        <Anno>2025</Anno>
+                    </Evaluacion2>
+                    <Evaluacion3>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion3>
+                </Evaluaciones>
+            </Asignaturas>
+        </Grado>
 
-        </Curso>
+        <Grado>
+            <NombreGrado> DAW </NombreGrado>
+            <Curso> 1r </Curso>
+            <Asignaturas>
+                <NombreAsignatura> Bases de datos </NombreAsignatura>
+                <Evaluaciones>
+                    <Evaluacion1>
+                        <Dia>11</Dia>
+                        <Mes>Noviembre</Mes>
+                        <Anno>2024</Anno>
+                    </Evaluacion1>
+                    <Evaluacion2>
+                        <Dia>22</Dia>
+                        <Mes>Enero</Mes>
+                        <Anno>2025</Anno>
+                    </Evaluacion2>
+                    <Evaluacion3>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion3>
+                </Evaluaciones>
+            </Asignaturas>
+        </Grado>
 
-    </Grado>
-    <Estudiante>
-        <NombreEstudiante>
+        <Grado>
+            <NombreGrado> DAW </NombreGrado>
+            <Curso> 2N </Curso>
+            <Asignaturas>
+                <NombreAsignatura> Lenguajes de Marca </NombreAsignatura>
+                <Evaluaciones>
+                    <Evaluacion1>
+                        <Dia>15</Dia>
+                        <Mes>Noviembre</Mes>
+                        <Anno>2024</Anno>
+                    </Evaluacion1>
+                    <Evaluacion2>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion2>
+                    <Evaluacion3>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion3>
+                </Evaluaciones>
+            </Asignaturas>
+        </Grado>
 
-        </NombreEstudiante>
-        <DtsDemograficosAlumnos Curso = "" Grado = "">
+        <Grado>
+            <NombreGrado> SMR </NombreGrado>
+            <Curso> 1r </Curso>
+            <Asignaturas>
+                <NombreAsignatura> Sistemas informaticos </NombreAsignatura>
+                <Evaluaciones>
+                    <Evaluacion1>
+                        <Dia>12</Dia>
+                        <Mes>Noviembre</Mes>
+                        <Anno>2024</Anno>
+                    </Evaluacion1>
+                    <Evaluacion2>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion2>
+                    <Evaluacion3>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion3>
+                </Evaluaciones>
+            </Asignaturas>
+        </Grado>
 
-        </DtsDemograficosAlumnos>
+        <Grado>
+            <NombreGrado> SMR </NombreGrado>
+            <Curso> 2n </Curso>
+            <Asignaturas>
+                <NombreAsignatura> Ingles </NombreAsignatura>
+                <Evaluaciones>
+                    <Evaluacion1>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion1>
+                    <Evaluacion2>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion2>
+                    <Evaluacion3>
+                        <Dia></Dia>
+                        <Mes></Mes>
+                        <Anno></Anno>
+                    </Evaluacion3>
+                </Evaluaciones>
+            </Asignaturas>
+        </Grado>
+    </Grados>
 
-    </Estudiante>
-    <Profesor Asignatura = "">
-        <NombreProfesor>
+    <Estudiantes>
+        <Estudiante>
+            <NombreEstudiante> Ieva </NombreEstudiante>
+            <DtsDemograficosAlumnos Curso="1r" Grado="DAM">
+                <EdadA> 23 </EdadA>
+                <GeneroA> Femenino </GeneroA>
+            </DtsDemograficosAlumnos>
+            <Notas>
+                <Evaluacion1Nota>
+                    <Asignatura>Lenguaje de Marcas</Asignatura>
+                    <Nota>10</Nota>
+                </Evaluacion1Nota>
+                <Evaluacion2Nota>
+                    <Asignatura>Ingles</Asignatura>
+                    <Nota>9</Nota>
+                </Evaluacion2Nota>
+            </Notas>
+        </Estudiante>
 
-        </NombreProfesor>
-        <DtsDemograficosProfes>
+        <Estudiante>
+            <NombreEstudiante> Jose </NombreEstudiante>
+            <DtsDemograficosAlumnos Curso="2n" Grado="SMR">
+                <EdadA> 25 </EdadA>
+                <GeneroA> Masculino </GeneroA>
+            </DtsDemograficosAlumnos>
+            <Notas>
+                <Evaluacion1Nota>
+                    <Asignatura>Programacion</Asignatura>
+                    <Nota>8</Nota>
+                </Evaluacion1Nota>
+                <Evaluacion2Nota>
+                    <Asignatura>Lenguaje de Marcas</Asignatura>
+                    <Nota>10</Nota>
+                </Evaluacion2Nota>
+            </Notas>
+        </Estudiante>
+    </Estudiantes>
 
-        </DtsDemograficosProfes>
-        <AnnosExperiencia>
+    <Profesores>
+        <Profesor Asignatura="Lenguaje de Marcas">
+            <NombreProfesor>Bertha</NombreProfesor>
+            <DtsDemograficosProfes>
+                <EdadP> 29 </EdadP>
+                <GeneroP> Femenino </GeneroP>
+            </DtsDemograficosProfes>
+            <AnnosExperiencia> 7 </AnnosExperiencia>
+            <Salario> 2500 </Salario>
+        </Profesor>
 
-        </AnnosExperiencia>
-        <Salario>
-
-        </Salario>
-
-    </Profesor>
+        <Profesor Asignatura="Ingles">
+            <NombreProfesor>Anna</NombreProfesor>
+            <DtsDemograficosProfes>
+                <EdadP> 29 </EdadP>
+                <GeneroP> Femenino </GeneroP>
+            </DtsDemograficosProfes>
+            <AnnosExperiencia> 5 </AnnosExperiencia>
+            <Salario> 2300 </Salario>
+        </Profesor>
+    </Profesores>
 </Escuela>
