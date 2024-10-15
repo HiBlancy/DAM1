@@ -1,3 +1,4 @@
+
 body{
     background-color: #BCD09F; 
     color: black; 
@@ -8,4 +9,16 @@ h1{
 }
 em{
     color: #c2842c;
+}
+
+.comida_sana{
+    background-color: darkblue;
+}
+.comida_sana h1, h2, h3, h4, h5, h6{
+    color:yellow;
+    font-family: 'Courier New', Courier, monospace;
+}
+.comida_sana em{
+    color: rgb(0, 24, 45);
+    background-color: lightblue;
 }
