@@ -4,7 +4,7 @@ public class Actividad1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Dime un dia de la semana");
-        String diaDeSemana = sc.nextLine();
+        String diaDeSemana = sc.nextLine(); //al ser nextLine no hace falta limpiar el buffer
 
         switch (diaDeSemana) {
             case "lunes":
@@ -23,7 +23,7 @@ public class Actividad1 {
                 System.out.println("Ese dia toca: Ingles");
                 break;
             default:
-                System.out.println("Ese dia no toca clase");
+                System.out.println("Ese dia no toca clase / Opcion invalida");
                 break;
         }
     }
