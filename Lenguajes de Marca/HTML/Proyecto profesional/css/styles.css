@@ -1,0 +1,78 @@
+body{
+    background-color: rgb(89, 37, 92);
+    color: rgb(63, 3, 66);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: rgb(109, 55, 112);
+}
+
+p{
+    text-align: center;
+}
+
+a{
+    color:rgb(101, 27, 27)
+}
+h1{
+    font-size: 1.5em;
+}
+.divBody{
+    background-color: rgb(118, 54, 102);
+    padding: 20px;
+    border-radius: 1em;
+    text-align: center;
+}
+
+.encabezado{
+    background-color: rgb(194, 156, 203);  
+    border-radius: 1em;
+    padding: 0.5rem;
+}
+
+.menuDiv{
+    text-align: right ;
+}
+
+.infoCuadros{
+    background-color: rgb(194, 156, 203);
+    padding: 20px;
+    border-radius: 1em;
+    margin-bottom: 1%;
+}
+
+.infoCuadros li{
+    padding-right: 40px;
+    list-style: none;
+    font-size: 1.2em;
+}
+
+.infoCuadros p{
+    margin: 20px;
+    padding: 20px;
+}
+
+.userInfo{
+    background-color: rgb(133, 67, 108);
+    padding: 20px;
+    border-radius: 1em;
+}
+
+.userInformacion{
+    background-color: rgb(194, 156, 203); 
+    padding: 20px;
+    margin: 20px;
+    border-radius: 1em;
+}
+
+.linksDiv{
+    background-color: rgb(194, 156, 203);  
+    border-radius: 1em;
+}
+
+.linksDiv li{
+    padding-right: 40px;
+    list-style: none;
+    font-size: 1.2em;
+}
