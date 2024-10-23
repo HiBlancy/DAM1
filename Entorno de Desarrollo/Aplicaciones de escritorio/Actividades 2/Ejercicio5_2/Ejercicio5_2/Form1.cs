@@ -9,17 +9,17 @@ namespace Ejercicio5_2
 
         private void btn1_Click(object sender, EventArgs e)
         {
-            lbl1.ResetText("Boton 1");
+            lbl1.Text = "button 1";
         }
 
         private void btn2_Click(object sender, EventArgs e)
         {
-
+            lbl1.Text = "button 2";
         }
 
         private void btn3_Click(object sender, EventArgs e)
         {
-
+            lbl1.Text = "button 3";
         }
     }
 }

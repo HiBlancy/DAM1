@@ -1,0 +1,17 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\bin\Debug\net8.0-windows\Ejercicio5_3.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\bin\Debug\net8.0-windows\Ejercicio5_3.deps.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\bin\Debug\net8.0-windows\Ejercicio5_3.runtimeconfig.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\bin\Debug\net8.0-windows\Ejercicio5_3.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\bin\Debug\net8.0-windows\Ejercicio5_3.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.Form1.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.AssemblyInfoInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.AssemblyInfo.cs
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.sourcelink.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\refint\Ejercicio5_3.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\Ejercicio5_3.genruntimeconfig.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio5_3\Ejercicio5_3\obj\Debug\net8.0-windows\ref\Ejercicio5_3.dll
