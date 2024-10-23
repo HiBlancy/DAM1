@@ -69,8 +69,9 @@
             lbl1.AutoSize = true;
             lbl1.Location = new Point(374, 353);
             lbl1.Name = "lbl1";
-            lbl1.Size = new Size(0, 25);
+            lbl1.Size = new Size(90, 25);
             lbl1.TabIndex = 3;
+            lbl1.Text = "Resultado";
             // 
             // Form1
             // 
