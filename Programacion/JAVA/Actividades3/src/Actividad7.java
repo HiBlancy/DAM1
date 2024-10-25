@@ -2,6 +2,12 @@ import java.util.Scanner;
 
 public class Actividad7 {
     public static void main(String[] args) {
+        int seleccionOperacion = pedirNum();
+
+        opcionACaluclar(seleccionOperacion);
+    }
+
+    public static int pedirNum (){
         Scanner sc = new Scanner(System.in);
         System.out.println("Elige una opcion");
         System.out.println("1. Circunferencia");
@@ -12,8 +18,11 @@ public class Actividad7 {
         int seleccion = sc.nextInt();
         sc.nextLine();
 
-        do {
-            switch (seleccion){
+        return seleccion;
+    }
+
+    public static void opcionACaluclar(int num){
+        switch (num){
                 case 1:
                     double radioCircunferencia = pideRadio();
                     System.out.println(circunferencia(radioCircunferencia));
@@ -38,8 +47,6 @@ public class Actividad7 {
                 default:
                     System.out.println("Opcion no valida");
             }
-
-        }while (seleccion != 5);
     }
     public static double pideRadio() {
         Scanner sc = new Scanner(System.in);
@@ -58,5 +65,4 @@ public class Actividad7 {
     public static double volumen(double radio) {
         return (4.0 / 3.0) * Math.PI * Math.pow(radio, 3);
     }
-
 }
