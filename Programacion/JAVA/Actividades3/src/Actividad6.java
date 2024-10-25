@@ -1,13 +1,11 @@
-import java.util.Scanner;
-
 public class Actividad6 {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Dame un num y te doy su tabla");
-        int num = sc.nextInt();
-        sc.nextLine();
+        for(int i = 0; i<= 10; i++){
+            tablasMultiplicar(i);
+        }
+    }
 
-        System.out.println("Tabla de: " + num);
+    private static void tablasMultiplicar (int num){
         for (int i = 1; i <= 10; i++){
             System.out.println(i + " * " + num + " = " + i * num);
         }
