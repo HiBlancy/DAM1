@@ -18,7 +18,7 @@ public class Actividad9 {
             System.out.println("Resultado: " + resultado);
 
         } catch (InputMismatchException e) {
-            System.out.println("Uno o ambos valores introducidos no son enteros");
+            System.out.println("Uno o ambos valores no son enteros");
         } catch (ArithmeticException e) {
             System.out.println("No se puede dividir entre cero");
         }
