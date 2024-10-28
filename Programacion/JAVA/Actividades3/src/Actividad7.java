@@ -4,25 +4,8 @@ public class Actividad7 {
     public static void main(String[] args) {
         int seleccionOperacion = pedirNum();
 
-        opcionACaluclar(seleccionOperacion);
-    }
-
-    public static int pedirNum (){
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Elige una opcion");
-        System.out.println("1. Circunferencia");
-        System.out.println("2. Área");
-        System.out.println("3. Volumen");
-        System.out.println("4. Todas");
-        System.out.println("5. Salir");
-        int seleccion = sc.nextInt();
-        sc.nextLine();
-
-        return seleccion;
-    }
-
-    public static void opcionACaluclar(int num){
-        switch (num){
+        do{
+            switch (seleccionOperacion){
                 case 1:
                     double radioCircunferencia = pideRadio();
                     System.out.println(circunferencia(radioCircunferencia));
@@ -47,11 +30,30 @@ public class Actividad7 {
                 default:
                     System.out.println("Opcion no valida");
             }
+
+        }while(seleccionOperacion != 5);
     }
+
+    public static int pedirNum (){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Elige una opcion");
+        System.out.println("1. Circunferencia");
+        System.out.println("2. Área");
+        System.out.println("3. Volumen");
+        System.out.println("4. Todas");
+        System.out.println("5. Salir");
+        int seleccion = sc.nextInt();
+        sc.nextLine();
+
+        return seleccion;
+    }
+
     public static double pideRadio() {
         Scanner sc = new Scanner(System.in);
         System.out.print("Introduce el radio: ");
-        return sc.nextDouble();
+        double radio = sc.nextDouble();
+        sc.nextLine();
+        return radio;
     }
 
     public static double circunferencia(double radio) {

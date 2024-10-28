@@ -68,15 +68,15 @@ namespace Ejercicio9_3
                 case "btnBorrar":
                     txtMath.Text = ""; // Limpiar pantalla
                     total = 0; // Restablecer total a cero
-                    operacion = ""; // Limpiar operación actual
+                    operacion = ""; // Limpiar operacion actual
                     break;
 
                 case "btnMultiplicacion":
                     if (int.TryParse(txtMath.Text, out int numeroMultiplicacion))
                     {
                         total = (total == 0) ? numeroMultiplicacion : total * numeroMultiplicacion; // Multiplicar al total
-                        txtMath.Text = ""; // Limpiar pantalla para el siguiente número
-                        operacion = "*"; // Guardar la operación
+                        txtMath.Text = ""; // Limpiar pantalla para el siguiente num
+                        operacion = "*"; // Guardar la operacion
                     }
                     break;
 
@@ -84,8 +84,8 @@ namespace Ejercicio9_3
                     if (int.TryParse(txtMath.Text, out int numeroDivision) && numeroDivision != 0)
                     {
                         total = (total == 0) ? numeroDivision : total / numeroDivision; // Dividir el total
-                        txtMath.Text = ""; // Limpiar pantalla para el siguiente número
-                        operacion = "/"; // Guardar la operación
+                        txtMath.Text = ""; // Limpiar pantalla para el siguiente num
+                        operacion = "/"; // Guardar la operacion
                     }
                     else if (numeroDivision == 0)
                     {

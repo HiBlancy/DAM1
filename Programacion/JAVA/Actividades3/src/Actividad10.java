@@ -1,27 +1,42 @@
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class Actividad10 {
     public static void main(String[] args) {
-        boolean preguntarNums = true;
         Scanner sc = new Scanner(System.in);
 
-        do{
-            System.out.println("Dame valores");
-        } while (preguntarNums);
+        while (true) {
+            try {
+                System.out.print("Dame un numero");
+                int num = sc.nextInt();
+
+                if (num >= 0) {
+                    imprimePositivo(num);
+                } else {
+                    imprimeNegativo(num);
+                }
+
+                break; //terminar el bucle si no hay errores
+            } catch (InputMismatchException e) {
+                System.out.println("Numero incorrecto, dame uno entero");
+                sc.nextLine();
+            } catch (Exception e) {
+                System.out.println(e.getMessage());
+            }
+        }
     }
 
-    private static void  imprimePositivo(int p){
-
+    public static void imprimePositivo(int p) throws Exception {
+        if (p < 0) {
+            throw new Exception("El num: " + p + " es negativo.");
+        }
+        System.out.println("Valor positivo: " + p);
     }
 
-    private static void imprimeNegativo(int n){
-
+    public static void imprimeNegativo(int n) throws Exception {
+        if (n >= 0) {
+            throw new Exception("El num: " + n + " no es negativo.");
+        }
+        System.out.println("Valor negativo: " + n);
     }
 }
-
-/*• void imprimePositivo(int p): Imprime el valor p. Lanza una ‘Exception’ si p < 0
-• void imprimeNegativo(int n): Imprime el valor n. Lanza una ‘Exception’ si p >= 0
-• La función main para realizar pruebas. Puedes llamar a ambas funciones
-varias veces con distintos valores, hacer un bucle para pedir valores por
- teclado y pasarlos a las funciones, etc. Maneja las posibles excepciones.
-*/
