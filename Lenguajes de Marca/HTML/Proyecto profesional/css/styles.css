@@ -25,6 +25,10 @@ h1{
     text-align: center;
 }
 
+.divBody img{
+    border-radius: 50%;
+    width: 100%;
+}
 .encabezado{
     background-color: rgb(194, 156, 203);  
     border-radius: 1em;
@@ -32,7 +36,19 @@ h1{
 }
 
 .menuDiv{
-    text-align: right ;
+
+}
+
+.menuDiv li{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: right;
+}
+
+.userInfo .userInformacion img{
+    width: 25px;
+    border-radius: 50%;
 }
 
 .infoCuadros{
@@ -72,7 +88,9 @@ h1{
 }
 
 .linksDiv li{
-    padding-right: 40px;
     list-style: none;
-    font-size: 1.2em;
+}
+.linksDiv img {
+    width: 50px;
+
 }
