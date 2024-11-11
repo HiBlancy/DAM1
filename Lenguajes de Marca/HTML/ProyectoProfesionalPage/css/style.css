@@ -1,0 +1,116 @@
+body {
+  background-color: #3b5997;
+  color: aliceblue;
+  /* color: rgb(60%, 99%, 50%);
+    color: rgb(aqua, darkblue, rgba(172, 255, 47, 0.594)); */
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: darkblue;
+}
+p {
+  text-align: justify;
+}
+a {
+  color: aliceblue;
+}
+h1 {
+  /* Relativas */
+  /* font-size: 12px;
+    font-size: 1em;
+    font-size: 1rem;
+    font-size: 1ex;
+    font-size: 1rex; */
+  /* Absolutas */
+  /* font-size: 1cm;
+    font-size: 1mm;
+    font-size: 1in;
+    font-size: 1pt;
+    font-size: 1pc; */
+  /* Porcentuales */
+  /* font-size: 10%; */
+  font-size: 1.5em;
+}
+.encabezado {
+  background-color: darkblue;
+  /* border: whitesmoke 1px solid; */
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  /* propiedades de altura, ancho y máximos */
+  /* width: 20%;
+  height:20%;
+  max-width: 20%;
+  max-height: 20% ; */
+}
+.encabezado h1{
+    color: aliceblue;
+    font-size: 35px;
+    text-align: center;
+}
+.menu {
+  /* background-color: rgba(240, 248, 255, 0.2); */
+  /* border: whitesmoke 1px solid; */
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: right;
+}
+.menu li{
+    padding-right:20px;
+    /* padding-left: 20px; */
+    list-style: none;
+    display: inline-block;
+    font-size: 1.2em;
+}
+.info {
+  background-color: rgba(240, 248, 255, 0.2);
+  /* border: whitesmoke 1px solid; */
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+.info p{
+    margin: 20px;
+    padding: 20px;
+}
+.info li{
+    list-style: none;
+}
+.comentarios {
+  background-color: rgba(240, 248, 255, 0.2);
+  /* border: whitesmoke 1px solid; */
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+.comentarios .interiorValoracion{
+    background-color: rgba(240, 248, 255, 0.2);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+}
+.comentarios .interiorValoracion p{
+    padding-left: 20px;
+    text-indent: 10px;
+    text-align: justify;
+}
+.comentarios .interiorValoracion em{
+    padding-left: 20px;
+}
+.contacto {
+  background-color: grey;
+  /* border: #000 1px solid; */
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+.contacto li{
+    list-style: none;
+}
