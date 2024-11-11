@@ -74,5 +74,15 @@ public class Main {
 
         rect1.imprime();
         rect2.imprime();
+
+        /*ACTIVIDAD ARTICULO*/
+        Articulo art1 = new Articulo("Pijama", 10, 50);
+        art1.imprime();
+
+        double precioPVP = art1.getPVP();
+        System.out.println(precioPVP + "precio con IVA");
+
+
+
     }
 }

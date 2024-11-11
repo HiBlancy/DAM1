@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tema7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+219eca67c7b325118f5cd7b9a2fc00d599d79500")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf2888778c801ca42656185d61abe94b207587d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tema7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tema7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

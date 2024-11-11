@@ -1,14 +1,54 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\IevaRituma\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\",
+  "WorkspaceRootPath": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievarituma\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievarituma\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formreparto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formreparto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formreparto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formreparto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formpatatas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formpatatas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formpatatas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formpatatas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formpan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formpan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formhamburguesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formhamburguesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formhamburguesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formhamburguesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formpan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formpan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formbebidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formbebidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades 6\\ejercicio6_1\\ejercicio6_1\\formbebidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3242E935-EE47-4248-8E60-6FF0FB8F2C39}|Ejercicio6_1\\Ejercicio6_1.csproj|solutionrelative:ejercicio6_1\\formbebidas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,31 +58,156 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
+              "Title": "FormPatatas.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPatatas.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormPatatas.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPatatas.cs",
+              "RelativeToolTip": "Ejercicio6_1\\FormPatatas.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T19:49:20.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormReparto.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormReparto.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormReparto.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormReparto.cs",
+              "RelativeToolTip": "Ejercicio6_1\\FormReparto.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAUwBUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T19:46:01.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormPan.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPan.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormPan.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPan.cs",
+              "RelativeToolTip": "Ejercicio6_1\\FormPan.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T19:45:20.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormHamburguesa.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormHamburguesa.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormHamburguesa.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormHamburguesa.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio6_1\\FormHamburguesa.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T18:03:50.266Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormPatatas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPatatas.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormPatatas.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPatatas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio6_1\\FormPatatas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T18:10:02.227Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\IevaRituma\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs",
               "RelativeDocumentMoniker": "Ejercicio6_1\\Form1.cs",
-              "ToolTip": "C:\\Users\\IevaRituma\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs",
               "RelativeToolTip": "Ejercicio6_1\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHwAAAArAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-11T09:37:31.579Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\IevaRituma\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs",
               "RelativeDocumentMoniker": "Ejercicio6_1\\Form1.cs",
-              "ToolTip": "C:\\Users\\IevaRituma\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\Form1.cs [Dise\u00F1o]",
               "RelativeToolTip": "Ejercicio6_1\\Form1.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-11T09:36:30.362Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormReparto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormReparto.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormReparto.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormReparto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio6_1\\FormReparto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T18:16:07.302Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormHamburguesa.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormHamburguesa.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormHamburguesa.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormHamburguesa.cs",
+              "RelativeToolTip": "Ejercicio6_1\\FormHamburguesa.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T19:27:13.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormPan.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPan.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormPan.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormPan.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio6_1\\FormPan.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T18:08:16.078Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormBebidas.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormBebidas.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormBebidas.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormBebidas.cs",
+              "RelativeToolTip": "Ejercicio6_1\\FormBebidas.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T19:44:27.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormBebidas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormBebidas.cs",
+              "RelativeDocumentMoniker": "Ejercicio6_1\\FormBebidas.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades 6\\Ejercicio6_1\\Ejercicio6_1\\FormBebidas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio6_1\\FormBebidas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T18:12:05.035Z",
               "EditorCaption": " [Dise\u00F1o]"
             }
           ]
