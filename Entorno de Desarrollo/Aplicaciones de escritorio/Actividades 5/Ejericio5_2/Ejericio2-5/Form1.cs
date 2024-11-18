@@ -1,10 +1,14 @@
+using Ejericio2_5.Properties;
+
 namespace Ejericio2_5
 {
-    public partial class Form1 : Form
+    public partial class Entrega : Form
     {
 
-        int precio = 0;
-        public Form1()
+        private double precio = 0;
+        private double precioConDescuento = 0;
+        private bool descuentoActivo = false;
+        public Entrega()
         {
             InitializeComponent();
 
@@ -23,67 +27,64 @@ namespace Ejericio2_5
         private void imgRojo_Click(object sender, EventArgs e)
         {
             precio = 75;
-            lblPrecioFinal.Text = precio.ToString();
+            imgFinal.Image = Resources.rojo;
         }
 
         private void imgVerde_Click(object sender, EventArgs e)
         {
             precio = 80;
-            lblPrecioFinal.Text = precio.ToString();
+            imgFinal.Image = Resources.verde;
         }
 
         private void imgAzul_Click(object sender, EventArgs e)
         {
-            precio = 85;
-            lblPrecioFinal.Text = precio.ToString();
+
+            imgFinal.Image = Resources.azul;
         }
 
         private void imgNegro_Click(object sender, EventArgs e)
         {
             precio = 90;
-            lblPrecioFinal.Text = precio.ToString();
+            imgFinal.Image = Resources.negro;
         }
 
         private void cbCompostura_CheckedChanged(object sender, EventArgs e)
         {
             if (cbCompostura.Checked)
             {
-                precio = precio + 10;
-                lblPrecioFinal.Text = precio.ToString();
+                precio += 10;
             }
             else
             {
-                precio = precio - 10;
-                lblPrecioFinal.Text = precio.ToString();
+                precio -= 10;
             }
-
+            lblPrecioFinal.Text = precio.ToString();
         }
         private void rbCorreo_CheckedChanged(object sender, EventArgs e)
         {
             if (rbCorreo.Checked)
             {
-                precio = precio + 5;
-                lblPrecioFinal.Text = precio.ToString(); //añadir texto
+                precio += 5;
+                MessageBox.Show("El paquete se encargará en 10 dias laborales");
             }
             else
             {
-                precio = precio - 5;
-                lblPrecioFinal.Text = precio.ToString();
+                precio -= 5;
             }
-
+            lblPrecioFinal.Text = precio.ToString();
         }
         private void rbExpress_CheckedChanged(object sender, EventArgs e)
         {
             if (rbExpress.Checked)
             {
-                precio = precio + 15;
-                lblPrecioFinal.Text = precio.ToString(); //añadir texto
+                precio += 15;
+                MessageBox.Show("El paquete se encargará en 24 horas");
             }
             else
             {
-                precio = precio - 15;
-                lblPrecioFinal.Text = precio.ToString();
+                precio -= 15;
             }
+            lblPrecioFinal.Text = precio.ToString();
         }
 
         private void lblPrecioFinal_Click(object sender, EventArgs e)
@@ -94,6 +95,46 @@ namespace Ejericio2_5
         private void gbEntrega_Enter(object sender, EventArgs e)
         {
 
+        }
+
+        private void rbRecogida_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void nudUnidades_ValueChanged(object sender, EventArgs e)
+        {
+            if (cbCompostura.Checked)
+            {
+                precio = ((precio + 10) * Convert.ToDouble(nudUnidades.Value));
+            }
+            else
+            {
+                precio = precio * Convert.ToDouble(nudUnidades.Value);
+            }
+        }
+
+        private void dtFechaCompra_ValueChanged(object sender, EventArgs e)
+        {
+            if((dtFechaCompra.Value.Day > 7 && dtFechaCompra.Value.Month == 1) && 
+                (dtFechaCompra.Value.Day <= 31 && dtFechaCompra.Value.Month == 1))
+            {
+                if(!descuentoActivo)
+                {
+                    precioConDescuento = precio * 0.85;
+                    descuentoActivo = true;
+                    lblPrecioFinal.Text = precioConDescuento.ToString();
+                }               
+            }
+            else
+            {
+                if(descuentoActivo)
+                {
+                    descuentoActivo = false;
+                    lblPrecioFinal.Text = precio.ToString();
+                }           
+            }
+            
         }
     }
 }

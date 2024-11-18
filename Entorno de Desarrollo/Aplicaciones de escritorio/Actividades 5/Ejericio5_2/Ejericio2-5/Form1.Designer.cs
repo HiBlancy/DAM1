@@ -1,6 +1,6 @@
 ﻿namespace Ejericio2_5
 {
-    partial class Form1
+    partial class Entrega
     {
         /// <summary>
         ///  Required designer variable.
@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Entrega));
             imgFinal = new PictureBox();
             lblColor = new Label();
             lblTalla = new Label();
@@ -62,6 +63,7 @@
             imgFinal.Location = new Point(23, 73);
             imgFinal.Name = "imgFinal";
             imgFinal.Size = new Size(216, 301);
+            imgFinal.SizeMode = PictureBoxSizeMode.Zoom;
             imgFinal.TabIndex = 0;
             imgFinal.TabStop = false;
             // 
@@ -158,6 +160,7 @@
             rbRecogida.TabStop = true;
             rbRecogida.Text = "Recogida en tienda";
             rbRecogida.UseVisualStyleBackColor = true;
+            rbRecogida.CheckedChanged += rbRecogida_CheckedChanged;
             // 
             // nudUnidades
             // 
@@ -165,6 +168,7 @@
             nudUnidades.Name = "nudUnidades";
             nudUnidades.Size = new Size(79, 31);
             nudUnidades.TabIndex = 8;
+            nudUnidades.ValueChanged += nudUnidades_ValueChanged;
             // 
             // cbTalla
             // 
@@ -192,6 +196,7 @@
             dtFechaCompra.Name = "dtFechaCompra";
             dtFechaCompra.Size = new Size(265, 31);
             dtFechaCompra.TabIndex = 11;
+            dtFechaCompra.ValueChanged += dtFechaCompra_ValueChanged;
             // 
             // btCompra
             // 
@@ -205,6 +210,7 @@
             // imgRojo
             // 
             imgRojo.BackColor = Color.Red;
+            imgRojo.Image = Properties.Resources.colorrojo;
             imgRojo.Location = new Point(261, 73);
             imgRojo.Name = "imgRojo";
             imgRojo.Size = new Size(70, 43);
@@ -215,6 +221,7 @@
             // imgAzul
             // 
             imgAzul.BackColor = Color.Blue;
+            imgAzul.Image = (Image)resources.GetObject("imgAzul.Image");
             imgAzul.Location = new Point(413, 73);
             imgAzul.Name = "imgAzul";
             imgAzul.Size = new Size(70, 43);
@@ -225,6 +232,7 @@
             // imgVerde
             // 
             imgVerde.BackColor = Color.DarkGreen;
+            imgVerde.Image = (Image)resources.GetObject("imgVerde.Image");
             imgVerde.Location = new Point(337, 73);
             imgVerde.Name = "imgVerde";
             imgVerde.Size = new Size(70, 43);
@@ -235,6 +243,7 @@
             // imgNegro
             // 
             imgNegro.BackColor = Color.Black;
+            imgNegro.Image = (Image)resources.GetObject("imgNegro.Image");
             imgNegro.Location = new Point(489, 73);
             imgNegro.Name = "imgNegro";
             imgNegro.Size = new Size(70, 43);
@@ -253,7 +262,7 @@
             lblPrecioFinal.Text = "0";
             lblPrecioFinal.Click += lblPrecioFinal_Click;
             // 
-            // Form1
+            // Entrega
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -275,7 +284,7 @@
             Controls.Add(lblTalla);
             Controls.Add(lblColor);
             Controls.Add(imgFinal);
-            Name = "Form1";
+            Name = "Entrega";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)imgFinal).EndInit();
             gbEntrega.ResumeLayout(false);
