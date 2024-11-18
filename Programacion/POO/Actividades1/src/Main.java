@@ -67,22 +67,75 @@ public class Main {
 
         */
 
-        /*ACTIVIDAD RECTANGULO*/
+        /*ACTIVIDAD RECTANGULO
 
         Rectangulo rect1 = new Rectangulo(0, 0, 5, 5);
         Rectangulo rect2 = new Rectangulo(7, 9, 2, 3);
 
         rect1.imprime();
         rect2.imprime();
+        */
 
-        /*ACTIVIDAD ARTICULO*/
-        Articulo art1 = new Articulo("Pijama", 10, 50);
+        /*ACTIVIDAD ARTICULO
+        Articulo art1 = new Articulo();
+        Articulo art2 = new Articulo("Television", 500, 21, 130);
+
+        art1.setNombre("Telefono");
+        art1.setPrecio(200);
+        art1.setIva(57);
+        art1.setCuantosQuedan(120);
+
         art1.imprime();
 
-        double precioPVP = art1.getPVP();
-        System.out.println(precioPVP + "precio con IVA");
+        double precioConDescuento = art1.getPvpDescuento(50);
+        System.out.println("PVP con descuento: " + precioConDescuento);
 
+        boolean res = art1.vender(50);
+        if(res){
+            System.out.println("Venta exitosa");
+        }else{
+            System.out.println("Venta fallida");
+        }
 
+        art1.imprime();
 
+        boolean res2 = art1.almacenar(20);
+        if(res2){
+            System.out.println("Se ha guardado");
+        }else{
+            System.out.println("Supera la capacidad de almacenamiento");
+        }
+         */
+
+        /* ACTIVIDAD HORA
+
+        Hora h1 = new Hora ();
+        Hora h2 = new Hora(15, 30, 45);
+
+        h1.SetHoraCompleta(8, 23, 43);
+
+        String horaFormat = h1.getHoraCompleta();
+        System.out.println(horaFormat);
+
+        h2.imprimir();
+
+         */
+
+        /* ACTIVIDAD PIZZA
+
+        Pizza p1 = new Pizza("mediana", "margarita");
+        Pizza p2 = new Pizza("familiar", "4 quesos");
+
+        p2.sirve();
+
+        Pizza p3 = new Pizza("normla" , "barbacoa");
+
+        p1.imprimir();
+        p2.imprimir();
+        p3.imprimir();
+
+         */
+
+        /* ACTIVIDAD ZONA */
     }
 }

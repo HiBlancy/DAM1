@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ejericio2-5")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+108dc58f008f3fe27b45a018f58af2cfa5c494ef")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9df151877a9d8e7c6346e527322f18fa717ca7ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ejericio2-5")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ejericio2-5")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
