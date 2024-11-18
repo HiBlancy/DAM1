@@ -67,14 +67,26 @@ public class Main {
 
         */
 
-        /*ACTIVIDAD RECTANGULO
+        /*ACTIVIDAD RECTANGULO */
 
         Rectangulo rect1 = new Rectangulo(0, 0, 5, 5);
         Rectangulo rect2 = new Rectangulo(7, 9, 2, 3);
 
-        rect1.imprime();
-        rect2.imprime();
-        */
+        rect1.imprimir();
+        System.out.println("Perimetro: " + rect1.getPerimetro() + ", area: " + rect1.getArea());
+
+        rect2.imprimir();
+        System.out.println("Perimetro: " + rect2.getPerimetro() + ", area: " + rect2.getArea());
+
+        rect1.setX1Y1(1, 1);
+        rect1.setX2Y2(6, 6);
+        rect1.imprimir();
+        System.out.println("Perimetro: " + rect1.getPerimetro() + ", area: " + rect1.getArea());
+
+        rect2.setAll(3, 4, 8, 10);
+        rect2.imprimir();
+        System.out.println("Perimetro: " + rect2.getPerimetro() + ", area: " + rect2.getArea());
+
 
         /*ACTIVIDAD ARTICULO
         Articulo art1 = new Articulo();
