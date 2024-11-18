@@ -1,0 +1,10 @@
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\bin\Debug\Ejercicio6_2.exe.config
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\bin\Debug\Ejercicio6_2.exe
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\bin\Debug\Ejercicio6_2.pdb
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\obj\Debug\Ejercicio6_2.csproj.AssemblyReference.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\obj\Debug\Ejercicio6_2.Form1.resources
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\obj\Debug\Ejercicio6_2.Properties.Resources.resources
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\obj\Debug\Ejercicio6_2.csproj.GenerateResource.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\obj\Debug\Ejercicio6_2.csproj.CoreCompileInputs.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\obj\Debug\Ejercicio6_2.exe
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 6\Ejercicio6_2\Ejercicio6_2\obj\Debug\Ejercicio6_2.pdb
