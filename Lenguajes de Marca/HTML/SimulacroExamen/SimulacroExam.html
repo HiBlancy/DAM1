@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!--Crear estroctura junto CSS y las carpetas-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulacro Examen</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="principal">
+      <!--Divs para separar por secciones y crearlas en el css para manipularlas de manera independiente-->
+      <div class="encabezado">
+        <div class="banner">
+          <!--Imagen-->
+          <img src="https://img.pixers.pics/pho_wat(s3:700/FO/46/22/68/21/5/700_FO462268215_a683fbc172d65f03567c77ee0d2b893b,700,280,cms:2018/10/5bd1b6b8d04b8_220x50-watermark.png,over,480,230,jpg)/mantas-de-felpa-fondo-de-arte-de-lujo-con-patron-de-lineas-geometricas-abstractas-de-oro-para-la-decoracion-de-interiores-textiles-y-banner-web.jpg" alt="banner de la web" />
+        </div>
+        <div class="menu">
+          <ul>
+            <!--Lista de navegacion en web-->
+            <li><a href="">HOME</a></li>
+            <li><a href="">SHOP</a></li>
+            <li><a href="">FORO</a></li>
+            <li><a href="">CONTACT</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="contenido">
+        <h1>Texto</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam
+          inventore consectetur corporis provident veniam possimus et iure,
+          veritatis ducimus tempora, quis aliquid officia quod ipsam, ipsa eos
+          necessitatibus officiis incidunt!
+        </p>
+      </div>
+      <div class="footer">
+        <div class="contacto-form">
+          <form action="enviar">
+            <!--Formulario-->
+            <h2>Contact us</h2>
+            <!--Seguir los pasos de labels y inuputs-->
+            <label for="nombre">Entre su nombre</label> <br /> <br>
+            <!--Nombre del label y el ID, required y placeholder, size y maxlenght-->
+            <input
+              type="text"
+              name="nombre"
+              id="nombre_ID"
+              required
+              placeholder="Entre su nombre"
+              size="30"
+              maxlength="70"
+            /><br />
+            <label for="email">Correo electronico</label><br /> <br>
+            <input
+              type="email"
+              name="email"
+              id="email_ID"
+              required
+              placeholder="Entre su Email"
+              size="30"
+              maxlength="30"
+            /><br />
+            <label for="mensaje">Mensaje</label><br /> <br>
+            <textarea
+              name="mensaje"
+              id="mensaje_ID"
+              cols="40"
+              rows="10"
+              required
+              placeholder="Escriba su mensaje..."
+            ></textarea
+            ><br />
+
+            <!--Se puede añadir boton de las dos maneras, no cambia en nada-->
+            <button type="submit">Enviar</button><br />
+            <input class="boton" type="submit" value="Enviar" /><br />
+          </form>
+        </div>
+        <div clas="copyright">
+          <p>&copy; 2024</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
