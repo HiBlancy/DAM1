@@ -91,3 +91,33 @@ SELECT * FROM profesores;
 SELECT * FROM modulos;
 SELECT * FROM alumnos;
 SELECT * FROM matriculas;
+
+SELECT * FROM alumnos WHERE fecha_nacimiento > "2005-01-04";
+
+SELECT COUNT(*) FROM profesores;
+
+SELECT DISTINCT codigo_modulo FROM matriculas;
+
+SELECT * FROM modulos ORDER BY nombre ASC;
+
+SELECT * FROM modulos LIMIT 3;
+
+SET SQL_SAFE_UPDATES = 0;
+
+UPDATE modulos SET nombre = "Bases de dato" WHERE nombre = "Historia";
+
+SET SQL_SAFE_UPDATES = 1;
+
+DELETE FROM profesores WHERE dni = "90123456I";
+
+INSERT INTO alumnos (nombre, apellidos, fecha_nacimiento) VALUES ("Ieva", "Rituma", "2001-08-17");
+
+SELECT * FROM alumnos WHERE nombre LIKE "C%";
+
+SELECT * FROM alumnos WHERE nombre LIKE "%A" AND fecha_nacimiento > "2004-12-03";
+
+ALTER TABLE alumnos ADD COLUMN dni varchar(10);
+
+UPDATE alumnos SET dni = "123456987A" WHERE nombre = "Ieva";
+
+ALTER TABLE alumnos DROP COLUMN dni;
