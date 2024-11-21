@@ -67,7 +67,7 @@ public class Main {
 
         */
 
-        /*ACTIVIDAD RECTANGULO */
+        /*ACTIVIDAD RECTANGULO
 
         Rectangulo rect1 = new Rectangulo(0, 0, 5, 5);
         Rectangulo rect2 = new Rectangulo(7, 9, 2, 3);
@@ -86,6 +86,8 @@ public class Main {
         rect2.setAll(3, 4, 8, 10);
         rect2.imprimir();
         System.out.println("Perimetro: " + rect2.getPerimetro() + ", area: " + rect2.getArea());
+
+         */
 
 
         /*ACTIVIDAD ARTICULO
@@ -148,6 +150,151 @@ public class Main {
 
          */
 
-        /* ACTIVIDAD ZONA */
+        /* ACTIVIDAD ZONA
+        Zona principal = new Zona(1000);
+        Zona compraVenta = new Zona (200);
+        Zona vip = new Zona(25);
+
+        int opcion;
+
+        do{
+            opcion = menu();
+
+            switch (opcion){
+                case 1:
+                    mostratEntradas(principal, compraVenta, vip);
+                    break;
+                case 2:
+                    venderEntradas(principal, compraVenta, vip);
+                    break;
+                case 3:
+                    System.out.println("Hasta luego");
+                    break;
+                default:
+                    System.out.println("Opcion invalida");
+            }
+        } while(opcion !=3);
+    }
+    public static int menu(){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("---------MENU---------");
+        System.out.println("1. - Mostrar entradas disponibles");
+        System.out.println("2. - Comprar entradas");
+        System.out.println("3. - Salir");
+        int opcion = sc.nextInt();
+        sc.nextLine();
+
+        return opcion;
+    }
+
+    public static void mostratEntradas(Zona principal, Zona compraVenta, Zona vip){
+        System.out.println("--------ENTRADAS DISPOIBLES---------");
+        System.out.println("Zona principal: " + principal.getEntradasDisponibles());
+        System.out.println("Zona compra venta: " + compraVenta.getEntradasDisponibles());
+        System.out.println("Zona vip: " + vip.getEntradasDisponibles());
+
+    }
+
+    public static void venderEntradas(Zona principal, Zona compraVenta, Zona vip){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("--------COMPRAR ENTRADAS---------");
+        System.out.println("1. - Zona principal");
+        System.out.println("2. - Zona compra venta");
+        System.out.println("3. - Zona vip");
+        int tipoEntrada = sc.nextInt();
+        sc.nextLine();
+
+        System.out.println("Cuantas entradas quieres comprar?");
+        int cantidad = sc.nextInt();
+        sc.nextLine();
+
+        switch (tipoEntrada){
+            case 1:
+                principal.vender(cantidad);
+                break;
+            case 2:
+                compraVenta.vender(cantidad);
+                break;
+            case 3:
+                vip.vender(cantidad);
+                break;
+            default:
+                System.out.println("No existe esa zona");
+                break;
+        }
+    }
+    */
+
+        /* ACTIVIDAD CUENTA BANCARIA */
+        Scanner sc = new Scanner(System.in);
+        CuentaBancaria cb = crearCuenta();
+
+        int opcion;
+
+        do{
+            opcion = menu();
+
+            switch (opcion){
+                case 1:
+                    cb.mostrarDatos();
+                    break;
+                case 2:
+                    System.out.println("----IBAN----");
+                    System.out.println("Iban:" + cb.getIban());
+                    break;
+                case 3:
+                    System.out.println("----Titular----");
+                    System.out.println("Titular:" + cb.getTitular());
+                    break;
+                case 4:
+                    System.out.println("----Saldo----");
+                    System.out.println("Saldo:" + cb.getSaldo());
+                    break;
+                case 5:
+                    System.out.println("Dime la cantidad a ingresar");
+                    int dinero = sc.nextInt();
+                    sc.nextLine();
+                    cb.ingreso(dinero);
+                    break;
+                case 6:
+                    System.out.println("Dime la cantidad a retirar");
+                    dinero = sc.nextInt();
+                    sc.nextLine();
+                    cb.retirada(dinero);
+                    break;
+                case 7:
+                    System.out.println("Hasta luego");
+                    break;
+                default:
+                    System.out.println("Opcion incorrecto");
+            }
+        }while(opcion != 7);
+
+    }
+    public static CuentaBancaria crearCuenta(){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Dime el IBAN");
+        String iban = sc.nextLine();
+        System.out.println("Dime tu titular");
+        String titular = sc.nextLine();
+
+        CuentaBancaria cb = new CuentaBancaria(iban, titular);
+
+        return cb;
+    }
+    public static int menu(){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("-------MENU-------");
+        System.out.println("1. - Mostrar datos de la cuenta");
+        System.out.println("2. - Mostrar IBAN");
+        System.out.println("3. - Mostrar titular");
+        System.out.println("4. - Mostrar saldo");
+        System.out.println("5. - Ingreso");
+        System.out.println("6. - Retirada");
+        System.out.println("7. - Salir");
+        int op = sc.nextInt();
+        sc.nextLine();
+
+        return op;
     }
 }
