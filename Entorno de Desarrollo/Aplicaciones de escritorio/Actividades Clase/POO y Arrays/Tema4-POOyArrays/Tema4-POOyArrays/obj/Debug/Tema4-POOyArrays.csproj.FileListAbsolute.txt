@@ -1,0 +1,11 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\bin\Debug\Tema4-POOyArrays.exe.config
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\bin\Debug\Tema4-POOyArrays.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\bin\Debug\Tema4-POOyArrays.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4-POOyArrays.csproj.AssemblyReference.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4_POOyArrays.Form1.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4_POOyArrays.Properties.Resources.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4_POOyArrays.VentanaPadre.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4-POOyArrays.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4-POOyArrays.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4-POOyArrays.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades Clase\POO y Arrays\Tema4-POOyArrays\Tema4-POOyArrays\obj\Debug\Tema4-POOyArrays.pdb
