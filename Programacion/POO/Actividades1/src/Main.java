@@ -3,6 +3,7 @@ import org.w3c.dom.css.Rect;
 import java.util.Scanner;
 
 public class Main {
+
     public static void main(String[] args) {
        /* ACTIVIDAD PUNTO
        Punto p1 = new Punto(5, 0);
@@ -225,7 +226,7 @@ public class Main {
     }
     */
 
-        /* ACTIVIDAD CUENTA BANCARIA */
+        /* ACTIVIDAD CUENTA BANCARIA
         Scanner sc = new Scanner(System.in);
         CuentaBancaria cb = crearCuenta();
 
@@ -296,5 +297,45 @@ public class Main {
         sc.nextLine();
 
         return op;
+
+         */
+
+        Equipo equipo1 = new Equipo("Alumnos FC", false, "Juan", "Carlos");
+        Equipo equipo2 = new Equipo("Profesores United", true, "Miguel", "David");
+        Equipo equipo3 = new Equipo("Futuro Legends", false, "Sofía", "Ana");
+        Equipo equipo4 = new Equipo("Masters of Football", true, "Pedro", "Luis");
+
+        // Mostrar información inicial
+        System.out.println("=== Equipos iniciales ===");
+        equipo1.mostrarInfo();
+        equipo2.mostrarInfo();
+        equipo3.mostrarInfo();
+        equipo4.mostrarInfo();
+
+        // Equipo1 gana contra Equipo2
+        System.out.println("\n--- Equipo1 gana contra Equipo2 ---");
+        equipo1.ganarContra(equipo2);
+
+        // Equipo3 pierde contra Equipo4
+        System.out.println("\n--- Equipo3 pierde contra Equipo4 ---");
+        equipo3.perderContra(equipo4);
+
+        // Cambiar goleador
+        System.out.println("\n--- Cambiando goleador de Equipo3 ---");
+        equipo3.nuevoGoleador("Lucía");
+
+        // Ver posiciones
+        System.out.println("\n=== Ver posiciones ===");
+        System.out.println("Posición de " + equipo1.getNombre() + ": " + equipo1.verPosicion());
+        System.out.println("Posición de " + equipo2.getNombre() + ": " + equipo2.verPosicion());
+        System.out.println("Posición de " + equipo3.getNombre() + ": " + equipo3.verPosicion());
+        System.out.println("Posición de " + equipo4.getNombre() + ": " + equipo4.verPosicion());
+
+        // Mostrar información final
+        System.out.println("\n=== Equipos finales ===");
+        equipo1.mostrarInfo();
+        equipo2.mostrarInfo();
+        equipo3.mostrarInfo();
+        equipo4.mostrarInfo();
     }
 }
