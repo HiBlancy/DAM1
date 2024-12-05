@@ -65,5 +65,23 @@ public class Main {
             System.out.println(alumno);
             alumno = "xxxx";
         }
+
+        // Buscar dentro de un array
+        // si no hay, explota
+        int[] numerosBusqueda = {3,4,5,6,7,8,9};
+        int numeroBuscado = 6;
+        int posicion = -1;
+
+        for (int i = 0; i < numerosBusqueda.length; i++){
+            if(numerosBusqueda[i] == numeroBuscado){
+                System.out.println("Encontrado");
+                posicion = i;
+            }
+        }
+        if (posicion == -1){
+            System.out.println("No existe");
+        } else {
+            System.out.println(numerosBusqueda[posicion] + " esta en la posicion: " + posicion);
+        }
     }
 }
