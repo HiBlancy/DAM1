@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<HechosHistoricos>
+    <Hecho>
+        <Descripcion>IBM da a concocer el PC</Descripcion>
+        <Fecha>
+            <Dia> 12 </Dia>
+            <Mes> 08 </Mes>
+            <Anno> 1981 </Anno>
+        </Fecha>
+    </Hecho>
+    <Hecho>
+        <Descripcion>Se funda Google</Descripcion>
+        <Fecha>
+            <Dia> 04 </Dia>
+            <Mes> 09 </Mes>
+            <Anno> 1998 </Anno>
+        </Fecha>
+    </Hecho>
+    <Hecho>
+        <Descripcion>Se funda Facebook</Descripcion>
+        <Fecha>
+            <Dia> 04 </Dia>
+            <Mes> 02 </Mes>
+            <Anno> 2004 </Anno>
+        </Fecha>
+    </Hecho>
+</HechosHistoricos>

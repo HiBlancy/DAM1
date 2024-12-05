@@ -1,0 +1,17 @@
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\bin\Debug\net8.0-windows\Ejercicio9_3.exe
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\bin\Debug\net8.0-windows\Ejercicio9_3.deps.json
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\bin\Debug\net8.0-windows\Ejercicio9_3.runtimeconfig.json
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\bin\Debug\net8.0-windows\Ejercicio9_3.dll
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\bin\Debug\net8.0-windows\Ejercicio9_3.pdb
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.Form1.resources
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.csproj.GenerateResource.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.AssemblyInfoInputs.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.AssemblyInfo.cs
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.csproj.CoreCompileInputs.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.sourcelink.json
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.dll
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\refint\Ejercicio9_3.dll
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.pdb
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\Ejercicio9_3.genruntimeconfig.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 3\Ejercicio9_3\Ejercicio9_3\obj\Debug\net8.0-windows\ref\Ejercicio9_3.dll

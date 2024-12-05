@@ -1,0 +1,105 @@
+body{
+    background-color: black;
+    color: #454545;
+}
+
+h1, h2, h3, h4, h5, h6{ /*Generaliza todos los h*/
+
+}
+.principal{ /*Establecer las reglas css de los diferentes divs y sus subapartados*/
+    background-color: #EDE4D3;
+    border-radius: 10px;
+    margin: 10px; /*Espacio entre una caja de otra*/
+    padding: 10px; /*Espacio entre el contenido de la caja y la limite de la mimsa*/
+}
+.principal .encabezado{
+    background-color: #E3711E;
+    padding: 10px;
+    border-top-left-radius: 10px; /*Lo mismo que el border-radius pero se aplica a zonas induviduales*/
+    border-top-right-radius: 10px;
+}
+.principal .encabezado .banner{ /*Utilizar elementos descendentes*/
+
+}
+.principal .encabezado .banner img{ /*Utilizar elementos descendentes*/
+    width: 100%;
+}
+.principal .encabezado .menu{
+    text-align: center;
+}
+.principal .encabezado .menu li{
+    list-style: none; /*Quita los puntos de la lista*/
+    display: inline; /*Los elementos se colocan uno al lado del otro*/
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+}
+.principal .encabezado .menu li a{
+    text-decoration: none; /*Quita las lineas de los links*/
+    color: whitesmoke;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.principal .encabezado .menu li a:hover{ /*Hover hace que ocurre algo cunado tu pases por encima de ese elemento*/
+    background-color: #AFCACF;
+    color: #454545;
+}
+.principal .contenido{
+    background-color: #FECB8A;
+    padding: 10px;
+}
+.principal .footer{
+    background-color: #FD8D3D;
+    padding: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    text-align: center;
+
+}
+.principal .footer .contacto-form{
+    background-color: #FECB8A;
+    width: 30%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+.principal .footer .contacto-form input{
+    font-size: 16px;
+    margin-bottom: 10px;
+    padding: 7px;
+    border-radius: 10px;
+    border: none;
+}
+
+.principal .footer .contacto-form label{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.principal .footer .contacto-form textarea{
+    border-radius: 10px;
+    border: none;
+}
+
+.principal .footer .contacto-form button{ /*Este es una etiqueta dentro de una clase*/
+    border: none;
+    padding: 10px;
+    width: 30%;
+    border-radius: 10px;
+    background-color: #AFCACF;
+    color: white;
+}
+.principal .footer .contacto-form button:hover{ /*Este es una etiqueta dentro de una clase*/
+    background-color: #E3711E;
+    color: #454545;
+}
+
+.principal .footer .contacto-form .boton{ /*Este es una clase*/
+
+}
+
+.principal .footer .copyright{
+    text-align: center;
+}

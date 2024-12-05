@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Sin utilizar atributos, crear un documento XML bien formado que describa una lista
+de marcadores de páginas web, sabiendo que se desea que la información de
+cada PÁGINA sea el NOMBRE, una DESCRIPCIÓN breve y su URL. Los datos de los
+marcadores son los descritos en la siguiente tabla: -->
+
+<Marcadores>
+    <Pagina>
+        <Nombre>Abrir llave</Nombre>
+        <Descripcion>Tutoriales de informática.</Descripcion>
+        <URL>http://www.abrirllave.com/</URL>
+    </Pagina>
+    <Pagina>
+        <Nombre>Wikipedia</Nombre>
+        <Descripcion>La enciclopedia libre.</Descripcion>
+        <URL>http://www.wikipedia.org/</URL>
+    </Pagina>
+    <Pagina>
+        <Nombre>W3C</Nombre>
+        <Descripcion>World Wide Web Consortium.</Descripcion>
+        <URL>http://www.w3.org/</URL>
+    </Pagina>
+
+</Marcadores>
