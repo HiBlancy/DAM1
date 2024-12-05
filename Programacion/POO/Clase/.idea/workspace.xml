@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f959f101-cc65-49e3-886b-57e3c62e92a5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Actividades1/src/Perro.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/.futdcache.v2" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/.futdcache.v2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/.suo" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/.suo" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/DocumentLayout.backup.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/DocumentLayout.backup.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/DocumentLayout.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/.vs/Ejercicio6_2/v17/DocumentLayout.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/bin/Debug/net8.0-windows/Ejercicio6_2.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/bin/Debug/net8.0-windows/Ejercicio6_2.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/bin/Debug/net8.0-windows/Ejercicio6_2.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/bin/Debug/net8.0-windows/Ejercicio6_2.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/bin/Debug/net8.0-windows/Ejercicio6_2.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/bin/Debug/net8.0-windows/Ejercicio6_2.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/Ejercicio6_2.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/ref/Ejercicio6_2.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/ref/Ejercicio6_2.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/refint/Ejercicio6_2.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 2/Ejercicio6_2/Ejercicio6_2/obj/Debug/net8.0-windows/refint/Ejercicio6_2.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/DesignTimeBuild/.dtbcache.v2" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/DesignTimeBuild/.dtbcache.v2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/FileContentIndex/1f248c5b-443f-4427-8f64-c4e1f71a372b.vsidx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/FileContentIndex/f303410d-8479-46c4-b969-08902c83102c.vsidx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/.futdcache.v2" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/.futdcache.v2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/.suo" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/.suo" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/DocumentLayout.backup.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/DocumentLayout.backup.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/DocumentLayout.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/Ejerecicio6_3/v17/DocumentLayout.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/ProjectEvaluation/ejerecicio6_3.metadata.v9.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/ProjectEvaluation/ejerecicio6_3.metadata.v9.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/ProjectEvaluation/ejerecicio6_3.projects.v9.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/ProjectEvaluation/ejerecicio6_3.projects.v9.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/ProjectEvaluation/ejerecicio6_3.strings.v9.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/.vs/ProjectEvaluation/ejerecicio6_3.strings.v9.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Debug/net8.0-windows/Ejerecicio6_3.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Ejerecicio6_3.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/Ejerecicio6_3.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Aplicaciones de escritorio/Actividades 3/Ejercicio6_3/Ejerecicio6_3/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Actividades1/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Actividades1/src/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="GitLabMergeRequestFiltersHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPENED",
+    "assignee": {
+      "type": "org.jetbrains.plugins.gitlab.mergerequest.ui.filters.GitLabMergeRequestsFiltersValue.MergeRequestsMemberFilterValue.MergeRequestsAssigneeFilterValue",
+      "username": "ievarituma9877",
+      "fullname": "Blancy"
+    }
+  }
+}]]></component>
+  <component name="GitLabMergeRequestsSettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "first": "git@gitlab.com:blancy/DAM.git",
+    "second": "3ccc976f-58d0-4a3f-98a2-97417b5f4e21"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="2ohYhmbfSKv62Ku9l0jiwsssWtQ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "DAM-Clase",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/IevaRituma/Desktop/DAM/Programacion/POO/Clase",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-28b599e66164-intellij.indexing.shared.core-IU-242.23339.11" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-IU-242.23339.11" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f959f101-cc65-49e3-886b-57e3c62e92a5" name="Changes" comment="" />
+      <created>1731323395427</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1731323395427</updated>
+      <workItem from="1731323396866" duration="199000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
