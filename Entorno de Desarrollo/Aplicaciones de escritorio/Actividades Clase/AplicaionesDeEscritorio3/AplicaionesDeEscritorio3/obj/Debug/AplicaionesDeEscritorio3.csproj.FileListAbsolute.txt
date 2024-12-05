@@ -1,0 +1,10 @@
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\bin\Debug\AplicaionesDeEscritorio3.exe.config
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\bin\Debug\AplicaionesDeEscritorio3.exe
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\bin\Debug\AplicaionesDeEscritorio3.pdb
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\obj\Debug\AplicaionesDeEscritorio3.csproj.AssemblyReference.cache
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\obj\Debug\AplicaionesDeEscritorio3.Form1.resources
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\obj\Debug\AplicaionesDeEscritorio3.Properties.Resources.resources
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\obj\Debug\AplicaionesDeEscritorio3.csproj.GenerateResource.cache
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\obj\Debug\AplicaionesDeEscritorio3.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\obj\Debug\AplicaionesDeEscritorio3.exe
+C:\Users\IevaRituma\source\repos\AplicaionesDeEscritorio3\AplicaionesDeEscritorio3\obj\Debug\AplicaionesDeEscritorio3.pdb

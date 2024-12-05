@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AE03360-DF5D-4F80-9BA3-93C5130ABE14}|Tema7\\Tema7.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades clase\\tema7\\tema7\\ventanahija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AE03360-DF5D-4F80-9BA3-93C5130ABE14}|Tema7\\Tema7.csproj|solutionrelative:tema7\\ventanahija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AE03360-DF5D-4F80-9BA3-93C5130ABE14}|Tema7\\Tema7.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\tema7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AE03360-DF5D-4F80-9BA3-93C5130ABE14}|Tema7\\Tema7.csproj|solutionrelative:tema7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AE03360-DF5D-4F80-9BA3-93C5130ABE14}|Tema7\\Tema7.csproj|c:\\users\\ievar\\desktop\\dam\\entorno de desarrollo\\aplicaciones de escritorio\\actividades clase\\tema7\\tema7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AE03360-DF5D-4F80-9BA3-93C5130ABE14}|Tema7\\Tema7.csproj|solutionrelative:tema7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\Tema7\\Form1.cs",
+              "RelativeDocumentMoniker": "Tema7\\Form1.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\Tema7\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Tema7\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T08:13:15.546Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ventanaHija.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\Tema7\\ventanaHija.cs",
+              "RelativeDocumentMoniker": "Tema7\\ventanaHija.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\Tema7\\ventanaHija.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Tema7\\ventanaHija.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T08:39:51.723Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\Tema7\\Form1.cs",
+              "RelativeDocumentMoniker": "Tema7\\Form1.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Entorno de Desarrollo\\Aplicaciones de escritorio\\Actividades Clase\\Tema7\\Tema7\\Form1.cs",
+              "RelativeToolTip": "Tema7\\Form1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-28T08:24:04.007Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

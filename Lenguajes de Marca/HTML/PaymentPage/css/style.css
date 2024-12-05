@@ -1,0 +1,102 @@
+body{
+    background-color: #222F3E;
+    color: rgb(0, 0, 0);
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: #222F3E;
+}
+
+div{
+    background-color: rgba(255, 255, 255, 0.575);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.tabla table{
+    empty-cells: hide;
+    margin: auto;
+    table-layout: fixed;
+    width: 60%;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+.tabla table tr{
+    /* border: white 1px solid; */
+}
+.tabla table th, td{
+    /* border: white 1px solid; */
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+.encabezadoINICIO{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.encabezadoFIN{
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.tabla thead{
+    background-color: #222F3E;
+    color: white;
+}
+.tabla tbody{
+    background-color: white;
+}
+
+.tabla tfoot{
+    background-color: black;
+    color: white;
+}
+.tabla tfoot th{
+    text-align: right;
+}
+
+.tabla .col-Producto{
+    text-align: left;
+    text-indent: 10px;
+}
+
+form{
+    background-color:  white;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+form label{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222F3E;
+    font-weight: bold;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+form input {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222F3E;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px;
+    margin: 5px;
+}
+
+.envio .pago{
+    margin: 10px;
+    border: #222F3E 1px solid;
+}
+
+.icoPago{
+    width: 50px;
+}
+
+.botonPagar{
+    background-color: #222F3E;
+    color: white;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}

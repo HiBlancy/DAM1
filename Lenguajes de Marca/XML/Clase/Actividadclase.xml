@@ -1,0 +1,44 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<?xml-stylesheet href="file.css" type="text/css"?> <!--Archivo css, necesita que el nombre este acorde-->
+<!DOCTYPE HechosHistoricos [
+    <!ELEMENT HechosHistoricos (Hecho+)> <!--Puede tener varios elementos Hecho-->
+    <!ELEMENT Hecho (Descripcion, Fundador?, Fecha)> <!--Hecho con sus elementos dentro suya-->
+    <!ELEMENT Descripcion (#PCDATA)> <!--Elemento que contiene datos-->
+    <!ELEMENT Fundador ANY> <!--Puede estar vacio-->
+    <!ELEMENT Fecha (Dia, Mes, Anno)> <!--Fecha con los elementos que la componen-->
+    <!ELEMENT Dia (#PCDATA)>
+    <!ELEMENT Mes (#PCDATA)>
+    <!ELEMENT Anno (#PCDATA)>
+]>
+
+<!-- Detrmina las reglas que tiene que que tener el XML y verifica si las cumple-->
+
+<HechosHistoricos>
+    <Hecho>
+        <Descripcion>IBM da a concocer el PC</Descripcion>
+        <Fundador/>
+        <Fecha>
+            <Dia> 12 </Dia>
+            <Mes> 08 </Mes>
+            <Anno> 1981 </Anno>
+        </Fecha>
+    </Hecho>
+    <Hecho>
+        <Descripcion>Se funda Google</Descripcion>
+        <Fundador>Larry Page</Fundador>
+        <Fecha>
+            <Dia> 04 </Dia>
+            <Mes> 09 </Mes>
+            <Anno> 1998 </Anno>
+        </Fecha>
+    </Hecho>
+    <Hecho>
+        <Descripcion>Se funda Facebook</Descripcion>
+        <Fundador>Mark Z.</Fundador>
+        <Fecha>
+            <Dia> 04 </Dia>
+            <Mes> 02 </Mes>
+            <Anno> 2004 </Anno>
+        </Fecha>
+    </Hecho>
+</HechosHistoricos>

@@ -1,0 +1,40 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<?xml-stylesheet href="file2.css" type="text/css"?>
+
+<!DOCTYPE Personas [
+    <!ELEMENT Personas (Persona+)>
+    <!ELEMENT Persona (NombreYApellido)>
+    <!ATTLIST Persona nacionalidad CDATA #REQUIRED> <!--el atributo de la prsona-->
+    <!ELEMENT NombreYApellido (Nombre, SegundoNombre*, Apellido, SegundoApellido*)>
+    <!ELEMENT Nombre (#PCDATA)>
+    <!ELEMENT SegundoNombre ANY>
+    <!ELEMENT Apellido (#PCDATA)>
+    <!ELEMENT SegundoApellido ANY>
+]>
+
+<Personas>
+    <Persona nacionalidad = "Italiana">
+        <NombreYApellido>
+            <Nombre>Valentino</Nombre>
+            <SegundoNombre>Salvadore</SegundoNombre>
+            <Apellido>Corleone</Apellido>
+            <SegundoApellido>Andrea</SegundoApellido>
+        </NombreYApellido>
+    </Persona>
+    <Persona nacionalidad = "Japonesa">
+        <NombreYApellido>
+            <Nombre>Kotomi</Nombre>
+            <SegundoNombre/>
+            <Apellido>Kurosawa</Apellido>
+            <SegundoApellido/>
+        </NombreYApellido>
+    </Persona>
+    <Persona nacionalidad = "Coreana">
+        <NombreYApellido>
+            <Nombre>Min</Nombre>
+            <SegundoNombre>Ho</SegundoNombre>
+            <Apellido>Lee</Apellido>
+            <SegundoApellido/>
+        </NombreYApellido>
+    </Persona>
+</Personas>

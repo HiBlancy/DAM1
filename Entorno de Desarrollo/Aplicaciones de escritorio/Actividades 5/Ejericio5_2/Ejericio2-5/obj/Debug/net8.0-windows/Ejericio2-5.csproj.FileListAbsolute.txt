@@ -1,0 +1,35 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.deps.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.runtimeconfig.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2_5.Form1.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.AssemblyInfoInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.AssemblyInfo.cs
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.sourcelink.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\refint\Ejericio2-5.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.genruntimeconfig.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Ejericio2-5\Ejericio2-5\obj\Debug\net8.0-windows\ref\Ejericio2-5.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.deps.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.runtimeconfig.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\bin\Debug\net8.0-windows\Ejericio2-5.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2_5.Entrega.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2_5.Properties.Resources.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.AssemblyInfoInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.AssemblyInfo.cs
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.sourcelink.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\refint\Ejericio2-5.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\Ejericio2-5.genruntimeconfig.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\Actividades 5\Ejericio5_2\Ejericio2-5\obj\Debug\net8.0-windows\ref\Ejericio2-5.dll

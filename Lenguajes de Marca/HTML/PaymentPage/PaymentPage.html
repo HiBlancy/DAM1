@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PaymentPage Amazon</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="tabla">
+      <h2>Carrito</h2>
+      <table summary="carrito de productos">
+        <thead>
+          <tr>
+            <th class="encabezadoINICIO" colspan="4">CARRITO DE COMPRAS</th>
+            <!--Ocupa todas las columnas-->
+          </tr>
+          <tr>
+            <th>Producto</th>
+            <th>Infromacion</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!--Producto 1-->
+          <tr>
+            <td class="col-Producto">
+              <strong>Tarjeta Grafica</strong><br />
+              <span>ID: 022201</span>
+            </td>
+            <td>
+              <strong>Modelo: RTX 4090</strong><br />
+              <span>Marca: NVIDIA</span>
+            </td>
+            <td>
+              <strong>Cantidad: 1</strong>
+            </td>
+            <td>
+              <strong>2500.00€</strong>
+            </td>
+          </tr>
+          <!--Fin de producto 1-->
+          <!--Producto 2-->
+          <tr>
+            <td class="col-Producto">
+              <strong>Tarjeta Grafica</strong><br />
+              <span>ID: 022201</span>
+            </td>
+            <td>
+              <strong>Modelo: RTX 4090</strong><br />
+              <span>Marca: NVIDIA</span>
+            </td>
+            <td>
+              <strong>Cantidad: 1</strong>
+            </td>
+            <td>
+              <strong>2500.00€</strong>
+            </td>
+          </tr>
+          <!--Fin de producto 2-->
+          <!--Producto 3-->
+          <tr>
+            <td class="col-Producto">
+              <strong>Tarjeta Grafica</strong><br />
+              <span>ID: 022201</span>
+            </td>
+            <td>
+              <strong>Modelo: RTX 4090</strong><br />
+              <span>Marca: NVIDIA</span>
+            </td>
+            <td>
+              <strong>Cantidad: 1</strong>
+            </td>
+            <td>
+              <strong>2500.00€</strong>
+            </td>
+          </tr>
+          <!--Fin de producto 3-->
+          <!--Producto 4-->
+          <tr>
+            <td class="col-Producto">
+              <strong>Tarjeta Grafica</strong><br />
+              <span>ID: 022201</span>
+            </td>
+            <td>
+              <strong>Modelo: RTX 4090</strong><br />
+              <span>Marca: NVIDIA</span>
+            </td>
+            <td>
+              <strong>Cantidad: 1</strong>
+            </td>
+            <td>
+              <strong>2500.00€</strong>
+            </td>
+          </tr>
+          <!--Fin de producto 4-->
+        </tbody>
+        <tfoot>
+          <tr>
+            <th class="encabezadoFIN" colspan="4">
+              <strong>Total: 10 000€</strong>
+            </th>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="formulario">
+      <h2>Formularios</h2>
+      <form action="send-EnvioData">
+        <div class="envio">
+          <h3>Formulario de Envio</h3>
+
+          <label for="nombre">Nombe del Cliente</label> <br />
+          <input
+            type="text"
+            name="nombre"
+            id="nombreCliente_ID"
+            maxlength="70"
+            size="80"
+            placeholder="Entre su nombre completo"
+            required
+          /><br />
+          <label for="direccion">Calle</label> <br />
+          <input
+            type="text"
+            name="calle"
+            id="calle_ID"
+            maxlength="50"
+            size="60"
+            required
+            placeholder="Entre su calle"
+          />
+          <br />
+          <label for="portal">Numero de Portal</label> <br />
+          <input
+            type="text"
+            name="portal"
+            id="portal_ID"
+            maxlength="4"
+            required
+            placeholder="ej. #0000"
+          />
+          <br />
+          <label for="piso-puerta">Piso/Puerta</label> <br />
+          <input
+            type="text"
+            name="piso-puerta"
+            id="piso-puerta_ID"
+            maxlength="20"
+            size="30"
+          /><br />
+          <label for="provincia">Provincia</label> <br />
+          <input
+            type="text"
+            name="provincia"
+            id="provincia_ID"
+            maxlength="30"
+            size="35"
+            required
+          />
+          <br />
+          <label for="cp">Codigo Postal</label> <br />
+          <input
+            type="text"
+            name="cp"
+            id="cp_ID"
+            maxlength="6"
+            required
+            placeholder="ej. 00000"
+          />
+          <br />
+          <label for="pais">Pais</label> <br />
+          <input
+            type="text"
+            name="pais"
+            id="pais_ID"
+            maxlength="30"
+            size="35"
+            required
+          /><br />
+        </div>
+        <div class="pago">
+            <label for="metodo-Pago">Metodo de Pago</label> <br>
+            <input type="radio" name="metodo-pago1" id="metodo-pago1" checked> 
+            <input class= "icoPago" type="image" src="https://www.urbantool.com/wp-content/uploads/2016/12/paypal-logo-png.png" alt="icono paypal">
+            <input type="radio" name="metodo-pago2" id="metodo-pago2"> 
+            <input type="image" src="https://cdn-icons-png.flaticon.com/512/194/194509.png" alt="icono tarjeta" width="30px">
+            <input type="radio" name="metodo-pago3" id="metodo-pago3"> 
+            <input class= "icoPago" type="image" src="https://cdn.worldvectorlogo.com/logos/google-pay-2.svg" alt="icono googlepay">
+            <br><br>
+            <label for="username">Nombre del propietario de la cuenta</label> <br>
+            <input type="text" name="username" id="username_ID" maxlength="50" size="60" required placeholder="Entre el nombre compelto del propietario de la cuenta"> <br>
+            <label for="cardNumber">Numero de la cuenta</label> <br>
+            <input type="text" name="cardNumber" id="cardNumber_ID" maxlength="19" required placeholder="ej. 0000 0000 0000 0000"> <br>
+            <label for="expDATE">Fecha de caducidad</label> <br>
+            <input type="text" name="expDATE" id="expDATE_ID" required placeholder="MM/AA" maxlength="5"> <br>
+            <label for="cvv">CVV</label> <br>
+            <input type="text" name="cvv" id="cvv_ID" required placeholder="ej. 000" maxlength="3"> <br>
+            <input class="botonPagar" type="submit" value="Proceder al pago">
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
