@@ -12,9 +12,22 @@ namespace Tema4_POOyArrays
 {
     public partial class Form1 : Form
     {
+
+        private Sala[] cine;
         public Form1()
         {
             InitializeComponent();
+        }
+
+        public Form1(Sala[] cine)
+        {
+            InitializeComponent();
+            this.cine = cine;
+
+            for (int i = 1; i <= cine.Length; i++)
+            {
+                cbSala.Items.Add("Sala " + i);
+            }
         }
 
         private void btnTerminado_Click(object sender, EventArgs e)
@@ -23,6 +36,7 @@ namespace Tema4_POOyArrays
             int aforo = (int)nudAforo.Value;
             int ocupadas = (int)nudAforo.Value;
             float precio = 0f;
+            int posicion;
 
             if (rb5.Checked)
             {
@@ -38,7 +52,18 @@ namespace Tema4_POOyArrays
             }
 
             Sala uno = new Sala(titulo, aforo, ocupadas, precio);
-            limpiar();
+            posicion = cbSala.SelectedIndex;
+
+            if (posicion != -1)
+            {
+                cine[posicion] = uno;
+                limpiar();
+            }
+            else
+            {
+                MessageBox.Show("Selecciona una sala primero");
+            }
+
         }
         private void limpiar()
         {
