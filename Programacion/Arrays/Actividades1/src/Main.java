@@ -5,25 +5,25 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
 //        //EJERCICIO 1
-        double[] numeros = new double[4];
-
-        for(int i = 0; i < numeros.length; i++){
-            System.out.println("Dime un numero");
-            numeros[i] = sc.nextDouble();
-            sc.nextLine();
-        }
-
-        double total = 0;
-        for (int i = 0; i < numeros.length; i++){
-            total += numeros[i];
-        }
-
-        System.out.println("La media de tus numeros es: " + total / numeros.length);
-
-        for (double num: numeros){
-            System.out.println(numeros[num]);
-        }
-        System.out.println("Me has dado los siguentes valores" + numeros[0] + " " + numeros[1] + " " + numeros[2] + " " + numeros[3]);
+//        double[] numeros = new double[4];
+//
+//        for(int i = 0; i < numeros.length; i++){
+//            System.out.println("Dime un numero");
+//            numeros[i] = sc.nextDouble();
+//            sc.nextLine();
+//        }
+//
+//        double total = 0;
+//        for (int i = 0; i < numeros.length; i++){
+//            total += numeros[i];
+//        }
+//
+//        System.out.println("La media de tus numeros es: " + total / numeros.length);
+//
+//        for (double num: numeros){
+//            System.out.println(num);
+//        }
+//        System.out.println("Me has dado los siguentes valores" + numeros[0] + " " + numeros[1] + " " + numeros[2] + " " + numeros[3]);
 
 //        //EJERCICIO 2
 //        int[] numeros2 = new int[10];
