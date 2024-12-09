@@ -80,6 +80,7 @@
             this.cbEligeSala.Name = "cbEligeSala";
             this.cbEligeSala.Size = new System.Drawing.Size(121, 28);
             this.cbEligeSala.TabIndex = 4;
+            this.cbEligeSala.SelectedIndexChanged += new System.EventHandler(this.cbEligeSala_SelectedIndexChanged);
             // 
             // btnVender
             // 
@@ -89,6 +90,7 @@
             this.btnVender.TabIndex = 5;
             this.btnVender.Text = "Vender";
             this.btnVender.UseVisualStyleBackColor = true;
+            this.btnVender.Click += new System.EventHandler(this.btnVender_Click);
             // 
             // btnVaciar
             // 
@@ -98,6 +100,7 @@
             this.btnVaciar.TabIndex = 6;
             this.btnVaciar.Text = "Vaciar";
             this.btnVaciar.UseVisualStyleBackColor = true;
+            this.btnVaciar.Click += new System.EventHandler(this.btnVaciar_Click);
             // 
             // lblIngresosTotales
             // 

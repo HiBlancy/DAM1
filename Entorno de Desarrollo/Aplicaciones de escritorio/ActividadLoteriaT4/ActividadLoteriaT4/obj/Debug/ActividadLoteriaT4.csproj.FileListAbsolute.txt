@@ -1,0 +1,10 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\bin\Debug\ActividadLoteriaT4.exe.config
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\bin\Debug\ActividadLoteriaT4.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\bin\Debug\ActividadLoteriaT4.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\obj\Debug\ActividadLoteriaT4.csproj.AssemblyReference.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\obj\Debug\ActividadLoteriaT4.Form1.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\obj\Debug\ActividadLoteriaT4.Properties.Resources.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\obj\Debug\ActividadLoteriaT4.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\obj\Debug\ActividadLoteriaT4.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\obj\Debug\ActividadLoteriaT4.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Aplicaciones de escritorio\ActividadLoteriaT4\ActividadLoteriaT4\obj\Debug\ActividadLoteriaT4.pdb
