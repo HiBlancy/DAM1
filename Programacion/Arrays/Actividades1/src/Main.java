@@ -73,15 +73,15 @@ public class Main {
 //            System.out.println("Número de mes inválido. Por favor, ingrese un número entre 1 y 12");
 //        }
 
-        //EJERCICIO 5
-        char[] letraDNI = {'T', 'R', 'W', 'A', 'G', 'M', 'Y', 'F', 'P', 'D', 'X', 'B', 'N', 'J', 'Z', 'S', 'Q', 'V', 'H', 'L', 'C', 'K', 'E'};
-        System.out.println("Dime tu DNI sin la letra");
-        int DNI = sc.nextInt();
-        sc.nextLine();
-
-        char letra = CalcularLetra(DNI, letraDNI);
-
-        System.out.println("Tu DNI completo es: " + DNI + letra);
+//        //EJERCICIO 5
+//        char[] letraDNI = {'T', 'R', 'W', 'A', 'G', 'M', 'Y', 'F', 'P', 'D', 'X', 'B', 'N', 'J', 'Z', 'S', 'Q', 'V', 'H', 'L', 'C', 'K', 'E'};
+//        System.out.println("Dime tu DNI sin la letra");
+//        int DNI = sc.nextInt();
+//        sc.nextLine();
+//
+//        char letra = CalcularLetra(DNI, letraDNI);
+//
+//        System.out.println("Tu DNI completo es: " + DNI + letra);
 
 
         //EJERCICIO 6
@@ -113,6 +113,8 @@ public class Main {
         }
 
         //EJERCICIO 7
+
+        String [] nombres = new String[];
     }
 
     //CLASE PARA EJERCICIO 5
