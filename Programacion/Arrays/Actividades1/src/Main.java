@@ -6,7 +6,8 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         Random random = new Random();
 
-        //EJERCICIO 1
+<<<<<<< Programacion/Arrays/Actividades1/src/Main.java
+//        //EJERCICIO 1
 //        double[] numeros = new double[4];
 //
 //        for(int i = 0; i < numeros.length; i++){
@@ -27,7 +28,11 @@ public class Main {
 //        }
 //        System.out.println("Me has dado los siguentes valores" + numeros[0] + " " + numeros[1] + " " + numeros[2] + " " + numeros[3]);
 
+<<<<<<< Programacion/Arrays/Actividades1/src/Main.java
+//        //EJERCICIO 2
+=======
         //EJERCICIO 2
+>>>>>>> Programacion/Arrays/Actividades1/src/Main.java
 //        int[] numeros2 = new int[10];
 //
 //        for(int i = 0; i < numeros2.length; i++){
