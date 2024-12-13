@@ -1,12 +1,11 @@
 import java.util.Random;
 import java.util.Scanner;
+import Models.Articulo;
 
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         Random random = new Random();
-
-<<<<<<< Programacion/Arrays/Actividades1/src/Main.java
 //        //EJERCICIO 1
 //        double[] numeros = new double[4];
 //
@@ -28,11 +27,7 @@ public class Main {
 //        }
 //        System.out.println("Me has dado los siguentes valores" + numeros[0] + " " + numeros[1] + " " + numeros[2] + " " + numeros[3]);
 
-<<<<<<< Programacion/Arrays/Actividades1/src/Main.java
-//        //EJERCICIO 2
-=======
         //EJERCICIO 2
->>>>>>> Programacion/Arrays/Actividades1/src/Main.java
 //        int[] numeros2 = new int[10];
 //
 //        for(int i = 0; i < numeros2.length; i++){
@@ -148,29 +143,29 @@ public class Main {
 
         //EJERCICIO 8
         int opcion;
-        Articulo[] articulos = new Articulo[100];
+        Articulo[] listaArticulos = new Articulo[10];
         int numArticulos = 0;
         do {
             opcion = mostrarMenu();
 
             switch (opcion) {
                 case 1:
-                    listado(articulos, numArticulos);
+                    listado(listaArticulos);
                     break;
                 case 2:
-                    alta(articulos, numArticulos);
+                    alta(listaArticulos);
                     break;
                 case 3:
-                    baja(articulos, numArticulos);
+                    baja(listaArticulos);
                     break;
                 case 4:
-                    modificacion(articulos, numArticulos);
+                    modificacion(listaArticulos);
                     break;
                 case 5:
-                    entradaMercancia(articulos, numArticulos);
+                    entradaMercancia(listaArticulos);
                     break;
                 case 6:
-                    salidaMercancia(articulos, numArticulos);
+                    salidaMercancia(listaArticulos);
                     break;
                 case 7:
                     System.out.println("Hasta luego");
@@ -264,131 +259,128 @@ public class Main {
             System.out.println("6. Salida de mercancia");
             System.out.println("7. Salir");
 
-            int opcion = sc.nextInt();
+            int op = sc.nextInt();
             sc.nextLine();
 
-            return opcion;
+            return op;
         }
 
-        private static void listado (Articulo[] articulos, int numArticulos) {
-            if (numArticulos == 0) {
-                System.out.println("Alamcen vacio");
-            } else {
-                System.out.println("En el almacen hay: ");
-                for (Articulo articulo : articulos) {
-                    System.out.println(articulo);
-                }
+        private static void listado (Articulo[] articulos) {
+            for(Articulo a: articulos){
+                System.out.println(a);
             }
         }
 
-        private static void alta (Articulo[] articulos, int numArticulos) {
-        Scanner sc = new Scanner(System.in);
-            if (numArticulos >= 100) {
-                System.out.println("Almacen lleno");
-                return;
-            }
+        private static void alta (Articulo[] articulos) {
+            Scanner sc = new Scanner(System.in);
+            Articulo art = new Articulo();
 
             System.out.print("Codigo del articulo: ");
-            String codigo = sc.nextLine();
-
-            for (int i = 0; i < numArticulos; i++) {
-                if (articulos[i].getCodigo().equals(codigo)) {
-                    System.out.println("Error: Ya existe un articulo con ese codigo");
-                    return;
-                }
-            }
+            art.setCodigo(sc.nextInt());
+            sc.nextLine();
 
             System.out.print("Descripcion: ");
-            String descripcion = sc.nextLine();
+            art.setDescripcion(sc.nextLine());
+
             System.out.print("Precio de compra: ");
-            double precioCompra = sc.nextDouble();
+            art.setPrecioCompra(sc.nextDouble());
+            sc.nextLine();
+
             System.out.print("Precio de venta: ");
-            double precioVenta = sc.nextDouble();
+            art.setPrecioVenta(sc.nextDouble());
+            sc.nextLine();
+
             System.out.print("Stock inicial: ");
-            int stock = sc.nextInt();
+            art.setStock(sc.nextInt());
             sc.nextLine();
 
-            for (Articulo articulo : articulos) {
-                new Articulo(codigo, descripcion, precioCompra, precioVenta, stock);
-                break;
+            for(int i = 0; i < articulos.length; i++){
+                if(articulos[i] == null){
+                    articulos[i] = art;
+                    break;
+                }
             }
-            System.out.println("Articulo añadido correctamente");
         }
 
-        private static void baja (Articulo[] articulos, int numArticulos) {
+        private static void baja (Articulo[] articulos) {
+            int posicion = buscarPorCodigo(articulos);
+
+            if(posicion == -1){
+                System.out.println("El articulo no existe");
+            }else{
+                for(int i = posicion; i < articulos.length - 1; i++){
+                    articulos[i] = articulos[i + 1];
+                    articulos[i + 1] = null;
+                }
+            }
+        }
+
+        private static int buscarPorCodigo(Articulo[] articulos){
             Scanner sc = new Scanner(System.in);
-            System.out.print("Dime el codigo del articulo que quieres eliminar");
-            int codigo = sc.nextInt();
+            System.out.print("Dime el codigo del articlo");
+            int cod = sc.nextInt();
             sc.nextLine();
+            int posicion = -1;
 
-            for (int i = codigo; i < articulos.length - 1; i++) {
-                articulos[i] = articulos[i + i];
-                articulos[i + 1] = null;
-
-            }
-            System.out.println("Error: No se encontró ningun articulo con ese codigo");
-        }
-
-        private static void modificacion (Articulo[] articulos, int numArticulos) {
-            Scanner sc = new Scanner(System.in);
-            System.out.print("Introduzca el código del articulo a modificar: ");
-            String codigo = sc.nextLine();
-
-            for (int i = 0; i < numArticulos; i++) {
-                if (articulos[i].getCodigo().equals(codigo)) {
-                    System.out.print("Nueva descripcion (actual: " + articulos[i].getDescripcion() + "): ");
-                    articulos[i].setDescripcion(sc.nextLine());
-                    System.out.print("Nuevo precio de compra (actual: " + articulos[i].getPrecioCompra() + "): ");
-                    articulos[i].setPrecioCompra(sc.nextDouble());
-                    System.out.print("Nuevo precio de venta (actual: " + articulos[i].getPrecioVenta() + "): ");
-                    articulos[i].setPrecioVenta(sc.nextDouble());
-                    System.out.print("Nuevo stock (actual: " + articulos[i].getStock() + "): ");
-                    articulos[i].setStock(sc.nextInt());
-                    sc.nextLine();
-
-                    System.out.println("Articulo modificado correctamente");
-                    return;
+            for(int i = 0; i < articulos.length; i++){
+                if(articulos[i].getCodigo() == cod){
+                    posicion = i;
+                    break;
                 }
             }
-            System.out.println("Error: No se encontró ningun artículo con ese codigo");
+            return posicion;
         }
 
-        private static void entradaMercancia (Articulo[] articulos, int numArticulos) {
+        private static void modificacion (Articulo[] articulos) {
             Scanner sc = new Scanner(System.in);
-            System.out.print("Introduzca el código del articulo: ");
-            String codigo = sc.nextLine();
+            int posicion = buscarPorCodigo(articulos);
 
-            for (int i = 0; i < numArticulos; i++) {
-                if (articulos[i].getCodigo().equals(codigo)) {
-                    System.out.print("Cantidad a añadir: ");
-                    int cantidad = sc.nextInt();
-                    sc.nextLine();
+            if(posicion == -1){
+                System.out.print("No existe ese producto");
+            }else{
+                System.out.print("Dime la descripcion");
+                articulos[posicion].setDescripcion(sc.nextLine());
 
-                    articulos[i].incrementarStock(cantidad);
-                    System.out.println("Stock actualizado correctamente.");
-                    return;
-                }
+                System.out.print("Dime el precio de compra");
+                articulos[posicion].setPrecioCompra(sc.nextDouble());
+                sc.nextLine();
+
+                System.out.print("Dime el precio de venta");
+                articulos[posicion].setPrecioVenta(sc.nextDouble());
+                sc.nextLine();
+
+                System.out.print("Dime el stock");
+                articulos[posicion].setStock(sc.nextInt());
+                sc.nextLine();
             }
-            System.out.println("Error: No se encontró ningun articulo con ese codigo");
         }
 
-        private static void salidaMercancia (Articulo[] articulos, int numArticulos) {
+        private static void entradaMercancia (Articulo[] articulos) {
             Scanner sc = new Scanner(System.in);
-            System.out.print("Introduzca el codigo del articulo: ");
-            String codigo = sc.nextLine();
+            int posicion = buscarPorCodigo(articulos);
 
-            for (int i = 0; i < numArticulos; i++) {
-                if (articulos[i].getCodigo().equals(codigo)) {
-                    System.out.print("Cantidad a retirar: ");
-                    int cantidad = sc.nextInt();
-                    sc.nextLine();
+            if(posicion == -1){
+                System.out.print("No existe ese producto");
+            }else{
+                System.out.print("Que cantidad quieres agregar");
+                int cantidad = sc.nextInt();
+                sc.nextLine();
+                articulos[posicion].agregarStock(cantidad);
+            }
+        }
 
-                    if (articulos[i].decrementarStock(cantidad)) {
-                        System.out.println("Stock actualizado correctamente");
-                    } else {
-                        System.out.println("Error: No hay suficiente stock para retirar esa cantidad");
-                    }
-                }
+        private static void salidaMercancia (Articulo[] articulos) {
+            Scanner sc = new Scanner(System.in);
+            int posicion = buscarPorCodigo(articulos);
+
+            if(posicion == -1){
+                System.out.print("No existe ese producto");
+            }else{
+                System.out.print("Que cantidad quieres quitar");
+                int cantidad = sc.nextInt();
+                sc.nextLine();
+                articulos[posicion].quitarStock(cantidad);
             }
         }
     }
+

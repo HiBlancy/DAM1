@@ -1,12 +1,14 @@
-class Articulo {
-    private String codigo;
+package Models;
+
+public class Articulo {
+    private int codigo;
     private String descripcion;
     private double precioCompra;
     private double precioVenta;
     private int stock;
 
     // Constructor
-    public Articulo(String codigo, String descripcion, double precioCompra, double precioVenta, int stock) {
+    public Articulo(int codigo, String descripcion, double precioCompra, double precioVenta, int stock) {
         this.codigo = codigo;
         this.descripcion = descripcion;
         this.precioCompra = precioCompra;
@@ -19,8 +21,12 @@ class Articulo {
     }
 
     // Getters y setters
-    public String getCodigo() {
+    public int getCodigo() {
         return codigo;
+    }
+
+    public void setCodigo(int codigo){
+        this.codigo = codigo;
     }
 
     public String getDescripcion() {
@@ -55,15 +61,26 @@ class Articulo {
         this.stock = stock;
     }
 
-    public void incrementarStock(int cantidad) {
-        this.stock += cantidad;
+    @Override
+    public String toString() {
+        return "Articulo{" +
+                "codigo = " + codigo +
+                ", descripcion = '" + descripcion + '\'' +
+                ", precioCompra = " + precioCompra +
+                ", precioVenta = " + precioVenta +
+                ", stock=" + stock +
+                '}';
     }
 
-    public boolean decrementarStock(int cantidad) {
-        if (cantidad > this.stock) {
-            return false;
+    public void agregarStock(int cantidad){
+        this.stock += stock;
+    }
+
+    public void quitarStock(int cantidad){
+        if(cantidad > this.stock){
+            System.out.println("");
+        }else{
+            this.stock -= stock;
         }
-        this.stock -= cantidad;
-        return true;
     }
 }
