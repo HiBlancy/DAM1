@@ -1,3 +1,5 @@
+package models;
+
 public class Persona {
     private String nombre;
     private int votos;
@@ -7,9 +9,9 @@ public class Persona {
 
     }
 
-    public Persona(String nombre, int votos){
+    public Persona(String nombre) {
         this.nombre = nombre;
-        this.votos = votos;
+        this.votos = 0;
     }
 
     public String getNombre(){
@@ -26,5 +28,9 @@ public class Persona {
 
     public void setVotos(int votos){
         this.votos = votos;
+    }
+
+    public void incrementarVoto() {
+        this.votos++;
     }
 }
