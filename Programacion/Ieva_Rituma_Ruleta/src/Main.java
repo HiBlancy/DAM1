@@ -14,10 +14,21 @@ public class Main {
             }
         }
         colores[0] = "VERDE";
+    }
+
+    /*Utilizar un menu para seleccionar que tipo de apuesta se va a realizar
+    * todo: hacer que se apueste tambien dinero en la misma funcion?*/
+    public static int menu(){
+        Scanner sc = new Scanner(System.in);
 
         System.out.println("Inicio del juego, a que apuestas");
         System.out.println("1. Color (ROJO/NEGRO)");
         System.out.println("2. Par o impar");
         System.out.println("3. Numero (0-36)");
+
+        int op = sc.nextInt();
+        sc.nextLine();
+
+        return op;
     }
 }
