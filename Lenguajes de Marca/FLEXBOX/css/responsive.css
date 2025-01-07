@@ -1,0 +1,71 @@
+body{
+    background-color: darkblue;
+    color: aliceblue;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.container .infoBasic{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    color: black;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.container .infoBasic .info_basic{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 480px){
+    h2{
+        font-size: 2em;
+    }
+    p{
+        font-size: 1.5em;
+    }
+    .container{
+        flex-direction: column;
+    }
+    .container .infoBasic{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: white;
+        color: black;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 10px;
+    }
+}
+
+
+
+
+/* @media (max-width: 768px){
+    body{
+        background-color: darkred;
+        color: aquamarine;
+    }
+}
+*/
+
+/*
+400 movil
+600 movil
+
+768 tablet
+900 tablet y desktop
+
+1200 escritorio
+*/
