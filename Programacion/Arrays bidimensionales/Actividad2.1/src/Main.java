@@ -5,21 +5,21 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         double[][] notas = new double[4][5];
 
-        for (int i = 0; i < 4; i++) {
-            System.out.println("Introduce las notas para el " + "Alumno " + (i + 1) + ":");
-            for (int j = 0; j < 5; j++) {
-                System.out.print("  Asignatura " + (j + 1) + ": ");
+        for (int i = 0; i < notas.length; i++) {
+            System.out.println("Notas del alumno " + (i + 1));
+            for (int j = 0; j < notas[j].length; j++) {
+                System.out.print("Asignatura " + (j + 1));
                 notas[i][j] = sc.nextDouble();
+                sc.nextLine();
             }
         }
 
-        // Procesar las notas para cada alumno
-        for (int i = 0; i < 4; i++) {
+        for (int i = 0; i < notas[i].length; i++) {
             double suma = 0;
-            double min = notas[i][0]; // Inicializamos con el primer elemento de la fila
-            double max = notas[i][0]; // Inicializamos con el primer elemento de la fila
+            double min = notas[i][0];
+            double max = notas[i][0];
 
-            for (int j = 0; j < 5; j++) {
+            for (int j = 0; j < notas[j].length; j++) {
                 double nota = notas[i][j];
                 suma += nota;
 
@@ -31,13 +31,12 @@ public class Main {
                 }
             }
 
-            double media = suma / 5;
+            double media = suma / notas[i].length;
 
-            // Mostrar resultados para cada alumno
             System.out.println("Alumno " + (i + 1) + ":");
-            System.out.println("  Nota mínima: " + min);
-            System.out.println("  Nota máxima: " + max);
-            System.out.println("  Nota media: " + media);
+            System.out.println("Nota minima: " + min);
+            System.out.println("Nota maxima: " + max);
+            System.out.println("Nota media: " + media);
         }
     }
 }

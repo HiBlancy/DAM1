@@ -8,8 +8,9 @@ public class Main {
         for (int i = 0; i < matrizNumeros.length; i++){
             for(int j = 0; j < matrizNumeros[i].length; j++){
                 matrizNumeros[i][j] = rand.nextInt(1, 50);
-                System.out.println(matrizNumeros[i][j] + "");
+                System.out.print(matrizNumeros[i][j] + " ");
             }
+            System.out.println();
         }
     }
 }
