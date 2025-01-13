@@ -7,9 +7,9 @@ public class Main {
 
         double sumaValores = 0;
 
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < numeros.length; i++) {
             System.out.println("Valores de la " + (i + 1) + " fila");
-            for (int j = 0; j < 3; j++) {
+            for (int j = 0; j < numeros[i].length; j++) {
                 System.out.print("Valores de la " + (j + 1) + " columna");
                 numeros[i][j] = sc.nextDouble();
                 sumaValores = sumaValores + numeros[i][j];
@@ -18,13 +18,17 @@ public class Main {
         }
 
         //Calcule la media de todos los valores
-        double mediaNum = sumaValores / 9;
+        // solo en las matrices legurales se puede obtener su cantidad de numeros de esta manera
+        double mediaNum = sumaValores / numeros.length * numeros[0].length;
 
         double min = numeros[0][0];
         double max = numeros[0][0];
 
         double sumaDiDes = 0;
         double sumaDiAsc = 0;
+
+        double sumaDiSup = 0;
+        double sumaDiInf = 0;
 
         //Calcule el valor mínimo y el máximo de todos los valores
         for (int i = 0; i < 3; i++) {
@@ -38,9 +42,36 @@ public class Main {
                     max = nums;
                 }
             }
+        }
 
-            sumaDiDes = numeros[0][0] + numeros[1][1] + numeros[2][2];
-            sumaDiAsc = numeros[0][2] + numeros[1][1] + numeros[2][0];
+        //suma valores descentente
+        for(int i = 0; i < numeros.length; i++){
+            sumaDiDes += numeros[i][i];
+        }
+
+        //suma valores ascendentes
+        for(int i = numeros.length - 1, j = 0; i >= 0; i--, j++){
+                sumaDiAsc += numeros[i][j];
+        }
+
+        //Sumar los valores que están por encima de la diagonal descendente.
+        for(int i = 0; i < numeros.length; i++){
+            for(int j = 0; j < numeros[i].length; j++){
+                //si el num de la columna es mayor que el num de la fila
+                if(j > i){
+                    sumaDiSup += numeros[i][j];
+                }
+            }
+        }
+
+        //Sumar los valores que están por debajo de la diagonal descendente.
+        for(int i = 0; i < numeros.length; i++){
+            for(int j = 0; j < numeros[i].length; j++){
+                //si el num de la columna es menor que el num de la fila
+                if(j < i){
+                    sumaDiInf += numeros[i][j];
+                }
+            }
         }
 
         System.out.println("La media de todos los valores es: " + mediaNum);
@@ -48,10 +79,7 @@ public class Main {
         System.out.println("Num maximo: " + max);
         System.out.println("Suma valores diagonal descendente: " + sumaDiDes);
         System.out.println("Suma valores diagonal ascendente: " + sumaDiAsc);
-
-        /*
-• Sumar los valores que están por encima de la diagonal descendente.
- • Sumar los valores que están por debajo de la diagonal descendente.
-*/
+        System.out.println("Suma valores diagonal superior descendiente: " + sumaDiSup);
+        System.out.println("Suma valores diagonal inferior descendiente: " + sumaDiInf);
     }
 }

@@ -1,0 +1,9 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\obj\Debug\Actividad3raya.csproj.AssemblyReference.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\obj\Debug\Actividad3raya.Properties.Resources.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\obj\Debug\Actividad3raya.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\obj\Debug\Actividad3raya.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\bin\Debug\Actividad3raya.exe.config
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\bin\Debug\Actividad3raya.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\bin\Debug\Actividad3raya.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\obj\Debug\Actividad3raya.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\Actividad3raya\Actividad3raya\obj\Debug\Actividad3raya.pdb

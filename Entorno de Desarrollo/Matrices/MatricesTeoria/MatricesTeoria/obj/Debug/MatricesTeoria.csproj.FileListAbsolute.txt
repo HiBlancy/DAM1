@@ -1,0 +1,9 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\bin\Debug\MatricesTeoria.exe.config
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\bin\Debug\MatricesTeoria.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\bin\Debug\MatricesTeoria.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\obj\Debug\MatricesTeoria.csproj.AssemblyReference.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\obj\Debug\MatricesTeoria.Properties.Resources.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\obj\Debug\MatricesTeoria.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\obj\Debug\MatricesTeoria.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\obj\Debug\MatricesTeoria.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Matrices\MatricesTeoria\MatricesTeoria\obj\Debug\MatricesTeoria.pdb
