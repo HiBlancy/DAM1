@@ -108,3 +108,15 @@ SELECT first_name, last_name FROM Athlete ORDER BY first_name DESC, last_name DE
 
 -- Ejercicio 9
 SELECT result FROM Final_result WHERE result >= INTERVAL '3 hours' ORDER BY result DESC;
+
+-- Ejercicio 10
+SELECT a.last_name, a.first_name, fin.place FROM Athlete a JOIN Final_result fin ON a.Athlete_id = fin.Athlete_id WHERE fin.place <= 3;
+
+-- Ejercicio 11
+SELECT c.name AS competition_name, c.year, d.name AS discipline_name FROM Competition c JOIN Event e ON c.Competition_id = e.Competition_id JOIN Discipline d ON e.Discipline_id = d.Discipline_id WHERE d.name LIKE '%Maratón%';
+
+-- Ejercicio 12
+SELECT d.name AS discipline_name, e.final_date, e.location, fr.result FROM Discipline d LEFT JOIN Event e ON d.Discipline_id = e.Discipline_id LEFT JOIN Final_result fr ON e.Event_id = fr.Event_id AND fr.Athlete_id = 14189197 WHERE d.is_men IS TRUE;
+
+-- Ejercicio 13
+SELECT c.name AS competition_name, COUNT(*) AS events_held FROM Competition c JOIN Event e ON c.Competition_id = e.Competition_id GROUP BY c.name;
