@@ -27,9 +27,7 @@
       </ul>
     </div>
     <div class="container">
-      contenedor
       <section class="first-new">
-        primera noticia
         <div class="col">
           <h2>
             De mapas cerebrales a puentes vivos: las innovaciones que
@@ -45,14 +43,16 @@
           />
           <div class="photo-footer">
             <p>Un científico utilizando una pipeta en un laboratorio.</p>
-            <p>nicolas_ (Getty Images)</p>
+            <strong>nicolas_ (Getty Images)</strong>
           </div>
           <p>
             Energía solar proveniente del espacio, mapas genéticos del cerebro o
             puentes vivos capaces de autorrepararse: el panorama de la
-            investigación augura un año prometedor en 2025. Además, puede que
-            presenciemos avances que transformen nuestras ciudades en entornos
-            más verdes y limpios.
+            investigación augura un año prometedor en 2025.
+            <em>
+              Además, puede que presenciemos avances que transformen nuestras
+              ciudades en entornos más verdes y limpios.</em
+            >
           </p>
         </div>
         <div class="col">
@@ -71,6 +71,62 @@
           </p>
         </div>
       </section>
+      <!-- div.car-notice*3>h3+p+img 1 -->
+      <section class="noticiasDelDia">
+        <div class="card-notice">
+          <div class="notice-text">
+            <h3>Insecto mortal detectado en España</h3>
+            <img src="https://okdiario.com/img/2023/09/13/hormiga-roja-de-fuego2-635x358.jpg&quot;
+            alt="La hormiga roja de fuego amenaza a Europa">
+          </div>
+          <p>
+            Se ha confirmado la presencia en España de un insecto cuya picadura
+            puede ser letal. Las autoridades sanitarias han emitido alertas para
+            informar a la población sobre los riesgos asociados y las medidas
+            preventivas a tomar. <a href="#">Ver más...</a>
+          </p>
+        </div>
+        <div class="card-notice">
+          <div class="notice-text">
+            <h3>Hallazgo del primer mapa en 3D de la historia</h3>
+            <img
+            src="https://www.mundodeportivo.com/files/image_948_465/files/fp/uploads/2025/01/08/677ea93d09790.r_d.622-410-7406.jpeg&quot;
+            alt="El primer mapa en 3D de la historia: un hallazgo que cambia
+            todo lo que sabíamos">
+          </div>
+          <p>
+            Un reciente descubrimiento arqueológico ha sacado a la luz el que
+            podría ser el primer mapa tridimensional creado por la humanidad.
+            <a href="#">Ver más...</a>
+          </p>
+        </div>
+        <div class="card-notice">
+          <div class="notice-text">
+            <h3>
+              Moneda española alcanza valor superior al premio de la Lotería del
+              Niño
+            </h3>
+            <img
+            src="https://www.mundodeportivo.com/files/content_image_desktop_filter/uploads/2025/01/08/677eaeba97d0d.png&quot;
+            alt="Esta moneda te puede hacer ganar más de 1.000 euros">
+          </div>
+          <p>
+            Una moneda antigua de España ha sido tasada recientemente con un
+            valor que supera al del premio de la Lotería del Niño. Este hecho ha
+            despertado un gran interés entre coleccionistas y aficionados a la
+            numismática, <a href="#">Ver más...</a>.
+          </p>
+        </div>
+      </section>
     </div>
+    <script>
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+
+      menuToggle.addEventListener('click', () => {
+        menu.classList.toggle('show');
+      });
+
+    </script>
   </body>
 </html>

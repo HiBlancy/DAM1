@@ -4,6 +4,12 @@ body{
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
+h1, h2, h3, h4, h5, h6, a{
+    color: #2c2c2c;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
 .main-encabezado{
     display: flex;
     justify-content: space-between;
@@ -47,6 +53,7 @@ body{
 .main-menu ul li a{
     color: #2c2c2c;
     text-decoration: none;
+    padding: 5px;
 }
 
 .main-menu ul li a:hover{
@@ -81,13 +88,81 @@ body{
 
 .first-new .col h2{
     font-size: 2em;
-    font-weight: bold;
 }
 .first-new .col p{
     font-size: 1.2em;
-
+    text-align: justify;
 }
 
 .first-new .col img{
-    width: 100%;
+    width: 80%;
+}
+
+@media (max-width: 768px){
+    .main-encabezado{
+        flex-direction: column;
+        padding-bottom: 20px;
+    }
+    .main-encabezado .titulo{
+        margin: 0;
+    }
+    .main-menu ul{
+        flex-direction: column;
+    }
+    .first-new{
+        flex-direction: column;
+    }
+    .first-new .col{
+        width: 100%;
+    }
+    .first-new .col h2{
+        margin: 0;
+        font-size: 1.5em;
+        text-align: justify;
+    }
+    .first-new .col img{
+        width: 100%;
+    }
+    .first-new .col .photo-footer p, strong{
+        font-size: 0.6em;
+    }
+    .first-new .col p{
+        font-size: 1em;
+    }
+    .first-new .col p em{
+        font-size: 1em;
+        font-weight: bold;
+    }
+    noticiasDelDia .card-notice {
+        margin: 5px;
+        padding: 5px;
+        border: 1px solid #cecece;
+        background-color: #fffcee;
+        box-shadow: #cecece 2px 2px 5px;
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-between;
+        }
+        .noticiasDelDia .card-notice .notice-text {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        }
+        .noticiasDelDia .card-notice .notice-text h3 {
+        font-size: 1.2em;
+        margin: 0;
+        }
+        .noticiasDelDia .card-notice img {
+        width: 100px;
+        margin-right: 10px;
+        margin-left: 10px;
+        }
+        .noticiasDelDia .card-notice p {
+        font-size: 0.8em;
+        text-align: justify;
+        padding: 5px;
+        }
+
 }
