@@ -1,3 +1,4 @@
+import java.sql.SQLOutput;
 import java.util.Scanner;
 
 public class Main {
@@ -15,27 +16,27 @@ public class Main {
                 {1.5, 1.1, 1.1, 1.1}
         };
 
-        int [][] cantidad = {
-                {5, 5, 5, 5},
-                {5, 5, 5, 5},
-                {5, 5, 5, 5}
-        };
+        //Rellenar la array con valorea, también se puede hacer manualmente
+        int [][] cantidad = crearMatrizCantidad();
 
-        int opcion = 0;
+        double totalGanancias = 0;
+
+        int opcion;
         do{
             opcion = menu();
 
             switch (opcion){
                 case 1:
-                    comprar(nombre, precio, cantidad);
+                    totalGanancias += pedirGolosinas(nombre, precio, cantidad);
                     break;
                 case 2:
-                    mostrar(nombre, cantidad);
+                    mostrarGolosinas(nombre, precio);
                     break;
                 case 3:
-                    rellenar(nombre, cantidad);
+                    rellenarGolosinas(cantidad);
                     break;
                 case 4:
+                    System.out.printf("Total ganancias: " + totalGanancias);
                     System.out.printf("Hasta luego");
                     break;
                 default:
@@ -44,6 +45,19 @@ public class Main {
             }
         }
         while(opcion != 4);
+    }
+
+    //Matriz que crea enteros, la rellena y la devuelve
+    private static int[][] crearMatrizCantidad(){
+        int[][] matriz = new int[4][4];
+
+        for (int i = 0; i < matriz.length; i++){
+            for (int j = 0; j < matriz[i].length; j++){
+                matriz[i][j] = 5;
+            }
+        }
+
+        return matriz;
     }
 
     public static int menu(){
@@ -58,30 +72,75 @@ public class Main {
         return op;
     }
 
-    public static void comprar(String nombre[][], double precio [][], int cantidad[][]){
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Introduce la fila de la golosina (0-3)");
-        int fila = sc.nextInt();
-        System.out.println("Introduce la columna de la golosina (0-3)");
-        int columna = sc.nextInt();
+    public static double pedirGolosinas (String[][] nombres, double[][] precios, int[][] cantidades){
+        int[] pos = pedirCodigo();
+        int fila = pos[0];
+        int columna = pos [1];
 
-        if (fila >= 0 && fila < nombre.length && columna >= 0 && columna < nombre[0].length) {
-            if (cantidad[fila][columna] > 0) {
-                System.out.printf("Has comprado " + nombre[fila][columna] +" por " + precio[fila][columna] + "€");
-                cantidad[fila][columna]--;
-            } else {
-                System.out.println("Lo siento, esa golosina esta agotada");
+        //Acceder a la posicion de la matriz
+        if(cantidades[pos[0]][pos[1]] <= 0){
+            System.out.printf("No quedan " + nombres[pos[0]][pos[1]]);
+        }else{
+            int cantidad = pedirCantidad();
+
+            //Comprobar stock
+            if(cantidades[fila][columna] < cantidad){
+                System.out.printf("No quedan tantos" + nombres[pos[0]][pos[1]]);
+            }else{
+                cantidades[fila][columna] -= cantidad;
+                return precios[fila][columna] * cantidad;
             }
-        } else {
-            System.out.println("Selección incorrecta");
+        }
+        return 0;
+    }
+
+    public static int[] pedirCodigo(){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Dime el codigo de la golosina");
+        int codigo = sc.nextInt();
+        sc.nextLine();
+
+        //Array para poder devolver los 2 valores de la posicion en la matriz
+        //Asumimos que fila va a estar en la posicion 0 y columna va a estar en la posicion 1 del array
+        int[] posicion = new int[2];
+        posicion[0] = codigo / 10;
+        posicion[1] = codigo % 10;
+
+        return posicion;
+    }
+
+    private static int pedirCantidad(){
+        Scanner sc = new Scanner(System.in);
+        System.out.printf("Dime la cantidad");
+        int cantidad = sc.nextInt();
+        sc.nextLine();
+        return cantidad;
+    }
+
+    public static void mostrarGolosinas(String[][] nombres, double [][] precios){
+        System.out.printf("----GOLOSINAS----")
+        for (int i = 0; i < nombres.length; i++){
+            for (int j = 0; j < nombres[i].length; j++){
+                System.out.printf("Nombre " + nombres[i][j]);
+                System.out.printf("Precio " + precios[i][j]);
+                System.out.printf(i +  "" + j);
+                System.out.printf("-----------------");
+            }
         }
     }
 
-    public static void mostrar(String nombre[][], int cantidad[][]){
+    public static boolean rellenarGolosinas(int[][] cantidades){
+        if(!autorizar()){
+            System.out.printf("Esta accion solo la puede realizar un tecnico");
+        }else{
+            int[] pos = pedirCodigo();
+            int cantidad = pedirCantidad();
 
+            cantidades[pos[0]][pos[1]] += cantidad;
+        }
     }
 
-    public static void rellenar(String nombre[][], int cantidad[][]){
+    public static boolean autorizar(){
         Scanner sc = new Scanner(System.in);
         String contra = "Maquina2021";
 
@@ -89,15 +148,10 @@ public class Main {
         String intento = sc.nextLine();
 
         if(intento.equals(contra)){
-            System.out.printf("Posicion de la golosiona a rellenar");
-            int pos = sc.nextInt();
-            sc.nextLine();
-            System.out.printf("Cantidad a rellenar");
-            int catidad = sc.nextInt();
-            sc.nextLine();
+            return true;
         }
         else{
-            System.out.printf("Contra incorrecta");
+            return false;
         }
     }
 }
