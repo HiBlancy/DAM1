@@ -1,34 +1,12 @@
-import java.sql.SQLOutput;
+import Models.Maquina;
+import Models.Posicion;
+
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Maquina[][] maquina = {
-                {
-                    new Maquina("KitKat", 1.1, 5),
-                    new Maquina("Chicles de fresa", 0.8, 5),
-                    new Maquina("Lacasitos", 1.5, 5),
-                    new Maquina("Palotes", 0.9, 5)
-                },
-                {
-                    new Maquina("Kinder Bueno", 1.8, 5),
-                    new Maquina("Bolsa variada Haribo", 1, 5),
-                    new Maquina("Cheetos", 1.2, 5),
-                    new Maquina("Twix", 1, 5)
-                },
-                {
-                    new Maquina("Kinder Choco", 1.8, 5),
-                    new Maquina("M&M'S", 1.3, 5),
-                    new Maquina("Papa Delta", 1.2, 5),
-                    new Maquina("Chicles de menta", 0.8, 5)
-                },
-                {
-                    new Maquina("Chicles Sandia", 1.5, 5),
-                    new Maquina("Crunch", 1.1, 5),
-                    new Maquina("Milkybar", 1.1, 5),
-                    new Maquina("KitKat Blanco", 1.1, 5)
-                };
-        };
+
+        Maquina[][] maquina = crearMatrizGolosionas();
 
         double totalGanancias = 0;
 
@@ -58,6 +36,30 @@ public class Main {
         while(opcion != 4);
     }
 
+    private static Maquina[][] crearMatrizGolosionas(){
+        Maquina[][] golosinas = new Maquina[4][4];
+
+        String[][] nombre = {
+                {"KitKat", "Chicles de fresa", "Lacasitos", "Palotes"},
+                {"Kinder Bueno", "Bolsa variada Haribo", "Chetoos", "Twix"},
+                {"Kinder Choco", "M&M'S", "Papa Delta", "Chicles de menta"},
+                {"Chicles Sandia", "Crunch", "Milkybar", "KitKat Blanco"} };
+        double[][] precio = {
+                {1.1, 0.8, 1.5, 0.9},
+                {1.8, 1, 1.2, 1},
+                {1.8, 1.3, 1.2, 0.8},
+                {1.5, 1.1, 1.1, 1.1}
+        };
+
+        for(int i = 0; i < golosinas.length; i++){
+            for(int j = 0; j < golosinas[i].length; j++){
+                golosinas[i][j] = new Maquina(nombre[i][j], precio[i][j], 5);
+            }
+        }
+
+        return golosinas;
+    }
+
     public static int menu(){
         Scanner sc = new Scanner(System.in);
         System.out.printf("Que quieres hacer?");
@@ -71,36 +73,34 @@ public class Main {
     }
 
     public static double pedirGolosinas (Maquina[][] golosinas){
-        int[] pos = pedirCodigo();
-        int fila = pos[0];
-        int columna = pos [1];
+        Posicion pos = pedirCodigo();
 
-        if(golosinas.getCantidad[pos[0]][pos[1]] <= 0){
-            System.out.printf("No quedan " + golosinas.getNombre[pos[0]][pos[1]]);
+        if(golosinas[pos.getFila()][pos.getColumna()].getCantidad() <= 0){
+            System.out.printf("No quedan " + golosinas[pos.getFila()][pos.getColumna()].getNombre());
         }else{
             int cantidad = pedirCantidad();
 
-            if(golosinas.getCantidad[fila][columna] < cantidad){
-                System.out.printf("No quedan tantos" + golosinas.getNombre[pos[0]][pos[1]]);
+            if(golosinas[pos.getFila()][pos.getColumna()].getCantidad() < cantidad){
+                System.out.printf("No quedan tantos" + golosinas[pos.getFila()][pos.getColumna()].getNombre());
             }else{
-                golosinas.getCantidad[fila][columna] -= cantidad;
-                return golosinas.getPrecio[fila][columna] * cantidad;
+                golosinas[pos.getFila()][pos.getColumna()].vender(cantidad);
+                return golosinas[pos.getFila()][pos.getColumna()].getPrecio() * cantidad;
             }
         }
         return 0;
     }
 
-    public static int[] pedirCodigo(){
+    private static Posicion pedirCodigo(){
         Scanner sc = new Scanner(System.in);
         System.out.println("Dime el codigo de la golosina");
         int codigo = sc.nextInt();
         sc.nextLine();
 
-        int[] posicion = new int[2];
-        posicion[0] = codigo / 10;
-        posicion[1] = codigo % 10;
+        Posicion pos = new Posicion();
+        pos.setFila(codigo / 10);
+        pos.setColumna(codigo % 10);
 
-        return posicion;
+        return pos;
     }
 
     private static int pedirCantidad(){
@@ -112,26 +112,25 @@ public class Main {
     }
 
     public static void mostrarGolosinas(Maquina[][] golosinas){
-        System.out.printf("----GOLOSINAS----")
-        for (int i = 0; i < nombres.length; i++){
-            for (int j = 0; j < nombres[i].length; j++){
-                System.out.printf("Nombre " + nombres[i][j]);
-                System.out.printf("Precio " + precios[i][j]);
-                System.out.printf(i +  "" + j);
-                System.out.printf("-----------------");
+        System.out.printf("----GOLOSINAS----");
+        for (int i = 0; i < golosinas.length; i++){
+            for (int j = 0; j < golosinas[i].length; j++){
+                golosinas[i][j].mostrarDato(i + "" + j);
             }
         }
     }
 
-    public static boolean rellenarGolosinas(Maquina[][] golosinas){
+    public static int rellenarGolosinas(Maquina[][] golosinas){
         if(!autorizar()){
             System.out.printf("Esta accion solo la puede realizar un tecnico");
         }else{
-            int[] pos = pedirCodigo();
+            Posicion pos = pedirCodigo();
             int cantidad = pedirCantidad();
 
-            cantidades[pos[0]][pos[1]] += cantidad;
+            golosinas[pos.getFila()][pos.getColumna()].rellenar(cantidad);
+            return cantidad;
         }
+        return 0;
     }
 
     public static boolean autorizar(){

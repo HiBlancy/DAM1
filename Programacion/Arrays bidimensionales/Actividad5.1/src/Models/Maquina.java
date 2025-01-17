@@ -1,3 +1,5 @@
+package Models;
+
 public class Maquina {
     private String nombre;
     private double precio;
@@ -35,5 +37,20 @@ public class Maquina {
 
     public void setCantidad(int cantidad) {
         this.cantidad = cantidad;
+    }
+
+    public void vender(int cantidad){
+        this.cantidad -= cantidad;
+    }
+
+    public void rellenar(int cantidad){
+        this.cantidad += cantidad;
+    }
+
+    public void mostrarDato(String codigo){
+        System.out.printf("Nombre " + this.nombre);
+        System.out.printf("Precio " + this.precio);
+        System.out.printf("Codigo" + codigo);
+        System.out.printf("-----------------");
     }
 }
