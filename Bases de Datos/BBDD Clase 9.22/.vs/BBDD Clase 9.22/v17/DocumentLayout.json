@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\IevaRituma\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\IevaRituma\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievarituma\\desktop\\dam\\bases de datos\\bbdd clase 9.22\\bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievarituma\\desktop\\dam\\bases de datos\\bbdd clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\IevaRituma\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -34,8 +34,7 @@
               "RelativeToolTip": "BBDD Clase 9.22\\Form1.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-08T10:01:03.267Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-01-08T10:01:03.267Z"
             },
             {
               "$type": "Document",
