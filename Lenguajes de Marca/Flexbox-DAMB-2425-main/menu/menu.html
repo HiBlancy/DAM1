@@ -10,16 +10,17 @@
 </head>
 
 <body>
-<div class="menu-toggle" id="menu-toggle">
-    <span></span>
-    <span></span>
-    <span></span>
-</div>
-<div class="rrss">
-    <img src="img/face.svg" alt="">
-    <img src="img/insta.svg" alt="">
-    <img src="img/tiktok.svg" alt="">
-</div>
+    <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <div class="rrss-mobile">
+        <img src="../img/rrss/face.svg" alt="lo">
+        <img src="../img/rrss/insta.svg" alt="lo">
+        <img src="../img/rrss/tiktok.svg" alt="lo">
+    </div>
+    
     <header>
         <div class="principal-info">
             <img src="../img/menu/producto2logo.svg" alt="">
@@ -49,9 +50,9 @@
             <p>www.yourwebhere.com</p>
         </nav>
         <div class="rrss">
-            <img src="img/face.svg" alt="">
-            <img src="img/insta.svg" alt="">
-            <img src="img/tiktok.svg" alt="">
+            <img src="../img/rrss/face.svg" alt="">
+            <img src="../img/rrss/insta.svg" alt="">
+            <img src="../img/rrss/tiktok.svg" alt="">
         </div>
 
     </header>
@@ -149,8 +150,8 @@
     </main>
 
     <script>
-        const var = document.getElementById('id');
-        const var = document.getElementById('id');
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
 
         menuToggle.addEventListener('click', () => {
             mobileMenu.classList.toggle('active');

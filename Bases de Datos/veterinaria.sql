@@ -1,4 +1,126 @@
+CREATE DATABASE veterinaria;
 USE veterinaria;
+
+CREATE TABLE `DUEÑO` (
+  `idDueño` INT NOT NULL,
+  `nombre` VARCHAR(45) NOT NULL,
+  `apellidos` VARCHAR(45) NOT NULL,
+  `domicilio` VARCHAR(45) NOT NULL,
+  `telefono` INT NOT NULL,
+  PRIMARY KEY (`idDueño`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `MES` (
+  `idMes` INT NOT NULL,
+  `nombre` VARCHAR(45) NOT NULL,
+  PRIMARY KEY (`idMes`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `ESPECIE` (
+  `idEspecie` INT NOT NULL,
+  `nombre` VARCHAR(45) NOT NULL,
+  PRIMARY KEY (`idEspecie`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `RAZA` (
+  `idRAZA` INT NOT NULL,
+  `nombre` VARCHAR(45) NOT NULL,
+  `ESPECIE_idEspecie` INT NOT NULL,
+  PRIMARY KEY (`idRAZA`, `ESPECIE_idEspecie`),
+  FOREIGN KEY (`ESPECIE_idEspecie`) REFERENCES `ESPECIE` (`idEspecie`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `MASCOTA` (
+  `idMascota` INT NOT NULL,
+  `nombre` VARCHAR(45) NOT NULL,
+  `peso` VARCHAR(45) NOT NULL,
+  `edad` VARCHAR(45) NOT NULL,
+  `color` VARCHAR(45) NOT NULL,
+  `Mes_idMes` INT NOT NULL,
+  `DUEÑO_idDueño` INT NOT NULL,
+  `RAZA_idRAZA` INT NOT NULL,
+  PRIMARY KEY (`idMascota`, `Mes_idMes`, `DUEÑO_idDueño`, `RAZA_idRAZA`),
+  FOREIGN KEY (`DUEÑO_idDueño`) REFERENCES `DUEÑO` (`idDueño`),
+  FOREIGN KEY (`Mes_idMes`) REFERENCES `MES` (`idMes`),
+  FOREIGN KEY (`RAZA_idRAZA`) REFERENCES `RAZA` (`idRAZA`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `HISTORIAL` (
+  `idHistorial` INT NOT NULL,
+  `fecha` DATE NOT NULL,
+  `motivoAtencion` VARCHAR(45) NOT NULL,
+  `diagnostico` VARCHAR(45) NOT NULL,
+  `MASCOTA_idMascota` INT NOT NULL,
+  PRIMARY KEY (`idHistorial`, `MASCOTA_idMascota`),
+  FOREIGN KEY (`MASCOTA_idMascota`) REFERENCES `MASCOTA` (`idMascota`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `VETERINARIO` (
+  `idVeterinario` INT NOT NULL,
+  `nombre` VARCHAR(45) NOT NULL,
+  `apellido` VARCHAR(45) NOT NULL,
+  `telefono` VARCHAR(45) NOT NULL,
+  PRIMARY KEY (`idVeterinario`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `CITA` (
+  `idCita` INT NOT NULL,
+  `fechaAtencion` DATE NOT NULL,
+  `proximaCita` DATE,
+  `VETERINARIO_idVeterinario` INT NOT NULL,
+  `HISTORIAL_idHistorial` INT NOT NULL,
+  PRIMARY KEY (`idCita`, `VETERINARIO_idVeterinario`, `HISTORIAL_idHistorial`),
+  FOREIGN KEY (`VETERINARIO_idVeterinario`) REFERENCES `VETERINARIO` (`idVeterinario`),
+  FOREIGN KEY (`HISTORIAL_idHistorial`) REFERENCES `HISTORIAL` (`idHistorial`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `ENFERMEDAD` (
+  `idEnfermedad` INT NOT NULL,
+  `nombre` VARCHAR(45) NOT NULL,
+  PRIMARY KEY (`idEnfermedad`)
+) ENGINE = InnoDB;
+
+CREATE TABLE `VACUNA` (
+  `idVacuna` INT NOT NULL,
+  `tipoVacuna` VARCHAR(45) NOT NULL,
+  `numDosis` VARCHAR(45) NOT NULL,
+  PRIMARY KEY (`idVacuna`)
+) ENGINE = InnoDB;
+
+CREATE TABLE IF NOT EXISTS `veterinaria`.`HISTORIAL_has_VACUNA` (
+  `HISTORIAL_idHistorial` INT(11) NOT NULL,
+  `VACUNA_idVacuna` INT(11) NOT NULL,
+  PRIMARY KEY (`HISTORIAL_idHistorial`, `VACUNA_idVacuna`),
+  INDEX `fk_HISTORIAL_has_VACUNAS_VACUNAS1_idx` (`VACUNA_idVacuna` ASC) VISIBLE,
+  INDEX `fk_HISTORIAL_has_VACUNAS_HISTORIAL1_idx` (`HISTORIAL_idHistorial` ASC) VISIBLE,
+  CONSTRAINT `fk_HISTORIAL_has_VACUNAS_HISTORIAL1`
+    FOREIGN KEY (`HISTORIAL_idHistorial`)
+    REFERENCES `veterinaria`.`HISTORIAL` (`idHistorial`),
+  CONSTRAINT `fk_HISTORIAL_has_VACUNAS_VACUNAS1`
+    FOREIGN KEY (`VACUNA_idVacuna`)
+    REFERENCES `veterinaria`.`VACUNA` (`idVacuna`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8;
+
+CREATE TABLE IF NOT EXISTS `veterinaria`.`HISTORIAL_has_ENFERMEDAD` (
+  `HISTORIAL_idHistorial` INT(11) NOT NULL,
+  `ENFERMEDAD_idEnfermedad` INT(11) NOT NULL,
+  PRIMARY KEY (`HISTORIAL_idHistorial`, `ENFERMEDAD_idEnfermedad`),
+  INDEX `fk_HISTORIAL_has_ENFERMEDAD_ENFERMEDAD1_idx` (`ENFERMEDAD_idEnfermedad` ASC) VISIBLE,
+  INDEX `fk_HISTORIAL_has_ENFERMEDAD_HISTORIAL1_idx` (`HISTORIAL_idHistorial` ASC) VISIBLE,
+  CONSTRAINT `fk_HISTORIAL_has_ENFERMEDAD_HISTORIAL1`
+    FOREIGN KEY (`HISTORIAL_idHistorial`)
+    REFERENCES `veterinaria`.`HISTORIAL` (`idHistorial`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_HISTORIAL_has_ENFERMEDAD_ENFERMEDAD1`
+    FOREIGN KEY (`ENFERMEDAD_idEnfermedad`)
+    REFERENCES `veterinaria`.`ENFERMEDAD` (`idEnfermedad`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8;
+
 
 insert into DUEÑO values(1,"Laura","Velez","Av Siempre Viva 123",32495734);
 insert into DUEÑO values(2,"Camilo","Perez","Cra 34 # 34-56",34078956);
@@ -232,16 +354,40 @@ COMMIT; -- Confirmar si todo está correcto
 
 -- Ejercicio 2
 
-START TRANSACTION;
+DELIMITER $$
 
-UPDATE CITA
-SET proximaCita = '2025-01-20'
-WHERE idCita = 1;
+CREATE PROCEDURE actualizar_proxima_cita(
+    IN p_idCita INT,
+    IN p_proximaCita DATE
+)
+BEGIN
+    -- Declarar variables locales
+    DECLARE fecha_atencion DATE;
 
-SELECT fechaAtencion, proximaCita FROM CITA WHERE idCita = 1;
+    -- Iniciar la transacción
+    START TRANSACTION;
 
-COMMIT; -- Confirmar si la fecha es válida
--- ROLLBACK; -- Revertir si no lo es
+    -- Obtener la fecha de atención de la cita
+    SELECT fechaAtencion INTO fecha_atencion
+    FROM CITA
+    WHERE idCita = p_idCita;
+
+    -- Validar que la nueva fecha sea posterior a la fecha de atención
+    IF p_proximaCita > fecha_atencion THEN
+        -- Actualizar la próxima cita
+        UPDATE CITA
+        SET proximaCita = p_proximaCita
+        WHERE idCita = p_idCita;
+
+        -- Confirmar cambios
+        COMMIT;
+    ELSE
+        -- Revertir cambios si la fecha es inválida
+        ROLLBACK;
+    END IF;
+END$$
+
+DELIMITER ;
 
 -- Ejercicio 3
 
