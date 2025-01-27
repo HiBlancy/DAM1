@@ -21,10 +21,14 @@ public class Main {
             }
         }
 
+        //ordenar por palo
         for(int i = 0; i < baraja.size(); i++){
-            for(int j = 1; j < baraja.size() - 1; j++){
-                if(baraja.get(j + 1).getNombre() < baraja.get(j)){
-
+            for(int j = 1; j < baraja.size() - i; j++){
+                if((baraja.get(j + 1).getPalo().compareTo(baraja.get(j).getPalo()) < 0)
+                        && (baraja.get(j + 1).getNumero() < baraja.get(j).getNumero())){
+                    Carta aux = baraja.get(j);
+                    baraja.set(j, baraja.get(j + 1));
+                    baraja.set(j + 1 , aux);
                 }
 
             }
