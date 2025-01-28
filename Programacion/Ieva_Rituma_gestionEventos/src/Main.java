@@ -27,16 +27,16 @@ public class Main {
                     anadirEvento(eventos);
                     break;
                 case 3:
-                    venderTicket();
+                    venderTicket(usuarios, eventos);
                     break;
                 case 4:
-                    verDetallesUsuario();
+                    verDetallesUsuario(usuarios);
                     break;
                 case 5:
-                    verDetallesEvento();
+                    verDetallesEvento(eventos);
                     break;
                 case 6:
-                    verPersonasSinEvento();
+                    verPersonasSinEvento(usuarios);
                     break;
                 case 7:
                     System.out.println("Hasta luego");
@@ -53,6 +53,7 @@ public class Main {
     //crear el menu y devolver la opcion seleccionada
     public static int menu(){
         Scanner sc = new Scanner(System.in);
+        System.out.println("------MENU------");
         System.out.println("1. Añadir usuario");
         System.out.println("2. Añadir evento");
         System.out.println("3. Vender ticket");
@@ -61,7 +62,7 @@ public class Main {
         System.out.println("6. Ver personas que no van a ningún evento");
         System.out.println("7. Salir");
         int op = sc.nextInt();
-        sc.nextLine();
+        sc.nextLine(); //limpiar el buffer
 
         return op;
     }
@@ -77,38 +78,93 @@ public class Main {
         usuarios.add(new Usuario(nombre, correo));
     }
 
-    //anadir evento, con el nombre, direccion y una array de posiciciones para saber cuanto ocupa
+    //anadir evento, con el nombre, direccion y las columnas y filas que tendra el evento, estas estan almacenadas
+    // en una array bidimensional, se crea a base de lo que se indica en las filas y columnas
     public static void anadirEvento(ArrayList<Evento> eventos){
         Scanner sc = new Scanner(System.in);
         System.out.println("Dime el nombre del evento");
         String nombre = sc.nextLine();
         System.out.println("Dime la direccion del evento");
         String direccion = sc.nextLine();
-        System.out.println("Dime la cantidad de asientos del evento");
-        int asientos = sc.nextInt();
-        sc.nextLine();
+        System.out.print("Dime el numero de filas que hay en el evento");
+        int filas = sc.nextInt();
+        System.out.print("Dime el numero de columnas que hay en el evento");
+        int columnas = sc.nextInt();
 
-
+        eventos.add(new Evento(nombre, direccion, filas, columnas));
     }
 
-    public static void venderTicket(){
+    public static void venderTicket(ArrayList<Usuario> usuarios, ArrayList<Evento> eventos){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Dime el correo del usuario");
+        String correo = sc.nextLine();
+        System.out.println("Dime el nombre del evento");
+        String nombreEvento = sc.nextLine();
 
+        Usuario usuario = null;
+        Evento evento = null;
+
+        // bucle for each para encontrar el usuario dado el correo
+        for (Usuario u : usuarios) {
+            if (u.getEmail().equals(correo)) {
+                usuario = u;
+                break;
+            }
+        }
+
+        // bucle for each para encontrar el evento dado su nombre
+        for (Evento e : eventos) {
+            if (e.getNombre().equals(nombreEvento)) {
+                evento = e;
+                break;
+            }
+        }
+
+        //hace falta comprobar si es nulo
+        // mostrar los asientos libres
+
+        // opcion a seleccionar asiento para el usuario
+        // y reservar
     }
 
-    public static void verDetallesUsuario () {
+    public static void verDetallesUsuario (ArrayList<Usuario> usuarios) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Dime el correo del usuario");
         String email = sc.nextLine();
 
+        //bucle for each, recorre toda la array list y muestra los detalles de cada usuario
+        for (Usuario u : usuarios) {
+            if (u.getEmail().equals(email)) {
+                u.mostrarDetalles(); // llama al metodo de la clase de usuario
+                return;
+            }
+        }
+        System.out.println("No existe ese usuario");
+
     }
 
-    public static void verDetallesEvento(){
+    public static void verDetallesEvento(ArrayList<Evento> eventos){
         Scanner sc = new Scanner(System.in);
         System.out.println("Dime el nombre del evento");
         String nombre = sc.nextLine();
+
+        // bucle for each, recorre toda la array list y muestra los detalles de cada evento
+        for (Evento e : eventos) {
+            if (e.getNombre().equals(nombre)) {
+                e.mostrarDetalles(); // llama al metodo de la clase de evento
+                return;
+            }
+        }
+        System.out.println("No existe ese evento");
     }
 
-    public static void verPersonasSinEvento(){
-
+    public static void verPersonasSinEvento(ArrayList<Usuario> usuarios){
+        System.out.println("Personas que no tienen ticket");
+        // for each, recorre todos los usuarios y mira si tienen o no ticket
+        for (Usuario u : usuarios) {
+            if (u.getTickets().isEmpty()) {
+                System.out.println("Nombre: " + u.getNombre() + ", Email: " + u.getEmail());
+            }
+        }
     }
 }
