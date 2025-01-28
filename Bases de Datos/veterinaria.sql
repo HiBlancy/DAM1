@@ -391,47 +391,108 @@ DELIMITER ;
 
 -- Ejercicio 3
 
-START TRANSACTION;
+DELIMITER $$
 
-DELETE FROM HISTORIAL_has_VACUNA WHERE HISTORIAL_idHistorial = 1;
+CREATE PROCEDURE eliminar_historial_clinico(
+    IN p_idHistorial INT
+)
+BEGIN
+    -- Iniciar la transacción
+    START TRANSACTION;
 
-DELETE FROM HISTORIAL_has_ENFERMEDAD WHERE HISTORIAL_idHistorial = 1;
+    -- Eliminar relaciones con vacunas
+    DELETE FROM HISTORIAL_has_VACUNA
+    WHERE HISTORIAL_idHistorial = p_idHistorial;
 
-DELETE FROM HISTORIAL WHERE idHistorial = 1;
+    -- Eliminar relaciones con enfermedades
+    DELETE FROM HISTORIAL_has_ENFERMEDAD
+    WHERE HISTORIAL_idHistorial = p_idHistorial;
 
--- Verificar
-SELECT * FROM HISTORIAL WHERE idHistorial = 1;
+    -- Eliminar el historial clínico
+    DELETE FROM HISTORIAL
+    WHERE idHistorial = p_idHistorial;
 
-COMMIT; -- Confirmar si todo está correcto
--- ROLLBACK; -- Revertir si hay errores
+    -- Validar que el historial se haya eliminado correctamente
+    IF NOT EXISTS (SELECT 1 FROM HISTORIAL WHERE idHistorial = p_idHistorial) THEN
+        -- Confirmar cambios
+        COMMIT;
+    ELSE
+        -- Revertir cambios
+        ROLLBACK;
+    END IF;
+END$$
+
+DELIMITER ;
 
 -- Ejercicio 4
 
-START TRANSACTION;
+DELIMITER $$
 
-INSERT INTO CITA (idCita, fechaAtencion, proximaCita, VETERINARIO_idVeterinario, HISTORIAL_idHistorial)
-VALUES (301, '2025-01-15', '2025-02-15', 1, 1);
+CREATE PROCEDURE registrar_consulta(
+    IN p_idCita INT,
+    IN p_fechaAtencion DATE,
+    IN p_proximaCita DATE,
+    IN p_idVeterinario INT,
+    IN p_idHistorial INT,
+    IN p_motivoAtencion VARCHAR(100)
+)
+BEGIN
+    -- Iniciar la transacción
+    START TRANSACTION;
 
-UPDATE HISTORIAL
-SET motivoAtencion = 'Consulta general'
-WHERE idHistorial = 1;
+    -- Registrar la nueva consulta
+    INSERT INTO CITA (idCita, fechaAtencion, proximaCita, VETERINARIO_idVeterinario, HISTORIAL_idHistorial)
+    VALUES (p_idCita, p_fechaAtencion, p_proximaCita, p_idVeterinario, p_idHistorial);
 
--- Verificar
-SELECT * FROM CITA WHERE idCita = 301;
-SELECT * FROM HISTORIAL WHERE idHistorial = 1;
+    -- Actualizar el historial médico
+    UPDATE HISTORIAL
+    SET motivoAtencion = p_motivoAtencion
+    WHERE idHistorial = p_idHistorial;
 
-COMMIT; -- Confirmar si todo está correcto
--- ROLLBACK; -- Revertir si hay errores
+    -- Validar la operación
+    IF EXISTS (SELECT 1 FROM CITA WHERE idCita = p_idCita) THEN
+        -- Confirmar cambios
+        COMMIT;
+    ELSE
+        -- Revertir cambios
+        ROLLBACK;
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = 'No se pudo registrar la consulta.';
+    END IF;
+END$$
+
+DELIMITER ;
 
 -- Ejercicio 5
 
-START TRANSACTION;
+DELIMITER $$
 
-INSERT INTO HISTORIAL_has_VACUNA (HISTORIAL_idHistorial, VACUNA_idVacuna)
-VALUES (1, 101);
+CREATE PROCEDURE aplicar_vacuna(
+    IN p_idHistorial INT,
+    IN p_idVacuna INT
+)
+BEGIN
+    -- Iniciar la transacción
+    START TRANSACTION;
 
--- Verificar
-SELECT * FROM HISTORIAL_has_VACUNA WHERE HISTORIAL_idHistorial = 1 AND VACUNA_idVacuna = 101;
+    -- Registrar la aplicación de la vacuna
+    INSERT INTO HISTORIAL_has_VACUNA (HISTORIAL_idHistorial, VACUNA_idVacuna)
+    VALUES (p_idHistorial, p_idVacuna);
 
-COMMIT; -- Confirmar si todo está correcto
--- ROLLBACK; -- Revertir si hay errores
+    -- Validar que la vacuna se registró correctamente
+    IF EXISTS (
+        SELECT 1
+        FROM HISTORIAL_has_VACUNA
+        WHERE HISTORIAL_idHistorial = p_idHistorial AND VACUNA_idVacuna = p_idVacuna
+    ) THEN
+        -- Confirmar cambios
+        COMMIT;
+    ELSE
+        -- Revertir cambios
+        ROLLBACK;
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = 'La vacuna no pudo ser registrada.';
+    END IF;
+END$$
+
+DELIMITER ;
