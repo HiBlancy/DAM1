@@ -1,0 +1,3 @@
+@eco off
+echo Realizando copia de seguridad...
+COPY C:\respaldo\*.* D:\Backup\
