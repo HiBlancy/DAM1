@@ -5,7 +5,7 @@ echo =====================================
 
 :: Ejecuta el CheckDisk
 echo Ejecutando CheckDisk en C:...
-chkdsk C: /f /r
+chkdsk
 
 :: Ejecuta el Liberador de espacio en disco
 echo Ejecutando Cleanmgr...

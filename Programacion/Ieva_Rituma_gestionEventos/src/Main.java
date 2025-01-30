@@ -1,4 +1,5 @@
 import Models.Evento;
+import Models.Ticket;
 import Models.Usuario;
 
 import javax.crypto.AEADBadTagException;
@@ -94,6 +95,8 @@ public class Main {
         eventos.add(new Evento(nombre, direccion, filas, columnas));
     }
 
+    // necesita saber quien quiere ticket y de que evento, por lo que recibe por parametro
+    // a ambas arrayLists
     public static void venderTicket(ArrayList<Usuario> usuarios, ArrayList<Evento> eventos){
         Scanner sc = new Scanner(System.in);
         System.out.println("Dime el correo del usuario");
@@ -120,11 +123,34 @@ public class Main {
             }
         }
 
-        //hace falta comprobar si es nulo
-        // mostrar los asientos libres
+        //Comporobar si el usuario o el evento mencionado es o no nulo
+        if(usuario == null && evento == null){
+            System.out.println("o existe tal usuario o evento");
+            return;
+        }
 
-        // opcion a seleccionar asiento para el usuario
-        // y reservar
+        //muestra los asientos libres en froma de cuadricula, llama a la funcion que se encuentra
+        //en la clase evento
+        System.out.println("Asientos disponibles (O = libre, X = ocupado)");
+        evento.mostrarAsientos();
+
+        System.out.println("Dime en que fila quieres reservar");
+        int fila = sc.nextInt();
+        sc.nextLine();
+        System.out.println("Dime en que columna quieres reservar");
+        int columna = sc.nextInt();
+        sc.nextLine();
+
+        //utilizo el -1 para que la primera posicion en vez de ser 0, sea 1
+        if(evento.comprobarDisponibilidad(fila - 1, columna - 1))
+        {
+            evento.reservarAsiento(fila - 1,columna - 1);
+            Ticket ticket = new Ticket(evento);
+            //usuario.agregatTicket(ticket);
+            System.out.println("Ticket vendido correctamente. ID: " + ticket.getIdentificador());
+        }else {
+            System.out.println("Error, asiento ocupado");
+        }
     }
 
     public static void verDetallesUsuario (ArrayList<Usuario> usuarios) {
@@ -151,7 +177,8 @@ public class Main {
         // bucle for each, recorre toda la array list y muestra los detalles de cada evento
         for (Evento e : eventos) {
             if (e.getNombre().equals(nombre)) {
-                e.mostrarDetalles(); // llama al metodo de la clase de evento
+                System.out.println(e); // llama al to string para sacar la info en pantalla
+                e.mostrarAsientos(); //muestra la cuadricula de los asientos libres y ocupados
                 return;
             }
         }

@@ -1,9 +1,11 @@
 package Models;
 
+import java.util.Arrays;
+
 public class Evento {
-    public String nombre;
-    public String direccion;
-    public boolean[][] asientosDisponibles;
+    private String nombre;
+    private String direccion;
+    private boolean[][] asientosDisponibles;
 
     //constructor vacio
     public Evento() {
@@ -67,12 +69,12 @@ public class Evento {
         if (fila >= 0 && fila < asientosDisponibles.length && columna >= 0 && columna < asientosDisponibles[0].length) {
             return !asientosDisponibles[fila][columna]; // true -> si el asiento esta libre
         }
-        return false; // si la posicion es invalida
+        return false; // si la posicion esta ocupada
     }
 
     public int contarOcupados() {
         int ocupados = 0;
-        for (boolean[] fila : asientosDisponibles) {
+        for (boolean[] fila : asientosDisponibles) { //asientos ocupados
             for (boolean asiento : fila) {
                 if (asiento) ocupados++;
             }
@@ -80,10 +82,12 @@ public class Evento {
         return ocupados;
     }
 
-    //muestra los datos del evento
-    public void mostrarDetalles() {
-        System.out.println("Nombre: " + nombre);
-        System.out.println("Dirección: " + direccion);
-        System.out.println("Asientos ocupados: " + contarOcupados());
+    @Override
+    public String toString() {
+        return "Evento{" +
+                "Nombre: " + nombre + ' ' +
+                ", Direccion= " + direccion + ' ' +
+                ", Asientos ocupados=" + contarOcupados() +
+                '}';
     }
 }

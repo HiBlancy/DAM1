@@ -3,19 +3,23 @@ package Models;
 import java.util.ArrayList;
 
 public class Ticket {
-    public int identificador;
-    public Evento evento;
-    private static ArrayList<Integer> generarIdentificador = new ArrayList<>();
+    private int identificador;
+    private Evento evento;
+    private static ArrayList<Integer> identificadoresUsados  = new ArrayList<>();
 
 
-    //construcotr vacio
+    //construcotres
     public Ticket() {
+        this.identificador = generarIdentificador();
     }
 
     //constructor con parametros
     public Ticket(Evento evento, int identificador) {
         this.evento = evento;
         this.identificador = identificador;
+    }
+
+    public Ticket(Evento evento) {
     }
 
     //getters y setters
@@ -41,9 +45,9 @@ public class Ticket {
         int nuevoId;
         do {
             nuevoId = (int) (Math.random() * 100000); // Generar un número aleatorio entre 0 y 99999
-        } while (generarIdentificador.contains(nuevoId)); // Repetir si ya existe en la lista
+        } while (identificadoresUsados .contains(nuevoId)); // Repetir si ya existe en la lista
 
-        generarIdentificador.add(nuevoId); // Agregar el nuevo identificador a la lista
+        identificadoresUsados .add(nuevoId); // Agregar el nuevo identificador a la lista
         return nuevoId;
     }
 }

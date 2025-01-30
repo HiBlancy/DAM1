@@ -5,29 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="081b5b25-b205-443b-99fa-a5d6a57d7930" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../Actividad4/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Actividad4/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Models/Contacto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Ieva_Rituma_gestionEventos/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/Ieva_Rituma_gestionEventos.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Evento.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Ticket.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Usuario.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/.vs/Actividad3raya/v17/.suo" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/.vs/Actividad3raya/v17/.suo" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/.vs/Actividad3raya/v17/DocumentLayout.backup.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/.vs/Actividad3raya/v17/DocumentLayout.backup.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/.vs/Actividad3raya/v17/DocumentLayout.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/.vs/Actividad3raya/v17/DocumentLayout.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/Actividad3raya/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Entorno de Desarrollo/Matrices/Actividad3raya/Actividad3raya/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../Actividad4/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Actividad4/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Ieva_Rituma_gestionEventos/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Evento.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Evento.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Ticket.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Ticket.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Usuario.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Ieva_Rituma_gestionEventos/src/Models/Usuario.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Sistemas Informaticos/BATCH de mantenimiento/limpiezaautomatizada.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Sistemas Informaticos/BATCH de mantenimiento/limpiezaautomatizada.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Sistemas Informaticos/BATCH de mantenimiento/limpiezaautomatizada2.bat" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Sistemas Informaticos/BATCH de mantenimiento/limpiezaautomatizada2.bat" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,9 +30,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="2sD5vlsXmStyOp1v1hX56ox3TMQ" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -57,6 +43,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/IevaRituma/Desktop/DAM/Programacion/Ieva_Rituma_gestionEventos",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -82,6 +69,7 @@
       <option name="presentableId" value="Default" />
       <updated>1737977540125</updated>
       <workItem from="1737977541262" duration="3879000" />
+      <workItem from="1738223495514" duration="4148000" />
     </task>
     <servers />
   </component>

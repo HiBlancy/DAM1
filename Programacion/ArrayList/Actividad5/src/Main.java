@@ -59,8 +59,8 @@ public class Main {
 
     public static void agregarContacto(ArrayList<Contacto> contacto){
         Scanner sc = new Scanner(System.in);
-        ArrayList<Contacto> contactos = new ArrayList<>();
 
+        //dar valor a sus atributos
         System.out.println("Dime el nombre");
         String nombre = sc.nextLine();
         System.out.println("Dime los apellidos");
@@ -69,8 +69,20 @@ public class Main {
         int telefono = sc.nextInt();
         sc.nextLine();
 
+        //se crea el construcotr y se le pasa todos los valores
         Contacto nuevoContacto = new Contacto(nombre, apellido, telefono);
         contacto.add(nuevoContacto);
+    }
+
+    public static int busarContacto(ArrayList<Contacto> contactos){
+        for (int i = 0; i < contactos.size(); i++){
+            if (contactos.get(i).getNombre().equals(nombre)){
+                //si coincide el nombre con uno de la lista, devuelve su posicion
+                return i;
+            }
+        }
+        //no existe el contacto. -1 indice no valido de un arraylist
+        return -1;
     }
 
     public static void modificarContacto(ArrayList<Contacto> contactos){
@@ -131,7 +143,7 @@ public class Main {
 
     public static void consultarContacto(ArrayList<Contacto> contactos){
         Scanner sc = new Scanner(System.in);
-        System.out.println("Dime que usuario quieres consultar");
+        System.out.println("Dime el nombre del usuario");
         String nombre = sc.nextLine();
 
         for(Contacto contacto: contactos){
@@ -152,7 +164,8 @@ public class Main {
     public static void ordenarContactosPorNombre(ArrayList<Contacto> contactos){
         for (int i = 0; i < contactos.size() - 1; i++) {
             for (int j = 0; j < contactos.size() - i - 1; j++) {
-                if (contactos.get(j).getNombre().compareToIgnoreCase(contactos.get(j + 1).getNombre()) > 0) {
+                if (contactos.get(j).getNombre()
+                        .compareTo(contactos.get(j).getNombre()) < 0) {
                     Contacto aux = contactos.get(j);
                     contactos.set(j, contactos.get(j + 1));
                     contactos.set(j + 1, aux);

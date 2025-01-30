@@ -3,23 +3,23 @@ package Models;
 import java.util.ArrayList;
 
 public class Usuario {
-    public String nombre;
-    public String email;
-    public ArrayList<Ticket> tickets = new ArrayList<>();
+    private String nombre;
+    private String email;
+    private ArrayList<Ticket> tickets;
 
-    //costructor vacio
+    //costructores
     public Usuario() {
+        this.tickets = new ArrayList<>();
     }
 
-    //costructor con parametros
+    // Constructor con nombre, correo y lista de tickets
     public Usuario(String nombre, String email, ArrayList<Ticket> tickets) {
         this.nombre = nombre;
         this.email = email;
-        this.tickets = tickets;
+        this.tickets = tickets != null ? tickets : new ArrayList<>(); // Evita null en caso de que la lista no sea proporcionada
     }
 
-    //constructor con solo 2 parametros, ya que no necesario acceder a los tickets a la hora de crear un usuario
-    public Usuario(String nombre, String email) {
+    public Usuario(String nombre, String emial){
         this.nombre = nombre;
         this.email = email;
     }
@@ -49,16 +49,21 @@ public class Usuario {
         this.email = email;
     }
 
+
+
     //ver detalles del usuario
     public void mostrarDetalles(){
         System.out.println("Nombre: " + this.nombre);
         System.out.println("Correo: " + this.email);
-        if (tickets.isEmpty()) {
+        if (this.tickets.isEmpty()) {
             System.out.println("No tiene tickets");
         } else {
-            for (Ticket ticket : tickets) {
-                System.out.println("Evento: " + ticket.getEvento().getNombre() + " (ID: " + ticket.getIdentificador() + ")");
-            }
+            System.out.println("Si tiene tickets");
         }
+    }
+
+    //Añadir tiket si el usuario compra una
+    public void agregarTicket(Ticket ticket) {
+        tickets.add(ticket);
     }
 }
