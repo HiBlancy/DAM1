@@ -9,7 +9,7 @@ public class Usuario {
 
     //costructores
     public Usuario() {
-        this.tickets = new ArrayList<>();
+        this.tickets = new ArrayList<>(); // Initialize tickets
     }
 
     // Constructor con nombre, correo y lista de tickets
@@ -19,9 +19,10 @@ public class Usuario {
         this.tickets = tickets != null ? tickets : new ArrayList<>(); // Evita null en caso de que la lista no sea proporcionada
     }
 
-    public Usuario(String nombre, String emial){
+    public Usuario(String nombre, String email) {
         this.nombre = nombre;
         this.email = email;
+        this.tickets = new ArrayList<>(); // Initialize tickets
     }
 
     //getters y setters
@@ -64,6 +65,9 @@ public class Usuario {
 
     //Añadir tiket si el usuario compra una
     public void agregarTicket(Ticket ticket) {
+        if (tickets == null) {
+            tickets = new ArrayList<>();
+        }
         tickets.add(ticket);
     }
 }

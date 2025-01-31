@@ -14,12 +14,14 @@ public class Ticket {
     }
 
     //constructor con parametros
+    public Ticket(Evento evento) {
+        this.evento = evento;
+        this.identificador = generarIdentificador(); // Generar un identificador único
+    }
+
     public Ticket(Evento evento, int identificador) {
         this.evento = evento;
         this.identificador = identificador;
-    }
-
-    public Ticket(Evento evento) {
     }
 
     //getters y setters

@@ -146,27 +146,26 @@ public class Main {
         {
             evento.reservarAsiento(fila - 1,columna - 1);
             Ticket ticket = new Ticket(evento);
-            //usuario.agregatTicket(ticket);
+            usuario.agregarTicket(ticket);
             System.out.println("Ticket vendido correctamente. ID: " + ticket.getIdentificador());
         }else {
             System.out.println("Error, asiento ocupado");
         }
     }
 
-    public static void verDetallesUsuario (ArrayList<Usuario> usuarios) {
+    public static void verDetallesUsuario(ArrayList<Usuario> usuarios) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Dime el correo del usuario");
         String email = sc.nextLine();
 
-        //bucle for each, recorre toda la array list y muestra los detalles de cada usuario
+        // Bucle for each, recorre toda la array list y muestra los detalles de cada usuario
         for (Usuario u : usuarios) {
-            if (u.getEmail().equals(email)) {
-                u.mostrarDetalles(); // llama al metodo de la clase de usuario
+            if (u.getEmail() != null && u.getEmail().equals(email)) {
+                u.mostrarDetalles(); // Llama al metodo de la clase de usuario
                 return;
             }
         }
         System.out.println("No existe ese usuario");
-
     }
 
     public static void verDetallesEvento(ArrayList<Evento> eventos){
