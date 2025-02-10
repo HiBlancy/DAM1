@@ -1,0 +1,9 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\bin\Debug\Fechas.exe.config
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\bin\Debug\Fechas.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\bin\Debug\Fechas.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\obj\Debug\Fechas.csproj.AssemblyReference.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\obj\Debug\Fechas.Properties.Resources.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\obj\Debug\Fechas.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\obj\Debug\Fechas.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\obj\Debug\Fechas.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Fechas\Fechas\Fechas\obj\Debug\Fechas.pdb
