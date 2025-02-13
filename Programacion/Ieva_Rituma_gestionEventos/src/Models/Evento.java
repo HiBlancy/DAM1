@@ -59,17 +59,15 @@ public class Evento {
 
     // reservar el asiento seleccionado
     public void reservarAsiento(int fila, int columna) {
-        if (fila >= 0 && fila < asientosDisponibles.length && columna >= 0 && columna < asientosDisponibles[0].length) {
-            asientosDisponibles[fila][columna] = true; // y marca el asiento como ocupado
+        if (comprobarDisponibilidad(fila, columna)) {
+            asientosDisponibles[fila][columna] = true;
         }
     }
 
-    // comprueba si el asiento seleccionado esta libre o ocupado
     public boolean comprobarDisponibilidad(int fila, int columna) {
-        if (fila >= 0 && fila < asientosDisponibles.length && columna >= 0 && columna < asientosDisponibles[0].length) {
-            return !asientosDisponibles[fila][columna]; // true -> si el asiento esta libre
-        }
-        return false; // si la posicion esta ocupada
+        return fila >= 0 && fila < asientosDisponibles.length &&
+                columna >= 0 && columna < asientosDisponibles[0].length &&
+                !asientosDisponibles[fila][columna];
     }
 
     public int contarOcupados() {

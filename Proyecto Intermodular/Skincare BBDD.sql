@@ -19,6 +19,7 @@ CREATE TABLE Productos (
     Nombre VARCHAR(45) NOT NULL,
     Tipo VARCHAR(45) NOT NULL,
     Lugar VARCHAR(45) NOT NULL,
+    Tipo_piel VARCHAR(100),
     Rutina VARCHAR(45),
     ComponentePrincipal VARCHAR(45),
     Marcas_idMarcas INT,
@@ -65,38 +66,92 @@ VALUES
 ("Ziaja", 1989, "Polonia"),  
 ("The Body Shop", 1976, "Reino Unido"), 
 ("Kueshi", 2018, "Polonia"),
-("Nacomi", 2013, "Polonia")
+("Nacomi", 2013, "Polonia"),
 ("Vitesse", 2018, "Polonia"),
 ("Evoluderm", 2018, "Polonia");
 
-INSERT INTO Productos (Nombre, Tipo, Lugar, Rutina, ComponentePrincipal, Marcas_idMarcas)
-VALUES ("Jabón Limpiador Facial Sólido", "Jabón de barra", "Cara", "Día y Noche", "Aceite de avellana", 0001);
-
-INSERT INTO Productos (Nombre, Tipo, Lugar, Tipo_piel, Capacidad, Rutina, Precio, ComponentePrincipal, Marcas_idMarcas)
+INSERT INTO Productos (Nombre, Tipo, Lugar, Tipo_piel, Rutina, ComponentePrincipal, Marcas_idMarcas)
 VALUES 
-("Jabón Limpiador Facial Sólido", "Jabón de barra", "Cara", "Todo tipo de pieles", "50g", "Día y Noche", 8.90, "Aceite de avellana", 0001),
-("Crema de ojos", "Crema", "Ojos", "Todo tipo de pieles", "15ml", "Noches", 1.75, "Extracto de aciano", 0004),  -- Ziaja
-("Peeling líquido", "Peeling líquido", "Cara", "Pieles apagadas", "100ml", "Día", 20.00, "Vitamina C", 0005),  -- The Body Shop
-("Agua Micelar", "Agua Micelar", "Cara", "Pieles grasa o con tendencia al acné", "400ml", "Día y Noche", 12.63, "Agua Termal La Roche-Posay", 0002),  -- La Roche-Posay
-("Crema facial", "Crema", "Cara", "Mixta", "40ml", "Día o noche", 15.99, "Ácido salicílico, LHA y niacinamida", 0002),  -- La Roche-Posay
-("Sérum facial", "Sérum", "Cara", "Mixta y grasa", "30ml", "Noches", 27.95, "Ácido glicólico + Ácido Salicílico + LHA con Niacinamida", 0002),  -- La Roche-Posay
-("Corrector de imperfecciones", "Corrector", "Cara", "Mixta y grasa", "15ml", "Cuando sea necesario", 9.99, "Piroctona y glicacil", 0002),  -- La Roche-Posay
-("Desmaquillante de ojos", "Desmaquillante", "Ojos", "Piel y ojos sensibles y maquillaje resistente al agua", "125ml", "Día, tarde o noche", 14.90, "Agua Termal La Roche-Posay", 0002),  -- La Roche-Posay
-("Sérum contorno de ojos", "Sérum", "Contorno de ojos", "Piel opaca", "30ml", "Día", 6.49, "Cafeína", 0003),  -- Revox
-("Tónico facial", "Tónico", "Cara", "Pieles sensibles", "1000ml", "Día y Noche", 4.50, "Caléndula", 0007),  -- Kueshi
-("Sérum facial", "Sérum", "Cara", "Pieles con tendencia al acné, grasa", "30ml", "Día y Noche", 3.59, "Niacinamida", 0008),  -- Nacomi
-("Sérum facial", "Sérum", "Cara", "Piel Madura", "30ml", "Día y Noche", 4.59, "Vitamina C", 0008),  -- Nacomi
-("Crema de noche", "Crema", "Cara", "Piel con manchas", "50ml", "Noche", 4.99, "Vitamina C y B3", 0004),  -- Ziaja
-("Gel contorno de ojos", "Gel", "Ojos", "Todo tipo de pieles", "15ml", "Noches", 2.49, "Salvia", 0004),  -- Ziaja
-("Crema facial", "Crema", "Cara", "Piel mixta y normal", "50ml", "Día y Noche", 2.00, "Ácido Hialurónico", 0009),  -- Vitesse
-("Sérum facial", "Sérum", "Cara", "Piel Seca y apagada", "30ml", "Día y Noche", 5.95, "Vitamina C", 0010);  -- Evoluderm
+("Jabón Limpiador Facial Sólido", "Jabón de barra", "Cara", "Todo tipo de pieles", "Día y Noche", "Aceite de avellana", 0001),
+("Crema de ojos", "Crema", "Ojos", "Todo tipo de pieles", "Noches", "Extracto de aciano", 0004),  -- Ziaja
+("Peeling líquido", "Peeling líquido", "Cara", "Pieles apagadas", "Día", "Vitamina C", 0005),  -- The Body Shop
+("Agua Micelar", "Agua Micelar", "Cara", "Pieles grasa o con tendencia al acné", "Día y Noche",  "Agua Termal La Roche-Posay", 0002),  -- La Roche-Posay
+("Crema facial", "Crema", "Cara", "Mixta", "Día o noche", "Ácido salicílico, LHA y niacinamida", 0002),  -- La Roche-Posay
+("Sérum facial", "Sérum", "Cara", "Mixta y grasa", "Noches", "Ácido glicólico + Ácido Salicílico + LHA con Niacinamida", 0002),  -- La Roche-Posay
+("Corrector de imperfecciones", "Corrector", "Cara", "Mixta y grasa", "Cuando sea necesario", "Piroctona y glicacil", 0002),  -- La Roche-Posay
+("Desmaquillante de ojos", "Desmaquillante", "Ojos", "Piel y ojos sensibles y maquillaje resistente al agua", "Día, tarde o noche", "Agua Termal La Roche-Posay", 0002),  -- La Roche-Posay
+("Sérum contorno de ojos", "Sérum", "Contorno de ojos", "Piel opaca", "Día", "Cafeína", 0003),  -- Revox
+("Tónico facial", "Tónico", "Cara", "Pieles sensibles", "Día y Noche", "Caléndula", 0007),  -- Kueshi
+("Sérum facial", "Sérum", "Cara", "Pieles con tendencia al acné, grasa", "Día y Noche", "Niacinamida", 0008),  -- Nacomi
+("Sérum facial", "Sérum", "Cara", "Piel Madura", "Día y Noche", "Vitamina C", 0008),  -- Nacomi
+("Crema de noche", "Crema", "Cara", "Piel con manchas", "Noche", "Vitamina C y B3", 0004),  -- Ziaja
+("Gel contorno de ojos", "Gel", "Ojos", "Todo tipo de pieles", "Noches", "Salvia", 0004),  -- Ziaja
+("Crema facial", "Crema", "Cara", "Piel mixta y normal", "Día y Noche", "Ácido Hialurónico", 0009),  -- Vitesse
+("Sérum facial", "Sérum", "Cara", "Piel Seca y apagada", "Día y Noche", "Vitamina C", 0010);  -- Evoluderm
 
 
 INSERT INTO Componentes () VALUES();
+-- hay muchos componentes y hace falta buscar info para conocerlos todos e insertarlos
 INSERT INTO Tamaño () VALUES ();
+-- cada producto puede tener diferentes tamaños, habrá que investigar cuales existen
 
 
 -- INSERT INTO Marcas (Nombre_Marca, FechaFundacion, Pais) VALUES ();
 -- INSERT INTO Productos (Nombre, Tipo, Lugar, Rutina, ComponentePrincipal, Marcas_idMarcas) VALUES ();
 -- INSERT INTO Componentes VALUES();
 -- INSERT INTO Tamaño VALUES ();
+
+-- CONSULTAS
+-- obtener todas las marcas
+SELECT * FROM Marcas;
+
+-- Listar todos los productos y la marca a la que pertenecen
+SELECT p.idProductos, p.Nombre, p.Tipo, p.Lugar, p.Tipo_piel, p.Rutina, p.ComponentePrincipal, m.Nombre_Marca 
+FROM Productos p
+JOIN Marcas m ON p.Marcas_idMarcas = m.idMarcas;
+
+-- Buscar productos por tipo de piel
+SELECT Nombre, Tipo, Lugar, Rutina, ComponentePrincipal 
+FROM Productos 
+WHERE Tipo_piel LIKE '%grasa%';
+
+-- Contar cuántos productos tiene cada marca
+SELECT m.Nombre_Marca, COUNT(p.idProductos) AS Cantidad_Productos
+FROM Marcas m
+LEFT JOIN Productos p ON m.idMarcas = p.Marcas_idMarcas
+GROUP BY m.Nombre_Marca
+ORDER BY Cantidad_Productos DESC;
+
+-- Buscar productos con un ingrediente específico (Ej: Niacinamida)
+SELECT * FROM Productos WHERE ComponentePrincipal LIKE '%Niacinamida%';
+
+
+-- Mostrar los productos y sus respectivos tamaños y precios
+SELECT p.Nombre, t.Capacidad, t.Precio 
+FROM Tamaño t
+JOIN Productos p ON t.Productos_idProductos = p.idProductos;
+
+-- Mostrar los productos junto con sus beneficios y precauciones
+SELECT p.Nombre, c.Componentes, c.Beneficios, c.Precauciones 
+FROM Componentes c
+JOIN Productos p ON c.Productos_idProductos = p.idProductos;
+
+-- Obtener los productos más caros por capacidad
+SELECT p.Nombre, t.Capacidad, MAX(t.Precio) AS Precio_Maximo
+FROM Tamaño t
+JOIN Productos p ON t.Productos_idProductos = p.idProductos
+GROUP BY p.Nombre, t.Capacidad
+ORDER BY Precio_Maximo DESC;
+
+-- Contar cuántos productos hay por tipo de rutina
+SELECT Rutina, COUNT(*) AS Cantidad 
+FROM Productos 
+GROUP BY Rutina
+ORDER BY Cantidad DESC;
+
+-- Mostrar los productos ordenados por marca y tipo de producto
+SELECT m.Nombre_Marca, p.Tipo, p.Nombre 
+FROM Productos p
+JOIN Marcas m ON p.Marcas_idMarcas = m.idMarcas
+ORDER BY m.Nombre_Marca, p.Tipo;
+
