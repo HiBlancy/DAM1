@@ -4,27 +4,26 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.printf("Dime el mensaje");
         String textoOrg = sc.nextLine();
-        String textoCod = menajeCodif(textoOrg);
 
+        textoOrg = textoOrg.toUpperCase();
+
+        char[] caracteres = textoOrg.toCharArray();
+        String textoCod = "";
+
+        //hay que poner char, castearlo, para que no devuelva el numero
+        for(char c: caracteres){
+            if(c == 'Z'){
+                c = 'A';
+            } else if(c == '9'){
+                c = 0;
+            }else{
+                c = (char)(c + 1);
+            }
+            textoCod = textoCod + c;
+        }
         System.out.printf("Mensaje codificado " + textoCod);
 
-    }
-
-    public static String menajeCodif(String textoOrg){
-        String textoMayus = textoOrg.toUpperCase();
-        char[] caracteres = textoMayus.toCharArray();
-        char nuevoChar;
-
-        for (Character c: caracteres){
-            if(c == 'Z'){
-                nuevoChar = 'A';
-            } else if (c == '9'){
-                nuevoChar = '0';
-            }else {
-                nuevoChar = (char) (c + 1);
-            }
-        }
-        return c;
     }
 }
