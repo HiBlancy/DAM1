@@ -1,16 +1,20 @@
+import java.time.LocalDate;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.println("Dime la fecha a modificar");
+        LocalDate fecha = LocalDate.parse(sc.nextLine());
+        System.out.println("Dime los dias a modificar");
+        int dias = sc.nextInt();
+        sc.nextLine();
 
+        fecha = modificarFecha(fecha, dias);
+        System.out.println(fecha);
+    }
 
-
-        /*Hacer un programa que tenga un métodoo que reciba dos parámetros, uno con la
-        fecha a modificar,  y el  segundo  con la  cantidad  de  días a  sumar  o
-        restar. Si la  cantidad de días es mayor que cero entonces se sumarán dichos
-        días a la fecha,  por el contrario, si la variable días es menor que cero,
-        entonces se restarán dichos  días a la fecha. Comprobar que el métodoo
-         funciona. */
+    public static LocalDate modificarFecha(LocalDate fecha, int dias){
+        return fecha.plusDays(dias);
     }
 }
