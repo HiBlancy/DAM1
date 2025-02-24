@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Teoria">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Teoria/out/artifacts/Teoria_jar/Teoria.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

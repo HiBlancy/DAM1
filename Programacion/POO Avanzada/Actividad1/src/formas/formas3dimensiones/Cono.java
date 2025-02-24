@@ -1,4 +1,4 @@
-package formas3dimensiones;
+package formas.formas3dimensiones;
 
 public class Cono {
     public static void Soy(){

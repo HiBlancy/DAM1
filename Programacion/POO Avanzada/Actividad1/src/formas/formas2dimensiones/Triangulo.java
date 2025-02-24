@@ -1,4 +1,4 @@
-package formas2dimensiones;
+package formas.formas2dimensiones;
 
 public class Triangulo {
     public static void Soy(){

@@ -11,31 +11,31 @@ public class Main {
         String estacion = sc.nextLine().toLowerCase();
 
         LocalDate fechaActual = LocalDate.now();
-        int año = fechaActual.getYear();
-
-        LocalDate fechaPrimavera = LocalDate.of(año, 3, 20);
-        LocalDate fechaVerano = LocalDate.of(año, 6, 21);
-        LocalDate fechaOtoño = LocalDate.of(año, 9, 23);
-        LocalDate fechaInvierno = LocalDate.of(año, 12, 21);
+        LocalDate fechaEstacion = LocalDate.now();
 
         long dias = 0;
         switch (estacion){
             case "primavera":
-                dias = ChronoUnit.DAYS.between(fechaActual,fechaPrimavera);
+                fechaEstacion = LocalDate.parse("2025-03-20");
                 break;
             case "verano":
-                dias = ChronoUnit.DAYS.between(fechaActual,fechaVerano);
+                fechaEstacion = LocalDate.parse("2025-06-21");
                 break;
             case "otoño":
-                dias = ChronoUnit.DAYS.between(fechaActual,fechaOtoño);
+                fechaEstacion = LocalDate.parse("2025-09-22");
                 break;
             case "invierno":
-                dias = ChronoUnit.DAYS.between(fechaActual,fechaInvierno);
+                fechaEstacion = LocalDate.parse("2025-12-22");
                 break;
             default:
                 System.out.println("Estacion incorrecta");
                 break;
         }
-        System.out.printf("Quedan " + dias + " dias para que empiece " + estacion);
+
+        if(fechaActual.isAfter(fechaEstacion)){
+            fechaEstacion = fechaEstacion.plusYears(1);
+        }
+
+        System.out.printf("Quedan " + ChronoUnit.DAYS.between(fechaActual, fechaEstacion));
     }
 }

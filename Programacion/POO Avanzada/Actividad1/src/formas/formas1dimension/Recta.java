@@ -1,4 +1,4 @@
-package formas1dimension;
+package formas.formas1dimension;
 
 public class Recta {
     public static void Soy(){

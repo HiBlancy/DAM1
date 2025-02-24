@@ -1,4 +1,4 @@
-package formas3dimensiones;
+package formas.formas3dimensiones;
 
 public class Esfera {
     public static void Soy(){
