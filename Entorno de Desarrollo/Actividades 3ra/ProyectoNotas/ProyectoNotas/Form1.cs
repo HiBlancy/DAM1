@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -14,6 +15,9 @@ namespace ProyectoNotas
     {
         private List<AlumnoModel> listaAlumnos = new List<AlumnoModel>();
         private int contadorId = 0;
+        private String rutaEscritura;
+        private String rutaLectura;
+
         public Form1()
         {
             InitializeComponent();
@@ -37,13 +41,31 @@ namespace ProyectoNotas
                     listaAlumnos.Add(miAlumno);
                     txtNotaFinal.Text = "" + miAlumno.NotaMedia;
                     contadorId++;
-                    cargarLista(listaAlumnos);
+                    cargarLista();
                     limpiar();
+
+                    escribirAlumno(miAlumno);
                 }
             }
             else
             {
                 MessageBox.Show("Error");
+            }
+        }
+
+        private void escribirAlumno(AlumnoModel miAlumno)
+        {
+            if (rutaEscritura == null)
+            {
+                MessageBox.Show("Tienes que guardar antes el archivo");
+            }
+            else 
+            {
+                StreamWriter salida = File.AppendText(rutaEscritura);
+                salida.WriteLine(miAlumno.Nombre + ";" + miAlumno.Apellidos + ";" +
+                    miAlumno.Nota1 + ";" + miAlumno.Nota2 + ";" + miAlumno.Nota3 + ";" +
+                    miAlumno.NotaMedia);
+                salida.Close();
             }
         }
 
@@ -69,14 +91,26 @@ namespace ProyectoNotas
             return true;
         }
 
-        private void cargarLista(List<AlumnoModel> lista)
+        private void cargarLista()
         {
-            lbLista.Items.Clear();
-            foreach(AlumnoModel alumno in lista)
+            listaAlumnos.Clear();
+            StreamReader entrada = File.OpenText(rutaLectura);
+            String linea = entrada.ReadLine();
+
+            while(linea != null)
             {
-                lbLista.Items.Add("" + alumno.Identificador + " " +
-                    alumno.Nombre + " " + alumno.Apellidos);
+                String[] trocitos = linea.Split(';');
+                AlumnoModel a = new AlumnoModel(contadorId, 
+                    trocitos[1], 
+                    trocitos[0], 
+                    float.Parse(trocitos[2]), 
+                    float.Parse(trocitos[3]), 
+                    float.Parse(trocitos[4])
+                    );
+                listaAlumnos.Add(a);
+                linea = entrada.ReadLine();
             }
+            entrada.Close();
         }
 
         private void lbLista_SelectedIndexChanged(object sender, EventArgs e)
@@ -131,7 +165,6 @@ namespace ProyectoNotas
                         alumno.NotaMedia = alumno.calcularNotaMedia();
                     }
                 }
-                cargarLista(listaAlumnos);
                 limpiar();
             }
             else
@@ -154,7 +187,6 @@ namespace ProyectoNotas
                         break;
                     }
                 }
-                cargarLista(listaAlumnos);
                 limpiar();
             }
             else
@@ -166,7 +198,6 @@ namespace ProyectoNotas
         private void rbOrdenarApellido_CheckedChanged(object sender, EventArgs e)
         {
             listaAlumnos.Sort();
-            cargarLista(listaAlumnos);
         }
 
         private void rbAlumnosAprobados_CheckedChanged(object sender, EventArgs e)
@@ -179,7 +210,6 @@ namespace ProyectoNotas
                     aprobados.Add(alumno);
                 }
             }
-            cargarLista(aprobados);
         }
 
         private void rbAlumnosSuspendidos_CheckedChanged(object sender, EventArgs e)
@@ -192,7 +222,34 @@ namespace ProyectoNotas
                     suspendidos.Add(alumno);
                 }
             }
-            cargarLista(suspendidos);
+        }
+
+        private void btnGuardar_Click(object sender, EventArgs e)
+        {
+            if(sfdGuardar.ShowDialog() == DialogResult.OK) 
+            {
+                rutaEscritura = sfdGuardar.FileName;
+                txtArchivo.Text = rutaEscritura;
+            }
+        }
+
+        private void btnAbrir_Click(object sender, EventArgs e)
+        {
+            if(ofdAbrir.ShowDialog() == DialogResult.OK)
+            {
+                rutaLectura = ofdAbrir.FileName;
+                txtArchivo.Text = rutaLectura;
+                rellenarAlumnos();
+            }
+        }
+
+        private void rellenarAlumnos()
+        {
+            lbLista.Items.Clear();
+            foreach(AlumnoModel a in listaAlumnos)
+            {
+                lbLista
+            }
         }
     }
 }

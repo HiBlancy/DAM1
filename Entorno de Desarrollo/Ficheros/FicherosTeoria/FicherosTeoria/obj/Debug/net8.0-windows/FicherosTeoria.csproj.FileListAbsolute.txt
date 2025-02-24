@@ -1,0 +1,17 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\bin\Debug\net8.0-windows\FicherosTeoria.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\bin\Debug\net8.0-windows\FicherosTeoria.deps.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\bin\Debug\net8.0-windows\FicherosTeoria.runtimeconfig.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\bin\Debug\net8.0-windows\FicherosTeoria.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\bin\Debug\net8.0-windows\FicherosTeoria.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.Form1.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.AssemblyInfoInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.AssemblyInfo.cs
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.sourcelink.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\refint\FicherosTeoria.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\FicherosTeoria.genruntimeconfig.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosTeoria\FicherosTeoria\obj\Debug\net8.0-windows\ref\FicherosTeoria.dll

@@ -49,6 +49,12 @@
             this.btnMod = new System.Windows.Forms.Button();
             this.btnEliminar = new System.Windows.Forms.Button();
             this.lbLista = new System.Windows.Forms.ListBox();
+            this.lblArchivo = new System.Windows.Forms.Label();
+            this.txtArchivo = new System.Windows.Forms.TextBox();
+            this.btnAbrir = new System.Windows.Forms.Button();
+            this.btnGuardar = new System.Windows.Forms.Button();
+            this.ofdAbrir = new System.Windows.Forms.OpenFileDialog();
+            this.sfdGuardar = new System.Windows.Forms.SaveFileDialog();
             this.gbGrupo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nud3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nud2)).BeginInit();
@@ -233,7 +239,7 @@
             // 
             // btnMod
             // 
-            this.btnMod.Location = new System.Drawing.Point(347, 475);
+            this.btnMod.Location = new System.Drawing.Point(570, 410);
             this.btnMod.Name = "btnMod";
             this.btnMod.Size = new System.Drawing.Size(192, 42);
             this.btnMod.TabIndex = 5;
@@ -243,7 +249,7 @@
             // 
             // btnEliminar
             // 
-            this.btnEliminar.Location = new System.Drawing.Point(347, 542);
+            this.btnEliminar.Location = new System.Drawing.Point(457, 458);
             this.btnEliminar.Name = "btnEliminar";
             this.btnEliminar.Size = new System.Drawing.Size(192, 39);
             this.btnEliminar.TabIndex = 6;
@@ -257,15 +263,64 @@
             this.lbLista.ItemHeight = 20;
             this.lbLista.Location = new System.Drawing.Point(31, 97);
             this.lbLista.Name = "lbLista";
-            this.lbLista.Size = new System.Drawing.Size(282, 484);
+            this.lbLista.Size = new System.Drawing.Size(282, 304);
             this.lbLista.TabIndex = 7;
             this.lbLista.SelectedIndexChanged += new System.EventHandler(this.lbLista_SelectedIndexChanged);
+            // 
+            // lblArchivo
+            // 
+            this.lblArchivo.AutoSize = true;
+            this.lblArchivo.Location = new System.Drawing.Point(47, 508);
+            this.lblArchivo.Name = "lblArchivo";
+            this.lblArchivo.Size = new System.Drawing.Size(83, 20);
+            this.lblArchivo.TabIndex = 13;
+            this.lblArchivo.Text = "ARCHIVO";
+            // 
+            // txtArchivo
+            // 
+            this.txtArchivo.Location = new System.Drawing.Point(139, 505);
+            this.txtArchivo.Name = "txtArchivo";
+            this.txtArchivo.ReadOnly = true;
+            this.txtArchivo.Size = new System.Drawing.Size(100, 26);
+            this.txtArchivo.TabIndex = 13;
+            // 
+            // btnAbrir
+            // 
+            this.btnAbrir.Location = new System.Drawing.Point(72, 543);
+            this.btnAbrir.Name = "btnAbrir";
+            this.btnAbrir.Size = new System.Drawing.Size(192, 43);
+            this.btnAbrir.TabIndex = 14;
+            this.btnAbrir.Text = "ABRIR";
+            this.btnAbrir.UseVisualStyleBackColor = true;
+            this.btnAbrir.Click += new System.EventHandler(this.btnAbrir_Click);
+            // 
+            // btnGuardar
+            // 
+            this.btnGuardar.Location = new System.Drawing.Point(281, 543);
+            this.btnGuardar.Name = "btnGuardar";
+            this.btnGuardar.Size = new System.Drawing.Size(192, 43);
+            this.btnGuardar.TabIndex = 15;
+            this.btnGuardar.Text = "GUARDAR";
+            this.btnGuardar.UseVisualStyleBackColor = true;
+            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
+            // 
+            // ofdAbrir
+            // 
+            this.ofdAbrir.InitialDirectory = "C:\\Users\\IevaRituma\\Desktop\\DAM\\Entorno de Desarrollo\\Ficheros";
+            // 
+            // sfdGuardar
+            // 
+            this.sfdGuardar.InitialDirectory = "C:\\Users\\IevaRituma\\Desktop\\DAM\\Entorno de Desarrollo\\Ficheros";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 677);
+            this.Controls.Add(this.btnGuardar);
+            this.Controls.Add(this.btnAbrir);
+            this.Controls.Add(this.txtArchivo);
+            this.Controls.Add(this.lblArchivo);
             this.Controls.Add(this.lbLista);
             this.Controls.Add(this.btnEliminar);
             this.Controls.Add(this.btnMod);
@@ -309,6 +364,12 @@
         private System.Windows.Forms.Button btnMod;
         private System.Windows.Forms.Button btnEliminar;
         private System.Windows.Forms.ListBox lbLista;
+        private System.Windows.Forms.Label lblArchivo;
+        private System.Windows.Forms.TextBox txtArchivo;
+        private System.Windows.Forms.Button btnAbrir;
+        private System.Windows.Forms.Button btnGuardar;
+        private System.Windows.Forms.OpenFileDialog ofdAbrir;
+        private System.Windows.Forms.SaveFileDialog sfdGuardar;
     }
 }
 
