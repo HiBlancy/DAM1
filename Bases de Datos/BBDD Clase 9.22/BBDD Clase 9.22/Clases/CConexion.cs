@@ -13,7 +13,7 @@ namespace BBDD_Clase_9._22.Clases
         MySqlConnection connex = new MySqlConnection();
 
         static string servidor = "localhost";
-        static string bd = "escuela";
+        static string bd = "veterinaria";
         static string usuario = "root";
         static string password = "BlancyIsHere9877";
         static string puerto = "3306";
