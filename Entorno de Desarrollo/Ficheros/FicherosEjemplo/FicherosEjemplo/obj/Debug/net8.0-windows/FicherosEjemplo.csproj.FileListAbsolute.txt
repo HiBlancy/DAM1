@@ -1,0 +1,17 @@
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\bin\Debug\net8.0-windows\FicherosEjemplo.exe
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\bin\Debug\net8.0-windows\FicherosEjemplo.deps.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\bin\Debug\net8.0-windows\FicherosEjemplo.runtimeconfig.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\bin\Debug\net8.0-windows\FicherosEjemplo.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\bin\Debug\net8.0-windows\FicherosEjemplo.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.Form1.resources
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.csproj.GenerateResource.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.AssemblyInfoInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.AssemblyInfo.cs
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.csproj.CoreCompileInputs.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.sourcelink.json
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\refint\FicherosEjemplo.dll
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.pdb
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\FicherosEjemplo.genruntimeconfig.cache
+C:\Users\IevaRituma\Desktop\DAM\Entorno de Desarrollo\Ficheros\FicherosEjemplo\FicherosEjemplo\obj\Debug\net8.0-windows\ref\FicherosEjemplo.dll
