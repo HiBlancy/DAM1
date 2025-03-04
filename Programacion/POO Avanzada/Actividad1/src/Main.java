@@ -9,20 +9,25 @@ import formas.formas3dimensiones.Esfera;
 
 public class Main {
     public static void main(String[] args) {
-//        Recta.Soy();
-//        Curva.Soy();
-//
-//        Cuadrilatero.Soy();
-//        Elipse.Soy();
-//        Triangulo.Soy();
-//
-//        Cilindro.Soy();
-//        Cono.Soy();
-//        Esfera.Soy();
 
         Curva curva = new Curva();
         curva.Soy();
+        Recta recta = new Recta();
+        recta.Soy();
 
+        Cuadrilatero cuadrilatero = new Cuadrilatero();
+        cuadrilatero.Soy();
+        Elipse elipse = new Elipse();
+        elipse.Soy();
+        Triangulo triangulo = new Triangulo();
+        triangulo.Soy();
+
+        Cilindro cilindro = new Cilindro();
+        cilindro.Soy();
+        Cono cono = new Cono();
+        cono.Soy();
+        Esfera esfera = new Esfera();
+        esfera.Soy();
 
     }
 }

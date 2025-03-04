@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Actividad2_jar">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../Actividad2/out/artifacts/Actividad2_jar" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../Actividad2/out/artifacts/Actividad2_jar" recursive="false" />
+  </library>
+</component>
