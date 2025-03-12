@@ -29,6 +29,10 @@
         private void InitializeComponent()
         {
             this.gbDatosCliente = new System.Windows.Forms.GroupBox();
+            this.txtTelefono = new System.Windows.Forms.TextBox();
+            this.txtDomicilio = new System.Windows.Forms.TextBox();
+            this.lblTelefono = new System.Windows.Forms.Label();
+            this.lblDomicilio = new System.Windows.Forms.Label();
             this.btnModificar = new System.Windows.Forms.Button();
             this.btnEliminar = new System.Windows.Forms.Button();
             this.btnGuardar = new System.Windows.Forms.Button();
@@ -40,10 +44,6 @@
             this.lblNombre = new System.Windows.Forms.Label();
             this.dgvTotalClientes = new System.Windows.Forms.DataGridView();
             this.button1 = new System.Windows.Forms.Button();
-            this.lblDomicilio = new System.Windows.Forms.Label();
-            this.lblTelefono = new System.Windows.Forms.Label();
-            this.txtDomicilio = new System.Windows.Forms.TextBox();
-            this.txtTelefono = new System.Windows.Forms.TextBox();
             this.gbDatosCliente.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTotalClientes)).BeginInit();
             this.SuspendLayout();
@@ -64,39 +64,76 @@
             this.gbDatosCliente.Controls.Add(this.lblId);
             this.gbDatosCliente.Controls.Add(this.lblNombre);
             this.gbDatosCliente.Location = new System.Drawing.Point(15, 21);
-            this.gbDatosCliente.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbDatosCliente.Margin = new System.Windows.Forms.Padding(2);
             this.gbDatosCliente.Name = "gbDatosCliente";
-            this.gbDatosCliente.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbDatosCliente.Padding = new System.Windows.Forms.Padding(2);
             this.gbDatosCliente.Size = new System.Drawing.Size(189, 244);
             this.gbDatosCliente.TabIndex = 0;
             this.gbDatosCliente.TabStop = false;
             this.gbDatosCliente.Text = "Datos cliente";
-            this.gbDatosCliente.Enter += new System.EventHandler(this.gbDatosCliente_Enter);
+            // 
+            // txtTelefono
+            // 
+            this.txtTelefono.Location = new System.Drawing.Point(73, 133);
+            this.txtTelefono.Margin = new System.Windows.Forms.Padding(2);
+            this.txtTelefono.Name = "txtTelefono";
+            this.txtTelefono.Size = new System.Drawing.Size(101, 20);
+            this.txtTelefono.TabIndex = 12;
+            // 
+            // txtDomicilio
+            // 
+            this.txtDomicilio.Location = new System.Drawing.Point(73, 106);
+            this.txtDomicilio.Margin = new System.Windows.Forms.Padding(2);
+            this.txtDomicilio.Name = "txtDomicilio";
+            this.txtDomicilio.Size = new System.Drawing.Size(101, 20);
+            this.txtDomicilio.TabIndex = 11;
+            // 
+            // lblTelefono
+            // 
+            this.lblTelefono.AutoSize = true;
+            this.lblTelefono.Location = new System.Drawing.Point(19, 136);
+            this.lblTelefono.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblTelefono.Name = "lblTelefono";
+            this.lblTelefono.Size = new System.Drawing.Size(49, 13);
+            this.lblTelefono.TabIndex = 10;
+            this.lblTelefono.Text = "Telefono";
+            // 
+            // lblDomicilio
+            // 
+            this.lblDomicilio.AutoSize = true;
+            this.lblDomicilio.Location = new System.Drawing.Point(19, 109);
+            this.lblDomicilio.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblDomicilio.Name = "lblDomicilio";
+            this.lblDomicilio.Size = new System.Drawing.Size(49, 13);
+            this.lblDomicilio.TabIndex = 9;
+            this.lblDomicilio.Text = "Domicilio";
             // 
             // btnModificar
             // 
             this.btnModificar.Location = new System.Drawing.Point(103, 204);
-            this.btnModificar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnModificar.Margin = new System.Windows.Forms.Padding(2);
             this.btnModificar.Name = "btnModificar";
             this.btnModificar.Size = new System.Drawing.Size(71, 21);
             this.btnModificar.TabIndex = 8;
             this.btnModificar.Text = "Modificar";
             this.btnModificar.UseVisualStyleBackColor = true;
+            this.btnModificar.Click += new System.EventHandler(this.btnModificar_Click_1);
             // 
             // btnEliminar
             // 
             this.btnEliminar.Location = new System.Drawing.Point(22, 204);
-            this.btnEliminar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnEliminar.Margin = new System.Windows.Forms.Padding(2);
             this.btnEliminar.Name = "btnEliminar";
             this.btnEliminar.Size = new System.Drawing.Size(69, 21);
             this.btnEliminar.TabIndex = 7;
             this.btnEliminar.Text = "Eliminar";
             this.btnEliminar.UseVisualStyleBackColor = true;
+            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click_1);
             // 
             // btnGuardar
             // 
             this.btnGuardar.Location = new System.Drawing.Point(22, 174);
-            this.btnGuardar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnGuardar.Margin = new System.Windows.Forms.Padding(2);
             this.btnGuardar.Name = "btnGuardar";
             this.btnGuardar.Size = new System.Drawing.Size(152, 20);
             this.btnGuardar.TabIndex = 6;
@@ -107,7 +144,7 @@
             // txtApellido
             // 
             this.txtApellido.Location = new System.Drawing.Point(74, 78);
-            this.txtApellido.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtApellido.Margin = new System.Windows.Forms.Padding(2);
             this.txtApellido.Name = "txtApellido";
             this.txtApellido.Size = new System.Drawing.Size(101, 20);
             this.txtApellido.TabIndex = 5;
@@ -115,7 +152,7 @@
             // txtNombre
             // 
             this.txtNombre.Location = new System.Drawing.Point(74, 50);
-            this.txtNombre.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtNombre.Margin = new System.Windows.Forms.Padding(2);
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(101, 20);
             this.txtNombre.TabIndex = 4;
@@ -123,7 +160,7 @@
             // txtID
             // 
             this.txtID.Location = new System.Drawing.Point(74, 21);
-            this.txtID.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtID.Margin = new System.Windows.Forms.Padding(2);
             this.txtID.Name = "txtID";
             this.txtID.Size = new System.Drawing.Size(101, 20);
             this.txtID.TabIndex = 3;
@@ -160,63 +197,21 @@
             // 
             // dgvTotalClientes
             // 
-            this.dgvTotalClientes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvTotalClientes.Location = new System.Drawing.Point(218, 29);
-            this.dgvTotalClientes.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgvTotalClientes.Location = new System.Drawing.Point(228, 24);
             this.dgvTotalClientes.Name = "dgvTotalClientes";
-            this.dgvTotalClientes.RowHeadersWidth = 62;
-            this.dgvTotalClientes.RowTemplate.Height = 28;
-            this.dgvTotalClientes.Size = new System.Drawing.Size(389, 236);
-            this.dgvTotalClientes.TabIndex = 1;
-            this.dgvTotalClientes.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTotalClientes_CellContentClick);
+            this.dgvTotalClientes.Size = new System.Drawing.Size(365, 263);
+            this.dgvTotalClientes.TabIndex = 3;
             // 
             // button1
             // 
             this.button1.Location = new System.Drawing.Point(29, 291);
-            this.button1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.button1.Margin = new System.Windows.Forms.Padding(2);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(101, 28);
             this.button1.TabIndex = 2;
             this.button1.Text = "button1";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
-            // 
-            // lblDomicilio
-            // 
-            this.lblDomicilio.AutoSize = true;
-            this.lblDomicilio.Location = new System.Drawing.Point(19, 109);
-            this.lblDomicilio.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.lblDomicilio.Name = "lblDomicilio";
-            this.lblDomicilio.Size = new System.Drawing.Size(49, 13);
-            this.lblDomicilio.TabIndex = 9;
-            this.lblDomicilio.Text = "Domicilio";
-            this.lblDomicilio.Click += new System.EventHandler(this.label1_Click);
-            // 
-            // lblTelefono
-            // 
-            this.lblTelefono.AutoSize = true;
-            this.lblTelefono.Location = new System.Drawing.Point(19, 136);
-            this.lblTelefono.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.lblTelefono.Name = "lblTelefono";
-            this.lblTelefono.Size = new System.Drawing.Size(49, 13);
-            this.lblTelefono.TabIndex = 10;
-            this.lblTelefono.Text = "Telefono";
-            // 
-            // txtDomicilio
-            // 
-            this.txtDomicilio.Location = new System.Drawing.Point(73, 106);
-            this.txtDomicilio.Margin = new System.Windows.Forms.Padding(2);
-            this.txtDomicilio.Name = "txtDomicilio";
-            this.txtDomicilio.Size = new System.Drawing.Size(101, 20);
-            this.txtDomicilio.TabIndex = 11;
-            // 
-            // txtTelefono
-            // 
-            this.txtTelefono.Location = new System.Drawing.Point(73, 133);
-            this.txtTelefono.Margin = new System.Windows.Forms.Padding(2);
-            this.txtTelefono.Name = "txtTelefono";
-            this.txtTelefono.Size = new System.Drawing.Size(101, 20);
-            this.txtTelefono.TabIndex = 12;
             // 
             // Form1
             // 
@@ -226,10 +221,9 @@
             this.Controls.Add(this.button1);
             this.Controls.Add(this.dgvTotalClientes);
             this.Controls.Add(this.gbDatosCliente);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "Form1";
             this.Text = "Form1";
-            this.Load += new System.EventHandler(this.Form1_Load);
             this.gbDatosCliente.ResumeLayout(false);
             this.gbDatosCliente.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTotalClientes)).EndInit();

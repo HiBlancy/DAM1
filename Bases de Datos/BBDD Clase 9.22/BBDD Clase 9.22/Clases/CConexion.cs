@@ -1,6 +1,7 @@
 ﻿using MySql.Data.MySqlClient;
 using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -26,15 +27,18 @@ namespace BBDD_Clase_9._22.Clases
         {
             try
             {
-                connex.ConnectionString = cadenaConexion;
-                connex.Open();
-                MessageBox.Show("se conecta a la base de datos");
+                if (connex.State != ConnectionState.Open)
+                {
+                    connex.ConnectionString = cadenaConexion;
+                    connex.Open();
+                }
+                return connex;
             }
             catch (Exception ex)
             {
-                MessageBox.Show("NO se ha realizado la conexion a la BBDD" + ex.ToString());
+                MessageBox.Show("Error al conectar a la base de datos: " + ex.Message);
+                return null;
             }
-            return connex;
         }
 
         public void cerrarConexion()

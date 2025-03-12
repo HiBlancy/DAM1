@@ -3,19 +3,27 @@
   "WorkspaceRootPath": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\bases de datos\\bbdd clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\bases de datos\\bbdd clase 9.22\\bbdd clase 9.22\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\bases de datos\\bbdd clase 9.22\\bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\bases de datos\\bbdd clase 9.22\\bbdd clase 9.22\\clases\\cclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\bases de datos\\bbdd clase 9.22\\bbdd clase 9.22\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\bbdd clase 9.22\\clases\\cclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\clases\\cclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -26,24 +34,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CClientes.cs",
-              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CClientes.cs",
-              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Clases\\CClientes.cs",
-              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CClientes.cs",
-              "RelativeToolTip": "BBDD Clase 9.22\\Clases\\CClientes.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAgwCQAAAApAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "BBDD Clase 9.22\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-26T08:33:29.107Z",
+              "WhenOpened": "2025-03-12T09:50:34.777Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Program.cs",
+              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Program.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Program.cs",
+              "RelativeToolTip": "BBDD Clase 9.22\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T09:50:16.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Form1.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Form1.cs",
               "RelativeDocumentMoniker": "BBDD Clase 9.22\\Form1.cs",
@@ -55,28 +76,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Form1.cs",
               "RelativeDocumentMoniker": "BBDD Clase 9.22\\Form1.cs",
               "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Form1.cs",
               "RelativeToolTip": "BBDD Clase 9.22\\Form1.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAiwE4AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwFgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-08T10:01:03.267Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "CConexion.cs",
               "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CConexion.cs",
               "RelativeDocumentMoniker": "BBDD Clase 9.22\\Clases\\CConexion.cs",
               "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CConexion.cs",
               "RelativeToolTip": "BBDD Clase 9.22\\Clases\\CConexion.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACsAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-08T08:49:00.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CClientes.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CClientes.cs",
+              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Clases\\CClientes.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Bases de Datos\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CClientes.cs",
+              "RelativeToolTip": "BBDD Clase 9.22\\Clases\\CClientes.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwHMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-26T08:33:29.107Z",
               "EditorCaption": ""
             }
           ]

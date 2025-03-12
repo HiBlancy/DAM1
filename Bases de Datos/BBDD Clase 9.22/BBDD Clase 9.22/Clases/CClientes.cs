@@ -108,7 +108,6 @@ namespace BBDD_Clase_9._22.Clases
             {
                 CConexion objetoConexion = new CConexion();
 
-
                 String query = "delete from dueño where idDueño= '" + Id.Text + "';";
 
                 MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
@@ -119,7 +118,6 @@ namespace BBDD_Clase_9._22.Clases
 
                 }
                 objetoConexion.cerrarConexion();
-
 
             }
             catch (Exception ex)

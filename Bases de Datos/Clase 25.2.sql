@@ -140,25 +140,28 @@ DELETE FROM alumnos WHERE id_alumno = 3;
 -- Ejercicio 5: Calcular Promedio de Notas
 CREATE TABLE promedio_notas (
     id_promedio INT AUTO_INCREMENT PRIMARY KEY,
-    id_alumno INT,
+    id_alumno INT UNIQUE,
     promedio DECIMAL(4,2),
     FOREIGN KEY (id_alumno) REFERENCES alumnos(id_alumno)
 );
 
 DELIMITER //
-CREATE PROCEDURE calcular_promedio_notas(IN alumno_id INT)
+CREATE TRIGGER despues_insert_calificacion
+AFTER INSERT ON calificaciones
+FOR EACH ROW
 BEGIN
-    DECLARE avg_nota DECIMAL(4,2);
-    
-    SELECT AVG(nota) INTO avg_nota
-    FROM calificaciones
-    WHERE id_alumno = alumno_id;
-    
     INSERT INTO promedio_notas (id_alumno, promedio)
-    VALUES (alumno_id, avg_nota)
-    ON DUPLICATE KEY UPDATE promedio = avg_nota;
+    VALUES (NEW.id_alumno, (SELECT AVG(nota) FROM calificaciones WHERE id_alumno = NEW.id_alumno))
+    ON DUPLICATE KEY UPDATE promedio = (SELECT AVG(nota) FROM calificaciones WHERE id_alumno = NEW.id_alumno);
 END //
 DELIMITER ;
+
+INSERT INTO calificaciones (id_alumno, id_asignatura, nota, fecha_examen) VALUES (1, 1, 10, '2021-02-02');
+INSERT INTO calificaciones (id_alumno, id_asignatura, nota, fecha_examen) VALUES (1, 3, 3, '2021-03-02');
+
+SELECT * FROM promedio_notas;
+
+drop table promedio_notas;
 
 -- Ejercicio 6: Mensaje si un Alumno Suspende
 DELIMITER //
