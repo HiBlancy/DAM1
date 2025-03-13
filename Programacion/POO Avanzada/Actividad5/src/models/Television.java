@@ -1,23 +1,27 @@
+
+
 package models;
 
 public class Television extends Electrodomestico{
     private double resolucion;
     private boolean sintonizadorTDT;
 
-    private static double CARGA_DEFECTO = 20;
-    private static boolean SINTONIZADORTDT_DEFECTO = false;
-
-    public Television(int precioBase, double peso, char consumoEnergetico, String color, double resolucion, boolean sintonizadorTDT) {
-        super(precioBase, peso, consumoEnergetico, color);
-        this.resolucion = CARGA_DEFECTO;
-        this.sintonizadorTDT = SINTONIZADORTDT_DEFECTO;
-    }
+    private static int RESOLUCION_DEFECTO = 20;
+    private static boolean SINTONIZADOR_TDT_DEFECTO = false;
 
     public Television() {
+        this.resolucion = RESOLUCION_DEFECTO;
+        this.sintonizadorTDT = SINTONIZADOR_TDT_DEFECTO;
     }
 
-    public Television(String color, double precioBase, double resolucion, boolean sintonizadorTDT) {
-        super(color, precioBase);
+    public Television(double precioBase, int peso) {
+        super(precioBase, peso);
+        this.resolucion = RESOLUCION_DEFECTO;
+        this.sintonizadorTDT = SINTONIZADOR_TDT_DEFECTO;
+    }
+
+    public Television(int precioBase, int peso, char consumoEnergetico, String color, double resolucion, boolean sintonizadorTDT) {
+        super(precioBase, peso, consumoEnergetico, color);
         this.resolucion = resolucion;
         this.sintonizadorTDT = sintonizadorTDT;
     }
