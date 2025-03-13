@@ -19,6 +19,7 @@ namespace BBDD_Clase_9._22
             objetoUsuarios.MostrarClientes(dgvTotalClientes);
             // Establece el título del formulario
             this.Text = "VetManager - Gestión Veterinaria";
+            this.dgvTotalClientes.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTotalClientes_CellDoubleClick);
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -31,22 +32,6 @@ namespace BBDD_Clase_9._22
             Clases.CClientes objetoUsuarios = new Clases.CClientes();
             objetoUsuarios.SeleccionarClientes(dgvTotalClientes, txtID, txtNombre, txtApellido, txtDomicilio, txtTelefono);
 
-        }
-
-        private void btnModificar_Click(object sender, EventArgs e)
-        {
-            Clases.CClientes objetoUsuarios = new Clases.CClientes();
-            objetoUsuarios.ModificarClientes(txtID, txtNombre, txtApellido, txtDomicilio, txtTelefono);
-            objetoUsuarios.MostrarClientes(dgvTotalClientes);
-            LimpiarControles();
-        }
-
-        private void btnEliminar_Click(object sender, EventArgs e)
-        {
-            Clases.CClientes objetoUsuarios = new Clases.CClientes();
-            objetoUsuarios.EliminarClientes(txtID);
-            objetoUsuarios.MostrarClientes(dgvTotalClientes);
-            LimpiarControles();
         }
 
         private void LimpiarControles()
@@ -65,24 +50,39 @@ namespace BBDD_Clase_9._22
             LimpiarControles();
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void btnEliminar_Click_1(object sender, EventArgs e)
         {
+            if (string.IsNullOrEmpty(txtID.Text))
+            {
+                MessageBox.Show("Por favor, seleccione un cliente para eliminar.");
+                return;
+            }
 
+            // Verifica que el ID sea un número válido
+            if (!int.TryParse(txtID.Text, out int id))
+            {
+                MessageBox.Show("El ID del cliente no es válido.");
+                return;
+            }
+
+            Clases.CClientes objetoUsuarios = new Clases.CClientes();
+            objetoUsuarios.EliminarClientes(txtID);
+            objetoUsuarios.MostrarClientes(dgvTotalClientes);
+            LimpiarControles();
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void btnModificar_Click_1(object sender, EventArgs e)
         {
+            if (string.IsNullOrEmpty(txtID.Text))
+            {
+                MessageBox.Show("Por favor, seleccione un cliente para modificar.");
+                return;
+            }
 
-        }
-
-        private void gbDatosCliente_Enter(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dgvTotalClientes_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
+            Clases.CClientes objetoUsuarios = new Clases.CClientes();
+            objetoUsuarios.ModificarClientes(txtID, txtNombre, txtApellido, txtDomicilio, txtTelefono);
+            objetoUsuarios.MostrarClientes(dgvTotalClientes);
+            LimpiarControles();
         }
     }
 }
