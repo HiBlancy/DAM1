@@ -8,7 +8,7 @@ public class Locales extends Inmuebles {
     public Locales() {
     }
 
-    public Locales(int identificador, double valorDeCompra, String direccion, int aream2, String localizacion) {
+    public Locales(int identificador, double valorDeCompra, String direccion, double aream2, String localizacion) {
         super(identificador, valorDeCompra, direccion, aream2);
         this.localizacion = localizacion;
     }

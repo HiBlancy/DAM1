@@ -2,7 +2,7 @@ package models;
 
 public class Inmuebles {
     protected int identificador;
-    protected int aream2;
+    protected double aream2;
     protected String direccion;
     protected double valorDeCompra;
 
@@ -24,11 +24,11 @@ public class Inmuebles {
         this.identificador = identificador;
     }
 
-    public int getAream2() {
+    public double getAream2() {
         return aream2;
     }
 
-    public void setAream2(int aream2) {
+    public void setAream2(double aream2) {
         this.aream2 = aream2;
     }
 

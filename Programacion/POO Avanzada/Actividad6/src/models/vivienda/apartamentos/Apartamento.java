@@ -8,7 +8,7 @@ public class Apartamento extends Vivienda {
     public Apartamento() {
     }
 
-    public Apartamento(int identificador, double valorDeCompra, String direccion, int aream2, int numDeHab, int numDeBanios, double administracion) {
+    public Apartamento(int identificador, double valorDeCompra, String direccion, double aream2, int numDeHab, int numDeBanios, double administracion) {
         super(identificador, valorDeCompra, direccion, aream2, numDeHab, numDeBanios);
         this.administracion = administracion;
     }

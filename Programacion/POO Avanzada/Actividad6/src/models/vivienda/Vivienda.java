@@ -9,7 +9,7 @@ public class Vivienda extends Inmuebles {
     public Vivienda() {
     }
 
-    public Vivienda(int identificador, double valorDeCompra, String direccion, int aream2, int numDeHab, int numDeBanios) {
+    public Vivienda(int identificador, double valorDeCompra, String direccion, double aream2, int numDeHab, int numDeBanios) {
         super(identificador, valorDeCompra, direccion, aream2);
         this.numDeHab = numDeHab;
         this.numDeBanios = numDeBanios;
