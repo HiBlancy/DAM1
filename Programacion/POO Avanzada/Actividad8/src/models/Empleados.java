@@ -7,7 +7,7 @@ public abstract class Empleados {
 
     protected static final double PLUS = 300;
 
-    public abstract double Plus();
+    public abstract boolean Plus();
 
     public Empleados() {
     }
@@ -40,5 +40,14 @@ public abstract class Empleados {
 
     public void setSalario(double salario) {
         this.salario = salario;
+    }
+
+    @Override
+    public String toString() {
+        return "Empleados{" +
+                "nombre='" + nombre + '\'' +
+                ", edad=" + edad +
+                ", salario=" + salario +
+                '}';
     }
 }

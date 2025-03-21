@@ -4,11 +4,12 @@ public class Comercial extends Empleados{
     private double comision;
 
     @Override
-    public double Plus() {
+    public boolean Plus() {
         if(this.edad < 30 && this.comision < 200){
-            return salario + PLUS;
+            this.salario += PLUS;
+            return true;
         }
-        return salario;
+        return false;
     }
 
     public Comercial() {
@@ -25,5 +26,15 @@ public class Comercial extends Empleados{
 
     public void setComision(double comision) {
         this.comision = comision;
+    }
+
+    @Override
+    public String toString() {
+        return "Comercial{" +
+                "comision=" + comision +
+                ", nombre='" + nombre + '\'' +
+                ", edad=" + edad +
+                ", salario=" + salario +
+                '}';
     }
 }

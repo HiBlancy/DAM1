@@ -4,11 +4,12 @@ public class Repartidor extends Empleados{
     private String zona;
 
     @Override
-    public double Plus() {
-        if(this.zona == "Zona 3" && this.edad > 25){
-            return salario + PLUS;
+    public boolean Plus() {
+        if(this.zona.equals("zona 3") && this.edad < 25){
+            this.salario += PLUS;
+            return true;
         }
-        return salario;
+        return false;
     }
 
     public Repartidor() {
@@ -25,5 +26,15 @@ public class Repartidor extends Empleados{
 
     public void setZona(String zona) {
         this.zona = zona;
+    }
+
+    @Override
+    public String toString() {
+        return "Repartidor{" +
+                "zona='" + zona + '\'' +
+                ", nombre='" + nombre + '\'' +
+                ", edad=" + edad +
+                ", salario=" + salario +
+                '}';
     }
 }
