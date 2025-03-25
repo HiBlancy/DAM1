@@ -2,12 +2,19 @@ package models;
 
 import java.time.LocalDate;
 
+//las clases abstractas no se pueden instanciar directamente, o sea, no se pueden crear objetos de ella directamente
+//se una como plantilla para otras clases
+
 public abstract class ItemsBiblioteca {
     protected String titulo;
     protected String autor;
     protected LocalDate publicacion;
     protected int cantidad;
 
+    //deben ser protected si de esta se quieren heredar
+    //protected permite a las subclases acceder a sus atributos, pero que este oculto para el resto
+
+    //constructores, tanto vacio como con parametros
     public ItemsBiblioteca() {
     }
 
@@ -18,6 +25,7 @@ public abstract class ItemsBiblioteca {
         this.cantidad = cantidad;
     }
 
+    //getters y setters
     public String getTitulo() {
         return titulo;
     }
@@ -48,5 +56,15 @@ public abstract class ItemsBiblioteca {
 
     public void setAutor(String autor) {
         this.autor = autor;
+    }
+
+    @Override
+    public String toString() {
+        return "ItemsBiblioteca{" +
+                "titulo='" + titulo + '\'' +
+                ", autor='" + autor + '\'' +
+                ", publicacion=" + publicacion +
+                ", cantidad=" + cantidad +
+                '}';
     }
 }

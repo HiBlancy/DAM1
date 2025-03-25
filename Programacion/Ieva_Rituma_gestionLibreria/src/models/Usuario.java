@@ -8,8 +8,10 @@ public class Usuario {
     private String email;
     private List<ItemsBiblioteca> prestados;
 
+    //clase usuario con sus datos y una lista de los items prestados de la bibliotecta
+
+    //contructor vacio y con parametros
     public Usuario() {
-        this.prestados = new ArrayList<>();
     }
 
     public Usuario(String nombre, String email, List<ItemsBiblioteca> prestados) {
@@ -18,6 +20,7 @@ public class Usuario {
         this.prestados = prestados;
     }
 
+    //getters y setters
     public String getNombre() {
         return nombre;
     }
@@ -40,5 +43,14 @@ public class Usuario {
 
     public void setPrestados(List<ItemsBiblioteca> prestados) {
         this.prestados = prestados;
+    }
+
+    @Override
+    public String toString() {
+        return "Usuario{" +
+                "nombre='" + nombre + '\'' +
+                ", email='" + email + '\'' +
+                ", prestados=" + prestados +
+                '}';
     }
 }

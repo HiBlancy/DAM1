@@ -5,6 +5,8 @@ import models2.Animal;
 import models2.Gato;
 import models2.Perro;
 
+import java.util.ArrayList;
+
 public class Main {
     public static void main(String[] args) {
 //        Vehiculo vehiculo1 = new Vehiculo();
@@ -40,5 +42,43 @@ public class Main {
         gato1.getColor();
         gato1.getNombre();
         gato1.hablar();
+
+        /*POLIMORFISMO*/
+        Animal a = new Animal();
+        Perro p = new Perro();
+
+        /*UpCasting*/
+        Animal animalPerro = new Perro();
+        Animal animalGato = new Gato();
+
+        //animalPerro.getRaza();
+        animalPerro.hablar();
+
+        /*DownCasting*/
+        Perro perroAnimal = (Perro) animalPerro;
+        perroAnimal.getRaza();
+
+        ArrayList<Animal> animals = new ArrayList<>();
+
+        animals.add(new Perro());
+        animals.add(new Perro());
+        animals.add(new Gato());
+        animals.add(new Gato());
+
+        for(Animal animal : animals) {
+            animal.hablar();
+
+            if(animal instanceof Perro) {
+                Perro perro = (Perro) animal;
+                perro.getRaza();
+                System.out.println("Es un perro");
+            }else if(animal instanceof Gato) {
+                Gato gato = (Gato) animal;
+                gato.getColor();
+                System.out.println("Es un gato");
+            }else {
+                System.out.println("Es un animal");
+            }
+        }
     }
 }
