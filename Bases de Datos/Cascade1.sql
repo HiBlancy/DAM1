@@ -3,35 +3,41 @@ use clase;
 
 drop database clase;
 
-CREATE TABLE usuarios (id_usuario INT PRIMARY KEY auto_increment, nombre_usuario VARCHAR (100));
+ CREATE TABLE clientes (
+      id_cliente INT PRIMARY KEY AUTO_INCREMENT,
+      nombre_cliente VARCHAR(100)
+  );
 
-CREATE TABLE ordenes (id_orden INT PRIMARY KEY AUTO_INCREMENT, 
-id_usuario INT, descripcion VARCHAR (20), 
-FOREIGN KEY (id_usuario) REFERENCES usuarios (id_usuario));
+  CREATE TABLE pedidos (
+      id_pedido INT PRIMARY KEY AUTO_INCREMENT,
+      id_cliente INT, 
+      descripcion VARCHAR(200),
+      FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente)
+  );
 
-INSERT INTO usuarios(nombre_usuario) VALUES 
-    ("Juan Perez"), 
-    ("Ana Lopez");
-
-INSERT INTO ordenes (id_usuario, descripcion) VALUES  
-    (1, "Orden de Laptop"), 
-    (1, "Orden de Teclado"), 
-    (2, "Orden de Monitor");
+INSERT INTO clientes (nombre_cliente) VALUES ('Juan Pérez'), ('Ana López');
+INSERT INTO pedidos (id_cliente, descripcion) VALUES
+  (1, 'Pedido de Laptop'),
+  (1, 'Pedido de Monitor'),
+  (2, 'Pedido de Teclado');
 
 SET SQL_SAFE_UPDATES = 0;
 
 SET SQL_SAFE_UPDATES = 1;
 
-UPDATE usuarios SET id_usuario = 10 WHERE nombre_usuario = "Juan Perez";
-SELECT * FROM ordenes;
+UPDATE clientes SET id_cliente = 10 WHERE id_cliente = 1;
 
-DELETE FROM usuarios WHERE nombre_usuario = "Ana Lopez";
+SELECT * FROM pedidos;
+SELECT * FROM clientes;
 
-ALTER TABLE ordenes 
-	DROP FOREIGN KEY fk_ordenes_usuarios;
+DELETE FROM clientes WHERE id_cliente = 2;
 
-ALTER TABLE ordenes 
-	ADD CONSTRAINT fk_ordenes_usuarios 
-    FOREIGN KEY (id_usuario) REFERENCES usuarios(id_usuario) 
-    ON DELETE CASCADE 
-    ON UPDATE CASCADE;
+ALTER TABLE pedidos DROP FOREIGN KEY fk_pedidos_clientes;
+
+SHOW CREATE TABLE pedidos;
+
+ALTER TABLE pedidos 
+  ADD CONSTRAINT fk_pedidos_clientes 
+  FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente)
+  ON DELETE CASCADE
+  ON UPDATE CASCADE;
