@@ -15,22 +15,22 @@ namespace BBDD_Clase_9._22
         public Form1()
         {
             InitializeComponent();
-            Clases.CClientes objetoUsuarios = new Clases.CClientes();
-            objetoUsuarios.MostrarClientes(dgvTotalClientes);
+            Productos.CProductos objetoProducto = new Productos.CProductos();
+            objetoProducto.MostrarProductos(dgvTotalClientes);
             // Establece el título del formulario
-            this.Text = "VetManager - Gestión Veterinaria";
+            this.Text = "Productos Skincare";
             this.dgvTotalClientes.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTotalClientes_CellDoubleClick);
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-            Clases.CConexion objetoConexion = new Clases.CConexion();
+            Productos.CConexion objetoConexion = new Productos.CConexion();
             objetoConexion.establecerConexion();
         }
         private void dgvTotalClientes_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
         {
-            Clases.CClientes objetoUsuarios = new Clases.CClientes();
-            objetoUsuarios.SeleccionarClientes(dgvTotalClientes, txtID, txtNombre, txtApellido, txtDomicilio, txtTelefono);
+            Productos.CProductos objetoProducto = new Productos.CProductos();
+            objetoProducto.SeleccionarMarca(dgvTotalClientes, txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
 
         }
 
@@ -38,15 +38,15 @@ namespace BBDD_Clase_9._22
         {
             txtID.Text = string.Empty;
             txtNombre.Text = string.Empty;
-            txtApellido.Text = string.Empty;
-            txtDomicilio.Text = string.Empty;
+            txtFechaFundacion.Text = string.Empty;
+            txtPaisFundacion.Text = string.Empty;
             txtTelefono.Text = string.Empty;
         }
         private void btnGuardar_Click(object sender, EventArgs e)
         {
-            Clases.CClientes objetoUsuarios = new Clases.CClientes();
-            objetoUsuarios.GuardarClientes(txtID, txtNombre, txtApellido, txtDomicilio, txtTelefono);
-            objetoUsuarios.MostrarClientes(dgvTotalClientes);
+            Productos.CProductos objetoUsuarios = new Productos.CProductos();
+            objetoUsuarios.GuardarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
+            objetoUsuarios.MostrarProductos(dgvTotalClientes);
             LimpiarControles();
         }
 
@@ -54,20 +54,20 @@ namespace BBDD_Clase_9._22
         {
             if (string.IsNullOrEmpty(txtID.Text))
             {
-                MessageBox.Show("Por favor, seleccione un cliente para eliminar.");
+                MessageBox.Show("Por favor, seleccione un producto para eliminar.");
                 return;
             }
 
             // Verifica que el ID sea un número válido
             if (!int.TryParse(txtID.Text, out int id))
             {
-                MessageBox.Show("El ID del cliente no es válido.");
+                MessageBox.Show("El ID del producto no es válido.");
                 return;
             }
 
-            Clases.CClientes objetoUsuarios = new Clases.CClientes();
+            Productos.CProductos objetoUsuarios = new Productos.CProductos();
             objetoUsuarios.EliminarClientes(txtID);
-            objetoUsuarios.MostrarClientes(dgvTotalClientes);
+            objetoUsuarios.MostrarProductos(dgvTotalClientes);
             LimpiarControles();
         }
 
@@ -75,13 +75,13 @@ namespace BBDD_Clase_9._22
         {
             if (string.IsNullOrEmpty(txtID.Text))
             {
-                MessageBox.Show("Por favor, seleccione un cliente para modificar.");
+                MessageBox.Show("Por favor, seleccione un producto para modificar.");
                 return;
             }
 
-            Clases.CClientes objetoUsuarios = new Clases.CClientes();
-            objetoUsuarios.ModificarClientes(txtID, txtNombre, txtApellido, txtDomicilio, txtTelefono);
-            objetoUsuarios.MostrarClientes(dgvTotalClientes);
+            Productos.CProductos objetoUsuarios = new Productos.CProductos();
+            objetoUsuarios.ModificarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
+            objetoUsuarios.MostrarProductos(dgvTotalClientes);
             LimpiarControles();
         }
     }

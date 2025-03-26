@@ -7,14 +7,14 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace BBDD_Clase_9._22.Clases
+namespace BBDD_Clase_9._22.Productos
 {
     internal class CConexion
     {
         MySqlConnection connex = new MySqlConnection();
 
         static string servidor = "localhost";
-        static string bd = "veterinaria";
+        static string bd = "skincare";
         static string usuario = "root";
         static string password = "BlancyIsHere9877";
         static string puerto = "3306";

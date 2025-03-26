@@ -52,21 +52,60 @@ INSERT INTO ventas (id_libro, cantidad, fecha_venta) VALUES
 -- ____________________________________________________________________________________________________
 
 -- Mostrar el título de los libros junto con el nombre del autor:
-SELECT 
+SELECT l.titulo, a.nombre_autor
+FROM libros l
+JOIN autores a ON a.id_autor = l.id_autor;
 
 -- Mostrar todas las ventas realizadas, incluyendo los libros que no tienen ventas registradas:
-
-
+SELECT v.cantidad, v.fecha_venta, l.titulo
+FROM ventas v
+LEFT JOIN libros l ON l.id_libro = v.id_libro;
 
 -- Encontrar el libro con el precio más alto:
-
-
+SELECT titulo
+FROM libros
+ORDER BY precio DESC
+LIMIT 1;
 
 -- Insertar un nuevo autor con un procedimiento:
+DELIMITER //
 
+CREATE PROCEDURE insertar_nuevo_autor(
+	IN  n_nombre_autor VARCHAR(100),
+    IN n_nacionalidad VARCHAR(100))
+    
+    BEGIN
+    
+    INSERT INTO autores (nombre_autor, nacionalidad) VALUES (n_nombre_autor, n_nacionalidad);
+    
+    END //
 
+DELIMITER ;
+
+CALL insertar_nuevo_autor("Hermann Hesse", "Aleman");
+
+SELECT * FROM autores;
 
 -- transaccion inserta una venta  y confirma los cambios 
+DELIMITER //
 
+CREATE PROCEDURE nueva_venta(
+	IN  n_nombre_libro VARCHAR(100),
+    IN n_cantidad INT(3))
+    
+    BEGIN
+    START TRANSACTION;
+    
+    INSERT INTO ventas (titulo, cantidad) VALUES (n_nombre_libro, n_cantidad);
+    
+    -- Si el libro que se quiere vender existe pues se hace la venta y se hace commit si no rollbakc
+    COMMIT;
+    
+    -- si se quiere revertir
+    -- ROLLBACK;
+    
+    END //
+
+DELIMITER ;
 
 -- llama al procedimiento:

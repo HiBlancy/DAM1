@@ -1,5 +1,4 @@
 CREATE DATABASE Skincare;
-
 USE Skincare;
 
 DROP DATABASE Skincare;
@@ -21,7 +20,7 @@ CREATE TABLE Productos (
     Lugar VARCHAR(45) NOT NULL,
     Tipo_piel VARCHAR(100),
     Rutina VARCHAR(45),
-    ComponentePrincipal VARCHAR(45),
+    ComponentePrincipal VARCHAR(100),
     Marcas_idMarcas INT,
     FOREIGN KEY (Marcas_idMarcas) REFERENCES Marcas(idMarcas),
     UNIQUE (idProductos, Marcas_idMarcas) -- Índice único necesario

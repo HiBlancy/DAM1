@@ -7,18 +7,18 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace BBDD_Clase_9._22.Clases
+namespace BBDD_Clase_9._22.Productos
 {
-    class CClientes
+    class CProductos
     {
-        public void MostrarClientes(DataGridView dgvTotalClientes)
+        public void MostrarProductos(DataGridView dgvTotalClientes)
         {
             try
             {
                 CConexion objetoConexion = new CConexion();
 
 
-                String query = "select * from dueño";
+                String query = "select * from marcas";
                 dgvTotalClientes.DataSource = null;
                 MySqlDataAdapter adapter = new MySqlDataAdapter(query, objetoConexion.establecerConexion());
                 DataTable dt = new DataTable();
@@ -59,13 +59,13 @@ namespace BBDD_Clase_9._22.Clases
             }
         }
 
-        public void SeleccionarClientes(DataGridView tablaClientes, TextBox Id, TextBox Nombre, TextBox Apellidos, TextBox Domicilio, TextBox Telefono)
+        public void SeleccionarMarca(DataGridView tablaClientes, TextBox Id, TextBox Nombre, TextBox FechaFundacion, TextBox Domicilio, TextBox Telefono)
         {
             try
             {
                 Id.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
                 Nombre.Text = tablaClientes.CurrentRow.Cells[1].Value.ToString();
-                Apellidos.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
+                FechaFundacion.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
                 Domicilio.Text = tablaClientes.CurrentRow.Cells[3].Value.ToString();
                 Telefono.Text = tablaClientes.CurrentRow.Cells[4].Value.ToString();
 

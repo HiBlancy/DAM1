@@ -30,6 +30,17 @@ CREATE TABLE ventas (
     total DECIMAL(10,2),
     FOREIGN KEY (id_comercial) REFERENCES comerciales(id_comercial)
 );
+
+-- anadir relacion faltante en ventas
+ALTER TABLE ventas
+ADD FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente)
+ON DELETE CASCADE ON UPDATE CASCADE;
+
+ALTER TABLE ventas 
+MODIFY COLUMN id_comercial INT NOT NULL;
+
+ALTER TABLE ventas 
+ADD COLUMN id_producto INT;
  
 CREATE TABLE pagos (
     id_pago INT AUTO_INCREMENT PRIMARY KEY,
@@ -38,25 +49,13 @@ CREATE TABLE pagos (
     fecha_pago DATE
 );
 
--- EJERCICIO 1
--- tabla adicional necesaria para registrar los productos de cada venta
-CREATE TABLE detalles_venta (
-    id_detalle INT AUTO_INCREMENT PRIMARY KEY,
-    id_venta INT NOT NULL,
-    id_producto INT NOT NULL,
-    cantidad INT NOT NULL DEFAULT 1,
-    precio_unitario DECIMAL(10,2) NOT NULL,
-    FOREIGN KEY (id_venta) REFERENCES ventas(id_venta),
-    FOREIGN KEY (id_producto) REFERENCES productos(id_producto)
-);
-
--- anadir relacion faltante en ventas
-ALTER TABLE ventas
-ADD FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente);
-
 -- anadir columna para control de pagos
-ALTER TABLE ventas
-ADD COLUMN total_pagado DECIMAL(10,2) DEFAULT 0.00;
+ALTER TABLE pago
+ADD FOREIGN KEY (id_venta) REFERENCES ventas(id_venta);
+
+ALTER TABLE pagos 
+ADD FOREIGN KEY (id_producto) REFERENCES producto(id_producto)
+ON DELETE CASCADE ON UPDATE CASCADE;
 
 -- EJERCICIO 2
 -- vista para mostrar el detalle de ventas con nombres de comercial y cliente
@@ -64,17 +63,19 @@ ADD COLUMN total_pagado DECIMAL(10,2) DEFAULT 0.00;
 CREATE VIEW ventas_detalle AS
 SELECT 
     v.id_venta,                -- ID unico de la venta
-    c.nombre AS comercial,     -- nombre del comercial
+    cl.id_cliente,
+    co.nombre AS comercial,     -- nombre del comercial
     cl.nombre AS cliente,      -- nombre del cliente
     v.fecha_venta,             -- fecha que se realizo la venta
     v.total,                   -- cantidad total de la venta
-    (v.total - v.total_pagado) AS pendiente_pago  -- cantidad de pago restante
+    p.nombre AS producto
 FROM ventas v                  -- tabla principal ventas
 -- este join relaciona las ventas con los comerciales
-JOIN comerciales c ON v.id_comercial = c.id_comercial
+JOIN comerciales co ON v.id_comercial = co.id_comercial
 -- este relaciona las ventas con los clientes
 JOIN clientes cl ON v.id_cliente = cl.id_cliente;
 -- une mediante el id_cliente que existe de ambas tablas
+JOIN productos p ON p.id_producto = v.od_producto;
 
 -- consulta todos los registros de la vista
 SELECT * FROM ventas_detalle;
@@ -83,27 +84,37 @@ SELECT * FROM ventas_detalle;
 CREATE VIEW productos_mas_vendidos AS
 SELECT 
     p.nombre AS producto,                   -- nombre del producto
-    COUNT(dv.id_producto) AS veces_vendido, -- cuantas veces fue vendido
-    SUM(dv.cantidad) AS unidades_vendidas,  -- total de unidades vendidas
-    SUM(dv.cantidad * dv.precio_unitario) AS importe_total  -- valor total vendido
+    p.nombre,
+    COUNT(dv.id_ventas) AS veces_vendido, -- cuantas veces fue vendido
+    SUM(dv.cantidad) AS unidades_vendidas  -- total de unidades vendidas
 FROM productos p
 JOIN detalles_venta dv ON p.id_producto = dv.id_producto  -- une con detalles
 GROUP BY p.id_producto, p.nombre          -- agrupa por producto
 ORDER BY unidades_vendidas DESC;          -- ordena por volumen descendente
+
+-- Ejemplo clase
+CREATE VIEW productos_mas_vendidos_ej AS
+SELECT 
+    p.id_producto, 
+    p.nombre, 
+    COUNT(v.id_ventas) AS canitdad_ventas
+FROM productos p
+JOIN ventas v ON v.id_producto = p.id_producto  
+GROUP BY p.nombre          
+ORDER BY cantidad_ventas DESC;
 
 SELECT * FROM productos_mas_vendidos;
 
 -- Vista para mostrar ventas por comercial
 CREATE VIEW ventas_por_comercial AS
 SELECT 
-    c.id_comercial,                      -- ID del comercial
     c.nombre AS comercial,               -- nombre del vendedor
     COUNT(v.id_venta) AS total_ventas,   -- cantidad de ventas realizadas
     SUM(v.total) AS recaudacion_total,   -- monto total vendido
     SUM(v.total * c.comision / 100) AS comision_total  -- comisiones generadas
 FROM comerciales c
 LEFT JOIN ventas v ON c.id_comercial = v.id_comercial  -- une con ventas
-GROUP BY c.id_comercial, c.nombre;       -- agrupa por comercial
+GROUP BY c.id_comercial;       -- agrupa por comercial
 
 SELECT * FROM ventas_por_comercial;
 
