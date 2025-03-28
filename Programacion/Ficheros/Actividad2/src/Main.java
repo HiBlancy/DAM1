@@ -7,18 +7,36 @@ public class Main {
         boolean modificadarDocs = rutaDocumentos.renameTo(rutaDOCS);
         System.out.println(modificadarDocs);
 
-        File rutaDFotografias = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/DOCS/Fotografias");
+        File rutaFotografias = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/DOCS/Fotografias");
         File rutaFOTOS = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/DOCS/FOTOS");
-        boolean modificadarFotos = rutaDocumentos.renameTo(rutaDOCS);
+        boolean modificadarFotos = rutaFotografias.renameTo(rutaFOTOS);
         System.out.println(modificadarFotos);
 
+        File rutaLibros = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/DOCS/Libros");
+        File rutaLECTURAS = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/DOCS/LECTURAS");
+        boolean modificadarLibros = rutaLibros.renameTo(rutaLECTURAS);
+        System.out.println(modificadarLibros);
 
+        File rutaCambioFotos = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/DOCS/FOTOS");
+        File[] contenidoFotos = rutaCambioFotos.listFiles();
+        for (File f : contenidoFotos) {
+            String nuevoNombre = f.getName().replaceAll(".jpg", "");
+            File nuevoArchivo = new File(f.getParent(), nuevoNombre);
 
+            if (f.renameTo(nuevoArchivo)) {
+                System.out.println(nuevoArchivo.getName());
+            }
+        }
 
-        /*Renombrando  directorios  y  ficheros. Implementa  un  programa  que  haga lo  siguiente:
-• Cambiar  el  nombre  de  la  carpeta  ‘Documentos’  a  ‘DOCS’,  el  de  la  carpeta
-‘Fotografias’ a ‘FOTOS’ y el de la carpeta ‘Libros’ a ‘LECTURAS’.
-• Cambiar  el  nombre  de  todos los  archivos  de las  carpetas  FOTOS  y  LECTURAS
- quitándole  la extensión.  Por  ejemplo,  ‘astronauta.jpg’  pasará  a  llamarse  ‘astronauta’.*/
+        File rutaCambioLectura = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/DOCS/LECTURAS");
+        File[] contenidoLectura = rutaCambioLectura.listFiles();
+        for(File h: contenidoLectura){
+            String nuevoNombre = h.getName().replaceAll(".txt", "");
+            File nuevoArchivo = new File(h.getParent(), nuevoNombre);
+
+            if (h.renameTo(nuevoArchivo)) {
+                System.out.println(nuevoArchivo.getName());
+            }
+        }
     }
 }
