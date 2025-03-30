@@ -4,9 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Biblioteca {
-    //items salia como advertencia y me ponia que esto podria ser final
-    //como no la voy a reasignar y tampoco a instanciarla de nuevo, no se va a cambair
-    private static final List<ItemsBiblioteca> items = new ArrayList<>();
+    private static List<ItemsBiblioteca> items = new ArrayList<>();
 
     //metodos estaticos para la gestion de la biblioteca
     public static void agregarItem(ItemsBiblioteca item) {

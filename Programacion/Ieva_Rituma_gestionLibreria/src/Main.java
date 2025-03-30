@@ -151,6 +151,7 @@ public class Main {
 
         //EXPLICAR
         if(item instanceof Prestable) {
+            //Upcasting porque necesitamos 
             Prestable prestable = (Prestable) item;
         }
     }
