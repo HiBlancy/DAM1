@@ -12,12 +12,19 @@ public class Usuario {
 
     //contructor vacio y con parametros
     public Usuario() {
+        this.prestados = new ArrayList<>();
     }
-
+    //aseguramos que la lista siempre este inicializada cuando se cree un objeto usuaario
     public Usuario(String nombre, String email, List<ItemsBiblioteca> prestados) {
         this.nombre = nombre;
         this.email = email;
         this.prestados = prestados;
+    }
+
+    //contructor solo con el nombre y email para cuando anadimos uno nuevo
+    public Usuario(String nombre, String email) {
+        this.nombre = nombre;
+        this.email = email;
     }
 
     //getters y setters
@@ -45,12 +52,25 @@ public class Usuario {
         this.prestados = prestados;
     }
 
+    //metodo para buscar a un usuario con su email
+    public static Usuario buscarPorCorreo(ArrayList<Usuario> usuarios, String email) {
+        //recorre todos los usuarios existentes en la arraylist
+        for (Usuario usuario : usuarios) {
+            //comprueba si existe un usuario con el email dado por consola
+            //.equalsIgnoreCase -> para ignorar mayus y minus para buscar el email del usuario
+            if (usuario.getEmail().equalsIgnoreCase(email)) {
+                //devuelve el usuario al cual le correponde ese email
+                return usuario;
+            }
+        }
+        //si no hay usuario con ese email devuelve nulo
+        return null;
+    }
+
     @Override
     public String toString() {
-        return "Usuario{" +
-                "nombre='" + nombre + '\'' +
-                ", email='" + email + '\'' +
-                ", prestados=" + prestados +
-                '}';
+        return "Nombre del usuario: " + nombre +
+                " email del usuario: " + email +
+                ", prestados: " + prestados;
     }
 }

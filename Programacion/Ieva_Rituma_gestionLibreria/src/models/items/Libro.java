@@ -33,24 +33,39 @@ public class Libro extends ItemsBiblioteca implements Prestable {
     }
 
     //metodos que provienen de la interfaz Prestable
+    //EXACTAMENTE IGUAL A LA DEL COMIC
     @Override
     public boolean prestar(Usuario usuario) {
+        //verifica si hay canitad disponible
         if (getCantidad() > 0) {
+            //agrega ESE libro a la lista de prestados del usuario
             usuario.getPrestados().add(this);
+            //reduce -1 en la cantidad de libros disponibles
             setCantidad(getCantidad() - 1);
+            //devuelve verdadero porque el hecho de prestar ha sido exitoso
             return true;
         }
+        //no hay libros a prestar, devuelve false
         return false;
     }
 
     @Override
     public boolean devolver(Usuario usuario) {
-        if (usuario.getPrestados().contains(this)) {
+        //verifica si el usuario contiene el libro que quiere devolver y lo quita de la arraylist
+        if (usuario.getPrestados().remove(this)) {
+            //agrega 1 a la cantidad de ese libro en la biblioteca
             setCantidad(getCantidad() + 1);
-            usuario.getPrestados().remove(this);
+            //true porque se ha podido devolver
             return true;
         }
+        //usuario no contiene ese libro no lo puede devolver algo que no tiene
         return false;
     }
 
+    @Override
+    public String toString() {
+        return "Libro{" +
+                "genero='" + genero + '\'' +
+                '}';
+    }
 }
