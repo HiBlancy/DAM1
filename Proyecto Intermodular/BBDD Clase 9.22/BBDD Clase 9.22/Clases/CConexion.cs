@@ -9,41 +9,99 @@ using System.Windows.Forms;
 
 namespace BBDD_Clase_9._22.Productos
 {
-    internal class CConexion
+    internal class CConexion : IDisposable
     {
-        MySqlConnection connex = new MySqlConnection();
+        private readonly string _cadenaConexion;
+        private MySqlConnection _conexion;
 
-        static string servidor = "localhost";
-        static string bd = "skincare";
-        static string usuario = "root";
-        static string password = "BlancyIsHere9877";
-        static string puerto = "3306";
-
-        string cadenaConexion = "server = " + servidor + "; port = " + 
-            puerto + "; user id = " + usuario + "; password = " + password +
-            "; database = " + bd + ";";
+        public CConexion() 
+        {
+            var builder = new MySqlConnectionStringBuilder
+            {
+                Server = "localhost",
+                Port = 3306,
+                Database = "skincare",
+                UserID = "root",
+                Password = "BlancyIsHere9877",
+                //???
+                Pooling = true,
+                MinimumPoolSize = 1,
+                MaximumPoolSize = 10,
+                ConnectionTimeout = 30
+            };
+            _cadenaConexion = builder.ConnectionString;        }
 
         public MySqlConnection establecerConexion()
         {
             try
             {
-                if (connex.State != ConnectionState.Open)
+                if (_conexion == null)
                 {
-                    connex.ConnectionString = cadenaConexion;
-                    connex.Open();
+                    _conexion = new MySqlConnection(_cadenaConexion);
                 }
-                return connex;
+
+                if (_conexion.State != ConnectionState.Open)
+                {
+                    _conexion.Open();
+                }
+
+                return _conexion;
+            }
+            catch (MySqlException ex)
+            {
+                MessageBox.Show($"Error MySQL ({ex.Number}): {ex.Message}",
+                                "Error de conexión",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
+                return null;
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al conectar a la base de datos: " + ex.Message);
+                MessageBox.Show($"Error general: {ex.Message}",
+                              "Error de conexión",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
                 return null;
             }
         }
 
         public void cerrarConexion()
         {
-            connex.Close();
+            try
+            {
+                if (_conexion != null && _conexion.State == ConnectionState.Open)
+                {
+                    _conexion.Close();
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error al cerrar conexión: {ex.Message}",
+                              "Advertencia",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Warning);
+            }
+        }
+
+        public void Dispose()
+        {
+            Dispose(true);
+            GC.SuppressFinalize(this);
+        }
+
+        protected virtual void Dispose(bool disposing)
+        {
+            if (disposing)
+            {
+                cerrarConexion();
+                _conexion?.Dispose();
+                _conexion = null;
+            }
+        }
+
+        ~CConexion()
+        {
+            Dispose(false);
         }
     }
 }

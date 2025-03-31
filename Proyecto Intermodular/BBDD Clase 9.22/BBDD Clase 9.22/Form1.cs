@@ -15,8 +15,6 @@ namespace BBDD_Clase_9._22
         public Form1()
         {
             InitializeComponent();
-            Productos.CProductos objetoProducto = new Productos.CProductos();
-            objetoProducto.MostrarProductos(dgvTotalClientes);
             // Establece el título del formulario
             this.Text = "Productos Skincare";
             this.dgvTotalClientes.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTotalClientes_CellDoubleClick);
@@ -83,6 +81,23 @@ namespace BBDD_Clase_9._22
             objetoUsuarios.ModificarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
             objetoUsuarios.MostrarProductos(dgvTotalClientes);
             LimpiarControles();
+        }
+
+        private void btnVerProductos_Click(object sender, EventArgs e)
+        {
+            Productos.CProductos objetoProducto = new Productos.CProductos();
+            objetoProducto.MostrarProductos(dgvTotalClientes);
+        }
+
+        private void btnVerMarcas_Click(object sender, EventArgs e)
+        {
+            Marcas.CMarcas objetoProducto = new Marcas.CMarcas();
+            objetoProducto.MostrarMarcas(dgvTotalClientes);
+        }
+
+        private void btnAnadirMarca_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

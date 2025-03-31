@@ -142,7 +142,7 @@ JOIN Productos p ON t.Productos_idProductos = p.idProductos
 GROUP BY p.Nombre, t.Capacidad
 ORDER BY Precio_Maximo DESC;
 
--- Contar cuántos productos hay por tipo de rutina
+-- Contar cuantos productos hay por tipo de rutina
 SELECT Rutina, COUNT(*) AS Cantidad 
 FROM Productos 
 GROUP BY Rutina

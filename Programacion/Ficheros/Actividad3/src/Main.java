@@ -10,24 +10,21 @@ public class Main {
         boolean creado = carpetaCarpetaAlfabeto.mkdir();
         System.out.println(creado);
 
-        File rutaOrigenFotos = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/pruebaText.txt.txt");
-        File rutaDestinoFotos = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/cambiadoText.txt.txt");
+        File rutaOrigenFotos = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/Documentos/Fotografias");
+        File rutaDestinoFotos = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/Documentos/MisCosas/Fotografias");
+        boolean modificadoFotos = rutaOrigenFotos.renameTo(rutaDestinoFotos);
+        System.out.println(modificadoFotos);
 
+        File rutaOrigenlibros = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/Documentos/Libros");
+        File rutaDestinoLibros = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/Documentos/MisCosas/Libros");
+        boolean modificadoLibros = rutaOrigenlibros.renameTo(rutaDestinoLibros);
+        System.out.println(modificadoLibros);
 
-        File rutaOrigenlibros = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/pruebaText.txt.txt");
-        File rutaDestinoLibros = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/cambiadoText.txt.txt");
-
-
-
-        //.renameTo -> cambio de ruta o cambio de nombre
-        boolean modificado = rutaOrigen.renameTo(rutaDestino);
-        System.out.println(modificado);
-
-        /*Implementa un programa que cree, dentro de  ‘Documentos’, dos nuevas
-        carpetas: ‘Mis Cosas’ y ‘Alfabeto’. Mueve las carpetas  ‘Fotografias’ y
-        ‘Libros’ dentro de ‘Mis Cosas’. Luego crea dentro de ‘Alfabeto’ una
-        carpeta por cada letra del alfabeto (en mayúsculas): ‘A’, ‘B’, ‘C’... ‘Z’.
-        Te serán de
-ayuda los códigos numéricos ASCII: https://elcodigoascii.com.ar */
+        for(int i = 65; i < 91; i++){
+            char letra = (char) i;
+            File rutaAlfabeto = new File("C:/Users/IevaRituma/Desktop/DAM/Programacion/Ficheros/Documentos/Alfabeto/" + letra);
+            boolean creadoA = rutaAlfabeto.mkdir();
+            System.out.println(creadoA);
+        }
     }
 }

@@ -9,29 +9,70 @@ using System.Windows.Forms;
 
 namespace BBDD_Clase_9._22.Productos
 {
-    class CProductos
+    class CProductos : IDisposable
     {
+        private readonly CConexion _conexion;
+
+        public CProductos()
+        {
+            _conexion = new CConexion();
+        }
+        public void Dispose()
+        {
+            _conexion?.Dispose();
+        }
+
         public void MostrarProductos(DataGridView dgvTotalClientes)
         {
             try
             {
-                CConexion objetoConexion = new CConexion();
+                using (var conn = _conexion.establecerConexion())
+                {
+                    if (conn != null && conn.State == ConnectionState.Open)
+                    {
+                        const string query = "select * from productos";
 
+                        var adapter = new MySqlDataAdapter(query, conn);
+                        var dt = new DataTable();
+                        adapter.Fill(dt);
 
-                String query = "select * from marcas";
-                dgvTotalClientes.DataSource = null;
-                MySqlDataAdapter adapter = new MySqlDataAdapter(query, objetoConexion.establecerConexion());
-                DataTable dt = new DataTable();
-                adapter.Fill(dt);
-                dgvTotalClientes.DataSource = dt;
-                objetoConexion.cerrarConexion();
-
+                        if (dgvTotalClientes.InvokeRequired)
+                        {
+                            dgvTotalClientes.Invoke((MethodInvoker)delegate
+                            {
+                                dgvTotalClientes.DataSource = dt;
+                                ConfigurarDataGridView(dgvTotalClientes);
+                            });
+                        }
+                        else
+                        {
+                            dgvTotalClientes.DataSource = dt;
+                            ConfigurarDataGridView(dgvTotalClientes);
+                        }
+                    }
+                }
+            }
+            catch (MySqlException ex)
+            {
+                MessageBox.Show($"Error de MySQL ({ex.Number}): {ex.Message}",
+                              "Error de base de datos",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
             }
             catch (Exception ex)
             {
-                MessageBox.Show("No se pudo realizar la conexion, error:" + ex.ToString());
+                MessageBox.Show($"Error general: {ex.Message}",
+                              "Error",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
             }
+        }
 
+        private void ConfigurarDataGridView(DataGridView dgv)
+        {
+            dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+
+           
         }
 
         public void GuardarClientes(TextBox Id, TextBox Nombre, TextBox Apellidos, TextBox Domicilio, TextBox Telefono)
@@ -40,7 +81,7 @@ namespace BBDD_Clase_9._22.Productos
             {
                 CConexion objetoConexion = new CConexion();
 
-
+                //CAMBAIR
                 String query = "insert into dueño (idDueño,nombre,apellidos,domicilio,telefono)" + "values('" + Id.Text + "','" + Nombre.Text + "','" + Apellidos.Text + "','" + Domicilio.Text + "', '" + Telefono.Text + "');";
 
                 MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
@@ -82,7 +123,7 @@ namespace BBDD_Clase_9._22.Productos
             {
                 CConexion objetoConexion = new CConexion();
 
-
+                //CAMBIAR
                 String query = "update dueño set nombre='" + Nombre.Text + "',apellidos='" + Apellidos.Text + "',domicilio='" + Domicilio.Text + "',telefono='" + Telefono.Text + "' where idDueño ='" + Id.Text + "';";
 
                 MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
@@ -108,6 +149,7 @@ namespace BBDD_Clase_9._22.Productos
             {
                 CConexion objetoConexion = new CConexion();
 
+                //CAMBIAR
                 String query = "delete from dueño where idDueño= '" + Id.Text + "';";
 
                 MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
