@@ -25,4 +25,14 @@ public class Revista extends ItemsBiblioteca {
     public void setTipo(String tipo) {
         this.tipo = tipo;
     }
+
+    @Override
+    public String toString() {
+        return "Revista: " +
+                "tipo de revista: " + tipo +
+                ", titulo: " + titulo +
+                ", autor: " + autor +
+                ", publicacion: " + publicacion +
+                ", cantidad: " + cantidad;
+    }
 }

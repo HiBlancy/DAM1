@@ -74,9 +74,12 @@ public class Comic extends ItemsBiblioteca implements Prestable {
 
     @Override
     public String toString() {
-        return "Comic{" +
-                "editorial='" + editorial + '\'' +
-                ", superHeroePrincipal='" + superHeroePrincipal + '\'' +
-                '}';
+        return "Comic: " +
+                "SuperHeroe Principal: " + superHeroePrincipal +
+                ", titulo: " + titulo +
+                ", autor: " + autor +
+                ", publicacion: " + publicacion +
+                ", cantidad: " + cantidad +
+                ", editorial: " + editorial;
     }
 }

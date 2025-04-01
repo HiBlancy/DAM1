@@ -62,10 +62,15 @@ public class Libro extends ItemsBiblioteca implements Prestable {
         return false;
     }
 
+
     @Override
     public String toString() {
         return "Libro{" +
-                "genero='" + genero + '\'' +
+                "cantidad=" + cantidad +
+                ", genero='" + genero + '\'' +
+                ", titulo='" + titulo + '\'' +
+                ", autor='" + autor + '\'' +
+                ", publicacion=" + publicacion +
                 '}';
     }
 }

@@ -1,12 +1,11 @@
 package models;
 
 import java.util.ArrayList;
-import java.util.List;
 
 public class Usuario {
     private String nombre;
     private String email;
-    private List<ItemsBiblioteca> prestados;
+    private ArrayList<ItemsBiblioteca> prestados;
 
     //clase usuario con sus datos y una lista de los items prestados de la bibliotecta
 
@@ -15,7 +14,7 @@ public class Usuario {
         this.prestados = new ArrayList<>();
     }
     //aseguramos que la lista siempre este inicializada cuando se cree un objeto usuaario
-    public Usuario(String nombre, String email, List<ItemsBiblioteca> prestados) {
+    public Usuario(String nombre, String email, ArrayList<ItemsBiblioteca> prestados) {
         this.nombre = nombre;
         this.email = email;
         this.prestados = prestados;
@@ -44,11 +43,11 @@ public class Usuario {
         this.email = email;
     }
 
-    public List<ItemsBiblioteca> getPrestados() {
+    public ArrayList<ItemsBiblioteca> getPrestados() {
         return prestados;
     }
 
-    public void setPrestados(List<ItemsBiblioteca> prestados) {
+    public void setPrestados(ArrayList<ItemsBiblioteca> prestados) {
         this.prestados = prestados;
     }
 
