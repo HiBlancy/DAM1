@@ -91,8 +91,8 @@ AFTER INSERT ON calificaciones
 FOR EACH ROW
 BEGIN
     INSERT INTO promedio_notas (id_alumno, promedio)
-    VALUES (NEW.id_alumno, (SELECT AVG(nota) FROM calificaiones WHERE id_alumno = NEW.id_alumno))
-    ON DUPLICATE KEY UPDATE promedio = (SELECT AVG(nota) FROM calificaiones WHERE id_alumno = NEW.id_alumno);
+    VALUES (NEW.id_alumno, (SELECT AVG(nota) FROM calificaciones WHERE id_alumno = NEW.id_alumno))
+    ON DUPLICATE KEY UPDATE promedio = (SELECT AVG(nota) FROM calificaciones WHERE id_alumno = NEW.id_alumno);
 END //
 DELIMITER ;
 
@@ -100,3 +100,6 @@ INSERT INTO calificaciones (id_alumno, id_asignatura, nota, fecha_examen) VALUES
 INSERT INTO calificaciones (id_alumno, id_asignatura, nota, fecha_examen) VALUES (1, 3, 3, '2021-03-02');
 
 SELECT * FROM promedio_notas;
+SELECT * FROM calificaciones;
+
+drop table promedio_notas;

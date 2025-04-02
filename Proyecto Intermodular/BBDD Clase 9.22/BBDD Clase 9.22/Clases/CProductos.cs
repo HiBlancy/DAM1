@@ -22,7 +22,7 @@ namespace BBDD_Clase_9._22.Productos
             _conexion?.Dispose();
         }
 
-        public void MostrarProductos(DataGridView dgvTotalClientes)
+        public void MostrarProductos(DataGridView dgvTodosProductos)
         {
             try
             {
@@ -36,18 +36,18 @@ namespace BBDD_Clase_9._22.Productos
                         var dt = new DataTable();
                         adapter.Fill(dt);
 
-                        if (dgvTotalClientes.InvokeRequired)
+                        if (dgvTodosProductos.InvokeRequired)
                         {
-                            dgvTotalClientes.Invoke((MethodInvoker)delegate
+                            dgvTodosProductos.Invoke((MethodInvoker)delegate
                             {
-                                dgvTotalClientes.DataSource = dt;
-                                ConfigurarDataGridView(dgvTotalClientes);
+                                dgvTodosProductos.DataSource = dt;
+                                ConfigurarDataGridView(dgvTodosProductos);
                             });
                         }
                         else
                         {
-                            dgvTotalClientes.DataSource = dt;
-                            ConfigurarDataGridView(dgvTotalClientes);
+                            dgvTodosProductos.DataSource = dt;
+                            ConfigurarDataGridView(dgvTodosProductos);
                         }
                     }
                 }
@@ -86,7 +86,7 @@ namespace BBDD_Clase_9._22.Productos
 
                 MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
                 MySqlDataReader reader = myComannd.ExecuteReader();
-                MessageBox.Show("Se guardaron los registros correcgamente");
+                MessageBox.Show("Se guardaron los registros correctamente");
                 while (reader.Read())
                 {
 
@@ -100,7 +100,7 @@ namespace BBDD_Clase_9._22.Productos
             }
         }
 
-        public void SeleccionarMarca(DataGridView tablaClientes, TextBox Id, TextBox Nombre, TextBox FechaFundacion, TextBox Domicilio, TextBox Telefono)
+        public void SeleccionarProducto(DataGridView tablaClientes, TextBox Id, TextBox Nombre, TextBox FechaFundacion, TextBox Domicilio, TextBox Telefono)
         {
             try
             {

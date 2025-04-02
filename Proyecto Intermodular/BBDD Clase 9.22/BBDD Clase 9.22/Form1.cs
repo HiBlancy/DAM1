@@ -17,7 +17,7 @@ namespace BBDD_Clase_9._22
             InitializeComponent();
             // Establece el título del formulario
             this.Text = "Productos Skincare";
-            this.dgvTotalClientes.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTotalClientes_CellDoubleClick);
+            this.dgvTodosProductos.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTodosProductos_CellDoubleClick);
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -25,26 +25,34 @@ namespace BBDD_Clase_9._22
             Productos.CConexion objetoConexion = new Productos.CConexion();
             objetoConexion.establecerConexion();
         }
-        private void dgvTotalClientes_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        private void dgvTodosProductos_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
         {
+            //al selecionar un producto debe aparecer tanto info de marca como producto
             Productos.CProductos objetoProducto = new Productos.CProductos();
-            objetoProducto.SeleccionarMarca(dgvTotalClientes, txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
+            //objetoProducto.SeleccionarMarca(dgvTodosProductos, txtMarca, txtFechaFundacion, txtPaisFundacion,);
 
         }
 
         private void LimpiarControles()
         {
             txtID.Text = string.Empty;
-            txtNombre.Text = string.Empty;
+            txtMarca.Text = string.Empty;
             txtFechaFundacion.Text = string.Empty;
             txtPaisFundacion.Text = string.Empty;
-            txtTelefono.Text = string.Empty;
+            txtNombre.Text = string.Empty;
+            txtTipo.Text = string.Empty;
+            txtLugar.Text = string.Empty;
+            txtTipoPiel.Text = string.Empty;
+            txtRutina.Text = string.Empty;
+            txtComponentePrincipal.Text = string.Empty;
+
         }
+        //el hecho de guardar ira separada para cada funcion de añadir
         private void btnGuardar_Click(object sender, EventArgs e)
         {
             Productos.CProductos objetoUsuarios = new Productos.CProductos();
             objetoUsuarios.GuardarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
-            objetoUsuarios.MostrarProductos(dgvTotalClientes);
+            objetoUsuarios.MostrarProductos(dgvTodosProductos);
             LimpiarControles();
         }
 
@@ -65,7 +73,7 @@ namespace BBDD_Clase_9._22
 
             Productos.CProductos objetoUsuarios = new Productos.CProductos();
             objetoUsuarios.EliminarClientes(txtID);
-            objetoUsuarios.MostrarProductos(dgvTotalClientes);
+            objetoUsuarios.MostrarProductos(dgvTodosProductos);
             LimpiarControles();
         }
 
@@ -79,23 +87,39 @@ namespace BBDD_Clase_9._22
 
             Productos.CProductos objetoUsuarios = new Productos.CProductos();
             objetoUsuarios.ModificarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
-            objetoUsuarios.MostrarProductos(dgvTotalClientes);
+            objetoUsuarios.MostrarProductos(dgvTodosProductos);
             LimpiarControles();
         }
 
         private void btnVerProductos_Click(object sender, EventArgs e)
         {
             Productos.CProductos objetoProducto = new Productos.CProductos();
-            objetoProducto.MostrarProductos(dgvTotalClientes);
+            objetoProducto.MostrarProductos(dgvTodosProductos);
         }
 
         private void btnVerMarcas_Click(object sender, EventArgs e)
         {
             Marcas.CMarcas objetoProducto = new Marcas.CMarcas();
-            objetoProducto.MostrarMarcas(dgvTotalClientes);
+            objetoProducto.MostrarMarcas(dgvTodosProductos);
         }
 
         private void btnAnadirMarca_Click(object sender, EventArgs e)
+        {
+            using (var formAddMarca = new AddMarca())
+            {
+                // Mostrar el formulario como dialogo
+                var result = formAddMarca.ShowDialog();
+
+                // Si se guardó correctamente, actualizar la lista de marcas
+                if (result == DialogResult.OK)
+                {
+                    // Aquí puedes actualizar tu DataGridView si es necesario
+                    btnVerMarcas_Click(sender, e); // O llamar directamente a tu método de carga
+                }
+            }
+        }
+        
+        private void btnAnadirProducto_Click(object sender, EventArgs e)
         {
 
         }

@@ -171,3 +171,5 @@ C:\Users\IevaRituma\Desktop\DAM\Proyecto Intermodular\BBDD Clase 9.22\BBDD Clase
 C:\Users\IevaRituma\Desktop\DAM\Proyecto Intermodular\BBDD Clase 9.22\BBDD Clase 9.22\obj\Debug\BBDD Clase 9.22.exe
 C:\Users\IevaRituma\Desktop\DAM\Proyecto Intermodular\BBDD Clase 9.22\BBDD Clase 9.22\obj\Debug\BBDD Clase 9.22.pdb
 C:\Users\IevaRituma\Desktop\DAM\Proyecto Intermodular\BBDD Clase 9.22\BBDD Clase 9.22\obj\Debug\BBDD_Clase_9._22.AddMarca.resources
+C:\Users\ievar\Desktop\DAM\Proyecto Intermodular\BBDD Clase 9.22\BBDD Clase 9.22\obj\Debug\BBDD_Clase_9._22.AddMarca.resources
+C:\Users\ievar\Desktop\DAM\Proyecto Intermodular\BBDD Clase 9.22\BBDD Clase 9.22\obj\Debug\BBDD_Clase_9._22.AddProducto.resources

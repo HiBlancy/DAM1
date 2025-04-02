@@ -17,6 +17,8 @@ namespace BBDD_Clase_9._22
         public AddMarca()
         {
             InitializeComponent();
+            this.Text = "Añadir Nueva Marca";
+            this.StartPosition = FormStartPosition.CenterParent;
         }
 
         private void btnGuardar_Click(object sender, EventArgs e)

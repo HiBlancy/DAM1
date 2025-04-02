@@ -23,7 +23,7 @@ namespace BBDD_Clase_9._22.Marcas
             _conexion?.Dispose();
         }
 
-        public void MostrarMarcas(DataGridView dgvTotalClientes)
+        public void MostrarMarcas(DataGridView dgvTodosProductos)
         {
             try
             {
@@ -37,18 +37,18 @@ namespace BBDD_Clase_9._22.Marcas
                         var dt = new DataTable();
                         adapter.Fill(dt);
 
-                        if (dgvTotalClientes.InvokeRequired)
+                        if (dgvTodosProductos.InvokeRequired)
                         {
-                            dgvTotalClientes.Invoke((MethodInvoker)delegate
+                            dgvTodosProductos.Invoke((MethodInvoker)delegate
                             {
-                                dgvTotalClientes.DataSource = dt;
-                                ConfigurarDataGridView(dgvTotalClientes);
+                                dgvTodosProductos.DataSource = dt;
+                                ConfigurarDataGridView(dgvTodosProductos);
                             });
                         }
                         else
                         {
-                            dgvTotalClientes.DataSource = dt;
-                            ConfigurarDataGridView(dgvTotalClientes);
+                            dgvTodosProductos.DataSource = dt;
+                            ConfigurarDataGridView(dgvTodosProductos);
                         }
                     }
                 }
@@ -68,6 +68,23 @@ namespace BBDD_Clase_9._22.Marcas
                               MessageBoxIcon.Error);
             }
         }
+
+        public void SeleccionarMarca(DataGridView tablaClientes, TextBox Id, TextBox NombreMarca, TextBox FechaFundacion, TextBox Pais)
+        {
+            try
+            {
+                Id.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
+                NombreMarca.Text = tablaClientes.CurrentRow.Cells[1].Value.ToString();
+                FechaFundacion.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
+                Pais.Text = tablaClientes.CurrentRow.Cells[3].Value.ToString();
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("No se pudo seleccionar, error:" + ex.ToString());
+            }
+        }
+
         private void ConfigurarDataGridView(DataGridView dgv)
         {
             dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
