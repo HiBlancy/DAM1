@@ -388,7 +388,7 @@ public class Main {
             //getPrestados da la lista de los items que tiene prestado el usuario
             ArrayList<ItemsBiblioteca> prestados = usuario.getPrestados();
             //desde atras para adelante para no comprobar nulos
-            for(int i = prestados.size() - 1; i> 0 ; i++){
+            for(int i = prestados.size() - 1; i >= 0 ; i--){
                 //si el item que tiene el usuario coincide con el titulo
                 if (prestados.get(i).getTitulo().equals(titulo)) {
                     //se lo quita

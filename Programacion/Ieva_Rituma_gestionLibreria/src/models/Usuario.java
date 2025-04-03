@@ -24,6 +24,7 @@ public class Usuario {
     public Usuario(String nombre, String email) {
         this.nombre = nombre;
         this.email = email;
+        this.prestados = new ArrayList<>();
     }
 
     //getters y setters
