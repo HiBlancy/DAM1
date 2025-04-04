@@ -13,10 +13,11 @@ public class Main {
             fr = new FileReader(ruta);
             br = new BufferedReader(fr);
 
-            int numMax = 10;
-            int numMin = 10000000;
+            String linea = br.readLine();
 
-            String linea;
+            int numMax = Integer.parseInt(linea);
+            int numMin = Integer.parseInt(linea);
+
             while ((linea = br.readLine()) != null) {
                 int num = Integer.parseInt(linea.trim());
                 if (num > numMax) {

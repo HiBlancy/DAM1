@@ -344,7 +344,7 @@ public class Main {
                 comic.setEditorial(nuevoEditorial);
             }
             //muestra el super heroe principal actual
-            System.out.println("SuperHereo Principal: " + comic.getSuperHeroePrincipal());
+            System.out.println("SuperHeroe Principal: " + comic.getSuperHeroePrincipal());
             String nuevoSuperHeroe = sc.nextLine();
             if (!nuevoSuperHeroe.isEmpty()) {
                 //cambiar valor
