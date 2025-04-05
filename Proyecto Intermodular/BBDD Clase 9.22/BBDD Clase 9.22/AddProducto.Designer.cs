@@ -93,17 +93,6 @@
             this.lblPaisFundacion.TabIndex = 10;
             this.lblPaisFundacion.Text = "Pais fundación:";
             // 
-            // lblAnoFundacion
-            // 
-            this.lblAnoFundacion.AutoSize = true;
-            this.lblAnoFundacion.Location = new System.Drawing.Point(11, 138);
-            this.lblAnoFundacion.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.lblAnoFundacion.Name = "lblAnoFundacion";
-            this.lblAnoFundacion.Size = new System.Drawing.Size(94, 13);
-            this.lblAnoFundacion.TabIndex = 9;
-            this.lblAnoFundacion.Text = "Año de fundación:";
-            this.lblAnoFundacion.Click += new System.EventHandler(this.lblAnoFundacion_Click);
-            // 
             // lblNombreMarca
             // 
             this.lblNombreMarca.AutoSize = true;

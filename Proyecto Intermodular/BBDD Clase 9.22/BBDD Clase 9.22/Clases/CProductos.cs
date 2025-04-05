@@ -100,11 +100,12 @@ namespace BBDD_Clase_9._22.Productos
             }
         }
 
-        public void SeleccionarProducto(DataGridView tablaClientes, TextBox Id, TextBox Nombre, TextBox FechaFundacion, TextBox Domicilio, TextBox Telefono)
+        public void SeleccionarProducto(DataGridView tablaClientes, TextBox Nombre,
+            TextBox Id, TextBox Nombre, TextBox FechaFundacion, TextBox Domicilio, TextBox Telefono)
         {
             try
             {
-                Id.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
+                Nombre.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
                 Nombre.Text = tablaClientes.CurrentRow.Cells[1].Value.ToString();
                 FechaFundacion.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
                 Domicilio.Text = tablaClientes.CurrentRow.Cells[3].Value.ToString();
