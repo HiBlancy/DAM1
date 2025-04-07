@@ -16,10 +16,5 @@ namespace BBDD_Clase_9._22
         {
             InitializeComponent();
         }
-
-        private void lblAnoFundacion_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }

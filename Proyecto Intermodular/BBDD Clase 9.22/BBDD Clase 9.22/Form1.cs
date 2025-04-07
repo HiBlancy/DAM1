@@ -28,8 +28,8 @@ namespace BBDD_Clase_9._22
         private void dgvTodosProductos_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
         {
             //al selecionar un producto debe aparecer tanto info de marca como producto
-            Productos.CProductos objetoProducto = new Productos.CProductos();
-            //objetoProducto.SeleccionarMarca(dgvTodosProductos, txtMarca, txtFechaFundacion, txtPaisFundacion,);
+            Marcas.CMarcas objetoProducto = new Marcas.CMarcas();
+            objetoProducto.SeleccionarMarca(dgvTodosProductos, txtID, txtMarca, txtFechaFundacion, txtPaisFundacion);
 
         }
 

@@ -92,3 +92,29 @@ namespace BBDD_Clase_9._22.Marcas
         }
     }
 }
+
+/* public void ModificarClientes(TextBox Id, TextBox NombreMarca, TextBox FechaFundacion, TextBox Pais)
+        {
+            try
+            {
+                CConexion objetoConexion = new CConexion();
+
+                //CAMBIAR
+                String query = "update marcas set nombre='" + Nombre.Text + "',apellidos='" + Apellidos.Text + "',domicilio='" + Domicilio.Text + "',telefono='" + Telefono.Text + "' where idDueño ='" + Id.Text + "';";
+
+                MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
+                MySqlDataReader reader = myComannd.ExecuteReader();
+                MessageBox.Show("Se actualizaron los registros correcgamente");
+                while (reader.Read())
+                {
+
+                }
+                objetoConexion.cerrarConexion();
+
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("No se pudo actualizar, error:" + ex.ToString());
+            }
+        }*/
