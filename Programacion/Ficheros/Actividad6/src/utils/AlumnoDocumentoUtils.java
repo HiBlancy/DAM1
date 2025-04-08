@@ -12,6 +12,7 @@ public class AlumnoDocumentoUtils {
 
     //metodo encargado de coger todoos los alumnos del documento de texto y devolver en un arraylist
     public static ArrayList<Alumno> getAllAlumnos(){
+        ArrayList<Alumno> alumnos = new ArrayList<>();
         FileReader fr = null;
         BufferedReader br = null;
 
