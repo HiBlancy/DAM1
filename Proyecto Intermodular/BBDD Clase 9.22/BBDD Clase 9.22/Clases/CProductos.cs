@@ -30,7 +30,11 @@ namespace BBDD_Clase_9._22.Productos
                 {
                     if (conn != null && conn.State == ConnectionState.Open)
                     {
-                        const string query = "select * from productos";
+                        const string query = @"SELECT p.idProductos, p.Nombre, p.Tipo, p.Lugar, p.Tipo_piel, 
+                                     p.Rutina, p.ComponentePrincipal, p.Marcas_idMarcas,
+                                     m.Nombre_Marca, m.FechaFundacion, m.Pais
+                                     FROM Productos p
+                                     LEFT JOIN Marcas m ON p.Marcas_idMarcas = m.idMarcas";
 
                         var adapter = new MySqlDataAdapter(query, conn);
                         var dt = new DataTable();
@@ -72,103 +76,90 @@ namespace BBDD_Clase_9._22.Productos
         {
             dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
-           
+            // Opcional: Configurar nombres de columnas más amigables
+            dgv.Columns["idProductos"].HeaderText = "ID";
+            dgv.Columns["Nombre"].HeaderText = "Nombre Producto";
+            dgv.Columns["Tipo"].HeaderText = "Tipo";
+            dgv.Columns["Lugar"].HeaderText = "Lugar";
+            dgv.Columns["Tipo_piel"].HeaderText = "Tipo de Piel";
+            dgv.Columns["Rutina"].HeaderText = "Rutina";
+            dgv.Columns["ComponentePrincipal"].HeaderText = "Componente Principal";
+            dgv.Columns["Marcas_idMarcas"].HeaderText = "ID Marca";
+            dgv.Columns["Nombre_Marca"].HeaderText = "Marca";
+            dgv.Columns["FechaFundacion"].HeaderText = "Año Fundación";
+            dgv.Columns["Pais"].HeaderText = "País";
         }
 
-        public void GuardarClientes(TextBox Id, TextBox Nombre, TextBox Apellidos, TextBox Domicilio, TextBox Telefono)
+
+        public void SeleccionarProducto(DataGridView tablaProductos,
+             TextBox Id, TextBox Nombre, TextBox Tipo, TextBox Lugar,
+             TextBox TipoPiel, TextBox Rutina, TextBox ComponentePrincipal,
+             TextBox txtMarca, TextBox txtFechaFundacion, TextBox txtPaisFundacion)
         {
             try
             {
-                CConexion objetoConexion = new CConexion();
+                if (tablaProductos.CurrentRow == null) return;
 
-                //CAMBAIR
-                String query = "insert into dueño (idDueño,nombre,apellidos,domicilio,telefono)" + "values('" + Id.Text + "','" + Nombre.Text + "','" + Apellidos.Text + "','" + Domicilio.Text + "', '" + Telefono.Text + "');";
+                // Datos del producto
+                Id.Text = GetCellValue(tablaProductos, "idProductos");
+                Nombre.Text = GetCellValue(tablaProductos, "Nombre");
+                Tipo.Text = GetCellValue(tablaProductos, "Tipo");
+                Lugar.Text = GetCellValue(tablaProductos, "Lugar");
+                TipoPiel.Text = GetCellValue(tablaProductos, "Tipo_piel");
+                Rutina.Text = GetCellValue(tablaProductos, "Rutina");
+                ComponentePrincipal.Text = GetCellValue(tablaProductos, "ComponentePrincipal");
 
-                MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
-                MySqlDataReader reader = myComannd.ExecuteReader();
-                MessageBox.Show("Se guardaron los registros correctamente");
-                while (reader.Read())
+                // Datos de la marca (pueden ser nulos)
+                txtMarca.Text = GetCellValue(tablaProductos, "Nombre_Marca");
+                txtFechaFundacion.Text = GetCellValue(tablaProductos, "FechaFundacion");
+                txtPaisFundacion.Text = GetCellValue(tablaProductos, "Pais");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("No se pudo seleccionar, error: " + ex.Message);
+            }
+        }
+
+        private string GetCellValue(DataGridView dgv, string columnName)
+        {
+            if (!dgv.Columns.Contains(columnName)) return string.Empty;
+
+            var value = dgv.CurrentRow.Cells[columnName].Value;
+            return value?.ToString() ?? string.Empty;
+        }
+        public bool EliminarProducto(int idProducto)
+        {
+            using (var conn = _conexion.establecerConexion())
+            {
+                if (conn == null) return false;
+
+                try
                 {
+                    string query = "DELETE FROM Productos WHERE idProductos = @id";
 
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@id", idProducto);
+                        int rowsAffected = cmd.ExecuteNonQuery();
+                        return rowsAffected > 0;
+                    }
                 }
-                objetoConexion.cerrarConexion();
-
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("No se pudo realizar la conexion, error:" + ex.ToString());
-            }
-        }
-
-        //public void SeleccionarMarca(DataGridView tablaClientes, TextBox Id, TextBox NombreMarca, TextBox FechaFundacion, TextBox Pais)
-        public void SeleccionarProducto(DataGridView tablaClientes,
-            TextBox Id, TextBox Nombre, TextBox Tipo, TextBox Lugar, TextBox TipoPiel, TextBox Rutina, TextBox ComponentePrincipal)
-        {
-            try
-            {
-                Id.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
-                Nombre.Text = tablaClientes.CurrentRow.Cells[1].Value.ToString();
-                Tipo.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
-                Lugar.Text = tablaClientes.CurrentRow.Cells[3].Value.ToString();
-                TipoPiel.Text = tablaClientes.CurrentRow.Cells[4].Value.ToString();
-                Rutina.Text = tablaClientes.CurrentRow.Cells[5].Value.ToString();
-                ComponentePrincipal.Text = tablaClientes.CurrentRow.Cells[6].Value.ToString();
-
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("No se pudo seleccionar, error:" + ex.ToString());
-            }
-        }
-
-        public void ModificarClientes(TextBox Id, TextBox Nombre, TextBox Apellidos, TextBox Domicilio, TextBox Telefono)
-        {
-            try
-            {
-                CConexion objetoConexion = new CConexion();
-
-                //CAMBIAR
-                String query = "update dueño set nombre='" + Nombre.Text + "',apellidos='" + Apellidos.Text + "',domicilio='" + Domicilio.Text + "',telefono='" + Telefono.Text + "' where idDueño ='" + Id.Text + "';";
-
-                MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
-                MySqlDataReader reader = myComannd.ExecuteReader();
-                MessageBox.Show("Se actualizaron los registros correcgamente");
-                while (reader.Read())
+                catch (MySqlException ex)
                 {
-
+                    MessageBox.Show($"Error al eliminar producto (MySQL {ex.Number}): {ex.Message}",
+                                  "Error de base de datos",
+                                  MessageBoxButtons.OK,
+                                  MessageBoxIcon.Error);
+                    return false;
                 }
-                objetoConexion.cerrarConexion();
-
-
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("No se pudo actualizar, error:" + ex.ToString());
-            }
-        }
-
-        public void EliminarClientes(TextBox Id)
-        {
-            try
-            {
-                CConexion objetoConexion = new CConexion();
-
-                //CAMBIAR
-                String query = "delete from dueño where idDueño= '" + Id.Text + "';";
-
-                MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
-                MySqlDataReader reader = myComannd.ExecuteReader();
-                MessageBox.Show("Se eliminarón los registros correcgamente");
-                while (reader.Read())
+                catch (Exception ex)
                 {
-
+                    MessageBox.Show($"Error al eliminar producto: {ex.Message}",
+                                  "Error",
+                                  MessageBoxButtons.OK,
+                                  MessageBoxIcon.Error);
+                    return false;
                 }
-                objetoConexion.cerrarConexion();
-
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("No se pudo eliminarón los datos, error:" + ex.ToString());
             }
         }
     }

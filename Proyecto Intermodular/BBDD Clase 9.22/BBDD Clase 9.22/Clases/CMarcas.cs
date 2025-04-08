@@ -31,7 +31,7 @@ namespace BBDD_Clase_9._22.Marcas
                 {
                     if (conn != null && conn.State == ConnectionState.Open)
                     {
-                        const string query = "select * from marcas";
+                        const string query = "SELECT idMarcas, Nombre_Marca, FechaFundacion, Pais FROM Marcas";
 
                         var adapter = new MySqlDataAdapter(query, conn);
                         var dt = new DataTable();
@@ -89,32 +89,45 @@ namespace BBDD_Clase_9._22.Marcas
         {
             dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
+            dgv.Columns["idMarcas"].HeaderText = "ID";
+            dgv.Columns["Nombre_Marca"].HeaderText = "Nombre Marca";
+            dgv.Columns["FechaFundacion"].HeaderText = "Año Fundación";
+            dgv.Columns["Pais"].HeaderText = "País";
+        }
+        public bool EliminarMarca(int idMarca)
+        {
+            using (var conn = _conexion.establecerConexion())
+            {
+                if (conn == null) return false;
+
+                try
+                {
+                    string query = "CALL EliminarMarcaConProductos (@id)";
+
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@id", idMarca);
+                        int rowsAffected = cmd.ExecuteNonQuery();
+                        return rowsAffected > 0;
+                    }
+                }
+                catch (MySqlException ex)
+                {
+                    MessageBox.Show($"Error al eliminar marca (MySQL {ex.Number}): {ex.Message}",
+                                  "Error de base de datos",
+                                  MessageBoxButtons.OK,
+                                  MessageBoxIcon.Error);
+                    return false;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Error al eliminar marca: {ex.Message}",
+                                  "Error",
+                                  MessageBoxButtons.OK,
+                                  MessageBoxIcon.Error);
+                    return false;
+                }
+            }
         }
     }
 }
-
-/* public void ModificarClientes(TextBox Id, TextBox NombreMarca, TextBox FechaFundacion, TextBox Pais)
-        {
-            try
-            {
-                CConexion objetoConexion = new CConexion();
-
-                //CAMBIAR
-                String query = "update marcas set nombre='" + Nombre.Text + "',apellidos='" + Apellidos.Text + "',domicilio='" + Domicilio.Text + "',telefono='" + Telefono.Text + "' where idDueño ='" + Id.Text + "';";
-
-                MySqlCommand myComannd = new MySqlCommand(query, objetoConexion.establecerConexion());
-                MySqlDataReader reader = myComannd.ExecuteReader();
-                MessageBox.Show("Se actualizaron los registros correcgamente");
-                while (reader.Read())
-                {
-
-                }
-                objetoConexion.cerrarConexion();
-
-
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("No se pudo actualizar, error:" + ex.ToString());
-            }
-        }*/

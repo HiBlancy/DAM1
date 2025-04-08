@@ -32,57 +32,71 @@ namespace BBDD_Clase_9._22
                 return;
             }
 
-            try
+            using (var conexion = new Productos.CConexion())
             {
-                // Obtener los valores del formulario
-                string nombre = txtNombreMarca.Text.Trim();
-                string anoFundacion = txtAnoFundacion.Text.Trim();
-                string lugarFundacion = txtPaisFundacion.Text.Trim();
-
-                // Insertar en la base de datos
-                bool resultado = InsertarMarca(nombre, anoFundacion, lugarFundacion);
-
-                if (resultado)
+                try
                 {
-                    MessageBox.Show("Marca añadida exitosamente!", "Éxito",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    // Obtener los valores del formulario
+                    string nombre = txtNombreMarca.Text.Trim();
+                    string anoFundacion = txtAnoFundacion.Text.Trim();
+                    string lugarFundacion = txtPaisFundacion.Text.Trim();
+
+                    // Insertar en la base de datos y obtener el ID generado
+                    int idGenerado = InsertarMarca(conexion, nombre, anoFundacion, lugarFundacion);
+
+                    // Mostrar mensaje de éxito con el ID
+                    MessageBox.Show($"Marca añadida exitosamente!\n\n" +
+                                $"ID: {idGenerado}\n" +
+                                $"Nombre: {nombre}\n" +
+                                $"Año: {anoFundacion}\n" +
+                                $"País: {lugarFundacion}",
+                                "Éxito",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Information);
+
                     this.DialogResult = DialogResult.OK;
                     this.Close();
                 }
-            }
-            catch (MySqlException ex)
-            {
-                MessageBox.Show($"Error de MySQL ({ex.Number}): {ex.Message}",
-                              "Error de base de datos",
-                              MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error al guardar la marca: {ex.Message}",
-                              "Error",
-                              MessageBoxButtons.OK, MessageBoxIcon.Error);
+                catch (MySqlException ex)
+                {
+                    MessageBox.Show($"Error de MySQL ({ex.Number}): {ex.Message}",
+                                "Error de base de datos",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Error al guardar: {ex.Message}",
+                                "Error",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
+                }
             }
         }
 
-        private bool InsertarMarca(string nombre, string anoFundacion, string lugarFundacion)
+        private int InsertarMarca(Productos.CConexion conexion, string nombre, string anoFundacion, string lugarFundacion)
         {
-            using (var conn = new CConexion().establecerConexion())
+            var conn = conexion.establecerConexion();
+            if (conn == null) throw new Exception("No se pudo establecer la conexión");
+
+            string query = @"
+                INSERT INTO Marcas (Nombre_Marca, FechaFundacion, Pais) 
+                VALUES (@nombre, @fecha, @lugar);
+                SELECT LAST_INSERT_ID();";
+
+            using (MySqlCommand cmd = new MySqlCommand(query, conn))
             {
-                conn.Open();
-                string query = @"INSERT INTO Marcas 
-                            (Nombre_Marca, FechaFundacion, Pais) 
-                            VALUES (@nombre, @fecha, @lugar)";
+                cmd.Parameters.AddWithValue("@nombre", nombre);
+                cmd.Parameters.AddWithValue("@fecha", anoFundacion);
+                cmd.Parameters.AddWithValue("@lugar", lugarFundacion);
 
-                using (MySqlCommand cmd = new MySqlCommand(query, conn))
-                {
-                    cmd.Parameters.AddWithValue("@nombre", nombre);
-                    cmd.Parameters.AddWithValue("@fecha", anoFundacion);
-                    cmd.Parameters.AddWithValue("@lugar", lugarFundacion);
-
-                    int rowsAffected = cmd.ExecuteNonQuery();
-                    return rowsAffected > 0;
-                }
+                return Convert.ToInt32(cmd.ExecuteScalar());
             }
+        }
+
+        private void btnCancelar_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

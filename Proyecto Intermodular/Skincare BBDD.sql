@@ -1,18 +1,26 @@
-CREATE DATABASE Skincare;
+CREATE DATABASE IF NOT EXISTS Skincare;
 USE Skincare;
 
-DROP DATABASE Skincare;
+-- Deshabilitar restricciones temporariamente para limpieza
+SET FOREIGN_KEY_CHECKS = 0;
+DROP TABLE IF EXISTS Tamaño;
+DROP TABLE IF EXISTS Componentes;
+DROP TABLE IF EXISTS Productos;
+DROP TABLE IF EXISTS Marcas;
+SET FOREIGN_KEY_CHECKS = 1;
 
-SET SQL_SAFE_UPDATES = 0;
-SET SQL_SAFE_UPDATES = 1;
-
+-- Tabla Marcas con mejoras
 CREATE TABLE Marcas (
     idMarcas INT PRIMARY KEY AUTO_INCREMENT,
     Nombre_Marca VARCHAR(155) NOT NULL,
     FechaFundacion YEAR,
-    Pais VARCHAR(45)
+    Pais VARCHAR(45),
+    FechaCreacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FechaActualizacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    INDEX idx_nombre (Nombre_Marca)
 );
 
+-- Tabla Productos con eliminación en cascada
 CREATE TABLE Productos (
     idProductos INT PRIMARY KEY AUTO_INCREMENT,
     Nombre VARCHAR(45) NOT NULL,
@@ -21,32 +29,43 @@ CREATE TABLE Productos (
     Tipo_piel VARCHAR(100),
     Rutina VARCHAR(45),
     ComponentePrincipal VARCHAR(100),
-    Marcas_idMarcas INT,
-    FOREIGN KEY (Marcas_idMarcas) REFERENCES Marcas(idMarcas),
-    UNIQUE (idProductos, Marcas_idMarcas) -- Índice único necesario
+    Marcas_idMarcas INT NOT NULL,
+    FechaCreacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FechaActualizacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (Marcas_idMarcas) 
+        REFERENCES Marcas(idMarcas)
+        ON DELETE CASCADE
+        ON UPDATE CASCADE,
+    INDEX idx_nombre (Nombre),
+    INDEX idx_marca (Marcas_idMarcas)
 );
 
+-- Tabla Componentes optimizada
 CREATE TABLE Componentes (
-    Descripcion VARCHAR(500),
+    idComponente INT AUTO_INCREMENT PRIMARY KEY,
     Productos_idProductos INT NOT NULL,
+    Descripcion VARCHAR(500),
     Componentes TEXT,
     Beneficios TEXT,
     Precauciones TEXT,
-    PRIMARY KEY (Productos_idProductos),
+    FechaCreacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (Productos_idProductos)
         REFERENCES Productos(idProductos)
         ON DELETE CASCADE
         ON UPDATE CASCADE
 );
 
+-- Tabla Tamaño mejorada
 CREATE TABLE Tamaño (
+    idTamaño INT AUTO_INCREMENT PRIMARY KEY,
     Capacidad INT NOT NULL,
-    Precio DOUBLE(4,2) NOT NULL,
+    Precio DECIMAL(10,2) NOT NULL,
     Productos_idProductos INT NOT NULL,
-    Productos_Marcas_idMarcas INT NOT NULL,
-    PRIMARY KEY (Capacidad, Productos_idProductos, Productos_Marcas_idMarcas),
-    FOREIGN KEY (Productos_idProductos, Productos_Marcas_idMarcas)
-        REFERENCES Productos(idProductos, Marcas_idMarcas)
+    Moneda VARCHAR(3) DEFAULT 'EUR',
+    FechaCreacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE KEY uk_producto_capacidad (Productos_idProductos, Capacidad),
+    FOREIGN KEY (Productos_idProductos)
+        REFERENCES Productos(idProductos)
         ON DELETE CASCADE
         ON UPDATE CASCADE
 );
@@ -100,7 +119,64 @@ INSERT INTO Tamaño () VALUES ();
 -- INSERT INTO Componentes VALUES();
 -- INSERT INTO Tamaño VALUES ();
 
+SELECT m.Nombre_Marca, m.FechaFundacion, m.Pais,
+	p.idProductos, p.Nombre, p.Tipo, p.Lugar, p.Tipo_piel, 
+    p.Rutina, p.ComponentePrincipal
+FROM Productos p
+JOIN Marcas m ON p.Marcas_idMarcas = m.idMarcas;
+
 -- CONSULTAS
+-- Procedimiento para eliminar marca y sus productos
+DELIMITER //
+CREATE PROCEDURE EliminarMarcaConProductos(IN p_idMarca INT)
+BEGIN
+    DECLARE v_productos_afectados INT;
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        RESIGNAL;
+    END;
+    
+    START TRANSACTION;
+    
+    -- Contar productos asociados a la marca
+    SELECT COUNT(*) INTO v_productos_afectados 
+    FROM Productos 
+    WHERE Marcas_idMarcas = p_idMarca;
+    
+    -- Eliminar la marca (los productos se eliminarán en cascada)
+    DELETE FROM Marcas WHERE idMarcas = p_idMarca;
+    
+    COMMIT;
+    
+    -- Devolver el número de productos eliminados
+    SELECT v_productos_afectados AS productos_eliminados;
+END //
+DELIMITER ;
+
+-- Procedimiento para eliminar solo un producto
+DELIMITER //
+CREATE PROCEDURE EliminarProducto(IN p_idProducto INT)
+BEGIN
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        SELECT CONCAT('Error al eliminar el producto ', p_idProducto) AS Resultado;
+    END;
+    
+    START TRANSACTION;
+    
+    DELETE FROM Productos WHERE idProductos = p_idProducto;
+    
+    COMMIT;
+    SELECT CONCAT('Producto ', p_idProducto, ' eliminado correctamente') AS Resultado;
+END //
+DELIMITER ;
+
+
+
+
+
 -- obtener todas las marcas
 SELECT * FROM Marcas;
 
@@ -142,7 +218,7 @@ JOIN Productos p ON t.Productos_idProductos = p.idProductos
 GROUP BY p.Nombre, t.Capacidad
 ORDER BY Precio_Maximo DESC;
 
--- Contar cuantos productos hay por tipo de rutina
+-- Contar cuántos productos hay por tipo de rutina
 SELECT Rutina, COUNT(*) AS Cantidad 
 FROM Productos 
 GROUP BY Rutina

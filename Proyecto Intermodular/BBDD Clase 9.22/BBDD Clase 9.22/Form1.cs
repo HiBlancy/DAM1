@@ -12,6 +12,7 @@ namespace BBDD_Clase_9._22
 {
     public partial class Form1 : Form
     {
+        private string tablaActual = ""; // Puede ser "Marcas" o "Productos"
         public Form1()
         {
             InitializeComponent();
@@ -27,12 +28,40 @@ namespace BBDD_Clase_9._22
         }
         private void dgvTodosProductos_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
         {
-            //al selecionar un producto debe aparecer tanto info de marca como producto
-            Marcas.CMarcas objetoMarca = new Marcas.CMarcas();
-            objetoMarca.SeleccionarMarca(dgvTodosProductos, txtID, txtMarca, txtFechaFundacion, txtPaisFundacion);
+            if (e.RowIndex < 0) return; // Evitar clics en los encabezados
 
-            Productos.CProductos objetoProducto = new Productos.CProductos();
-            objetoProducto.SeleccionarProducto(dgvTodosProductos, txtID, txtNombre, txtTipo, txtLugar, txtTipoPiel, txtRutina, txtComponentePrincipal);
+            if (tablaActual == "Marcas")
+            {
+                Marcas.CMarcas objetoMarca = new Marcas.CMarcas();
+                objetoMarca.SeleccionarMarca(
+                    dgvTodosProductos,
+                    txtID,
+                    txtMarca,
+                    txtFechaFundacion,
+                    txtPaisFundacion
+                );
+            }
+            else if (tablaActual == "Productos")
+            {
+                Productos.CProductos objetoProducto = new Productos.CProductos();
+                objetoProducto.SeleccionarProducto(
+                    dgvTodosProductos,
+                    txtID,
+                    txtNombre,
+                    txtTipo,
+                    txtLugar,
+                    txtTipoPiel,
+                    txtRutina,
+                    txtComponentePrincipal,
+                    txtMarca,
+                    txtFechaFundacion,
+                    txtPaisFundacion
+                );
+            }
+            else
+            {
+                MessageBox.Show("No se ha cargado ninguna tabla.");
+            }
         }
 
         private void LimpiarControles()
@@ -53,30 +82,103 @@ namespace BBDD_Clase_9._22
         private void btnGuardar_Click(object sender, EventArgs e)
         {
             Productos.CProductos objetoUsuarios = new Productos.CProductos();
-            objetoUsuarios.GuardarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
             objetoUsuarios.MostrarProductos(dgvTodosProductos);
             LimpiarControles();
         }
 
-        private void btnEliminar_Click_1(object sender, EventArgs e)
+        private void btnEliminar_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrEmpty(txtID.Text))
+            if (dgvTodosProductos.CurrentRow == null)
             {
-                MessageBox.Show("Por favor, seleccione un producto para eliminar.");
+                MessageBox.Show("Por favor, seleccione un elemento de la lista",
+                              "Advertencia",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Warning);
                 return;
             }
 
-            // Verifica que el ID sea un número válido
-            if (!int.TryParse(txtID.Text, out int id))
+            if (tablaActual == "Marcas")
             {
-                MessageBox.Show("El ID del producto no es válido.");
+                EliminarMarca();
+            }
+            else if (tablaActual == "Productos")
+            {
+                EliminarProducto();
+            }
+        }
+
+        private void EliminarMarca()
+        {
+            if (!int.TryParse(txtID.Text, out int idMarca))
+            {
+                MessageBox.Show("ID de marca no válido",
+                              "Error",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
                 return;
             }
 
-            Productos.CProductos objetoUsuarios = new Productos.CProductos();
-            objetoUsuarios.EliminarClientes(txtID);
-            objetoUsuarios.MostrarProductos(dgvTodosProductos);
-            LimpiarControles();
+            var confirmacion = MessageBox.Show($"¿Está seguro que desea eliminar la marca con ID {idMarca} y TODOS sus productos asociados?",
+                                             "Confirmar eliminación",
+                                             MessageBoxButtons.YesNo,
+                                             MessageBoxIcon.Warning);
+
+            if (confirmacion == DialogResult.Yes)
+            {
+                using (var marcaManager = new Marcas.CMarcas())
+                {
+                    if (marcaManager.EliminarMarca(idMarca))
+                    {
+                        MessageBox.Show("Marca y sus productos asociados eliminados correctamente",
+                                      "Éxito",
+                                      MessageBoxButtons.OK,
+                                      MessageBoxIcon.Information);
+
+                        // Actualizar la vista según lo que estaba mostrando
+                        if (tablaActual == "Marcas")
+                            btnVerMarcas_Click(null, null);
+                        else
+                            btnVerProductos_Click(null, null);
+
+                        LimpiarControles();
+                    }
+                }
+            }
+        }
+
+        private void EliminarProducto()
+        {
+            if (!int.TryParse(txtID.Text, out int idProducto))
+            {
+                MessageBox.Show("ID de producto no válido",
+                              "Error",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
+                return;
+            }
+
+            var confirmacion = MessageBox.Show($"¿Está seguro que desea eliminar el producto con ID {idProducto}?",
+                                             "Confirmar eliminación",
+                                             MessageBoxButtons.YesNo,
+                                             MessageBoxIcon.Question);
+
+            if (confirmacion == DialogResult.Yes)
+            {
+                using (var productoManager = new Productos.CProductos())
+                {
+                    if (productoManager.EliminarProducto(idProducto))
+                    {
+                        MessageBox.Show("Producto eliminado correctamente",
+                                      "Éxito",
+                                      MessageBoxButtons.OK,
+                                      MessageBoxIcon.Information);
+
+                        // Actualizar la vista
+                        btnVerProductos_Click(null, null);
+                        LimpiarControles();
+                    }
+                }
+            }
         }
 
         private void btnModificar_Click_1(object sender, EventArgs e)
@@ -88,21 +190,27 @@ namespace BBDD_Clase_9._22
             }
 
             Productos.CProductos objetoUsuarios = new Productos.CProductos();
-            objetoUsuarios.ModificarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
+            //objetoUsuarios.ModificarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
             objetoUsuarios.MostrarProductos(dgvTodosProductos);
             LimpiarControles();
         }
 
         private void btnVerProductos_Click(object sender, EventArgs e)
         {
+            tablaActual = "Productos";
+
             Productos.CProductos objetoProducto = new Productos.CProductos();
             objetoProducto.MostrarProductos(dgvTodosProductos);
+            LimpiarControles();
         }
 
         private void btnVerMarcas_Click(object sender, EventArgs e)
         {
+            tablaActual = "Marcas";
+
             Marcas.CMarcas objetoProducto = new Marcas.CMarcas();
             objetoProducto.MostrarMarcas(dgvTodosProductos);
+            LimpiarControles();
         }
 
         private void btnAnadirMarca_Click(object sender, EventArgs e)
@@ -123,7 +231,18 @@ namespace BBDD_Clase_9._22
         
         private void btnAnadirProducto_Click(object sender, EventArgs e)
         {
+            using (var formAddProducto = new AddProducto())
+            {
+                // Mostrar el formulario como dialogo
+                var result = formAddProducto.ShowDialog();
 
+                // Si se guardó correctamente, actualizar la lista de marcas
+                if (result == DialogResult.OK)
+                {
+                    // Aquí puedes actualizar tu DataGridView si es necesario
+                    btnVerMarcas_Click(sender, e); // O llamar directamente a tu método de carga
+                }
+            }
         }
     }
 }

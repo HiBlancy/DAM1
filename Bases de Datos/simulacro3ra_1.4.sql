@@ -172,4 +172,28 @@ CALL mostrar_pedidos_cliente(1);
 
 -- Ejercicio 4: Triggers (30 puntos)
 -- Trigger evitar_pedidos_sin_cantidad: Evitar que se inserten pedidos con cantidad menor o igual a 0.
+
+DELIMITER //
+CREATE TRIGGER evitar_pedidos_sin_cantidad
+BEFORE INSERT ON pedidos
+FOR EACH ROW
+BEGIN
+    IF NEW.cantidad <= 0 THEN
+        SIGNAL SQLSTATE '45000'
+        SET MESSAGE_TEXT = 'La cantidad debe ser mayor que cero';
+    END IF;
+END;//
+DELIMITER ;
+
 -- Trigger actualizar_total_pedido: Al insertar un pedido, calcular el total multiplicando cantidad * precio del producto.
+
+DELIMITER //
+CREATE TRIGGER actualizar_total_pedido
+BEFORE INSERT ON pedidos
+FOR EACH ROW
+BEGIN
+    DECLARE precio_producto DECIMAL(10,2);
+    SELECT precio INTO precio_producto FROM productos WHERE id_producto = NEW.id_producto;
+    SET NEW.total = NEW.cantidad * precio_producto;
+END;//
+DELIMITER ;

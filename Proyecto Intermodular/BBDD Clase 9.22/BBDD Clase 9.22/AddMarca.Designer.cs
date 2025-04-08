@@ -71,7 +71,7 @@
             // txtNombreMarca
             // 
             this.txtNombreMarca.Location = new System.Drawing.Point(12, 40);
-            this.txtNombreMarca.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtNombreMarca.Margin = new System.Windows.Forms.Padding(2);
             this.txtNombreMarca.Name = "txtNombreMarca";
             this.txtNombreMarca.Size = new System.Drawing.Size(133, 20);
             this.txtNombreMarca.TabIndex = 3;
@@ -79,7 +79,7 @@
             // txtAnoFundacion
             // 
             this.txtAnoFundacion.Location = new System.Drawing.Point(12, 90);
-            this.txtAnoFundacion.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtAnoFundacion.Margin = new System.Windows.Forms.Padding(2);
             this.txtAnoFundacion.Name = "txtAnoFundacion";
             this.txtAnoFundacion.Size = new System.Drawing.Size(133, 20);
             this.txtAnoFundacion.TabIndex = 4;
@@ -87,7 +87,7 @@
             // txtPaisFundacion
             // 
             this.txtPaisFundacion.Location = new System.Drawing.Point(12, 140);
-            this.txtPaisFundacion.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtPaisFundacion.Margin = new System.Windows.Forms.Padding(2);
             this.txtPaisFundacion.Name = "txtPaisFundacion";
             this.txtPaisFundacion.Size = new System.Drawing.Size(133, 20);
             this.txtPaisFundacion.TabIndex = 5;
@@ -95,7 +95,7 @@
             // btnGuardar
             // 
             this.btnGuardar.Location = new System.Drawing.Point(186, 137);
-            this.btnGuardar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnGuardar.Margin = new System.Windows.Forms.Padding(2);
             this.btnGuardar.Name = "btnGuardar";
             this.btnGuardar.Size = new System.Drawing.Size(85, 25);
             this.btnGuardar.TabIndex = 6;
@@ -112,6 +112,7 @@
             this.btnCancelar.TabIndex = 7;
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
+            this.btnCancelar.Click += new System.EventHandler(this.btnCancelar_Click);
             // 
             // AddMarca
             // 
@@ -126,7 +127,7 @@
             this.Controls.Add(this.lblPaisFundacion);
             this.Controls.Add(this.lblAnoFundacion);
             this.Controls.Add(this.lblNombreMarca);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "AddMarca";
             this.Text = "AddMarca";
             this.ResumeLayout(false);
