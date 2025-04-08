@@ -73,7 +73,7 @@ FROM ventas v                  -- tabla principal ventas
 -- este join relaciona las ventas con los comerciales
 JOIN comerciales co ON v.id_comercial = co.id_comercial
 -- este relaciona las ventas con los clientes
-JOIN clientes cl ON v.id_cliente = cl.id_cliente;
+JOIN clientes cl ON v.id_cliente = cl.id_cliente
 -- une mediante el id_cliente que existe de ambas tablas
 JOIN productos p ON p.id_producto = v.od_producto;
 
