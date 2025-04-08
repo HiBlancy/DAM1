@@ -109,7 +109,7 @@ SELECT * FROM vista_clientes_con_pagos;
 DELIMITER //
 CREATE PROCEDURE calcular_ingresos_totales()
 BEGIN
-    SELECT SUM(total) AS ingresos_totales FROM pedidos;
+    SELECT SUM(monto) AS ingresos_totales FROM pagos;
 END //
 DELIMITER ;
 

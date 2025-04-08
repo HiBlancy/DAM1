@@ -100,16 +100,19 @@ namespace BBDD_Clase_9._22.Productos
             }
         }
 
-        public void SeleccionarProducto(DataGridView tablaClientes, TextBox Nombre,
-            TextBox Id, TextBox Nombre, TextBox FechaFundacion, TextBox Domicilio, TextBox Telefono)
+        //public void SeleccionarMarca(DataGridView tablaClientes, TextBox Id, TextBox NombreMarca, TextBox FechaFundacion, TextBox Pais)
+        public void SeleccionarProducto(DataGridView tablaClientes,
+            TextBox Id, TextBox Nombre, TextBox Tipo, TextBox Lugar, TextBox TipoPiel, TextBox Rutina, TextBox ComponentePrincipal)
         {
             try
             {
-                Nombre.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
+                Id.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
                 Nombre.Text = tablaClientes.CurrentRow.Cells[1].Value.ToString();
-                FechaFundacion.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
-                Domicilio.Text = tablaClientes.CurrentRow.Cells[3].Value.ToString();
-                Telefono.Text = tablaClientes.CurrentRow.Cells[4].Value.ToString();
+                Tipo.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
+                Lugar.Text = tablaClientes.CurrentRow.Cells[3].Value.ToString();
+                TipoPiel.Text = tablaClientes.CurrentRow.Cells[4].Value.ToString();
+                Rutina.Text = tablaClientes.CurrentRow.Cells[5].Value.ToString();
+                ComponentePrincipal.Text = tablaClientes.CurrentRow.Cells[6].Value.ToString();
 
             }
             catch (Exception ex)
