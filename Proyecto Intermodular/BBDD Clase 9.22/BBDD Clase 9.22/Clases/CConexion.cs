@@ -29,7 +29,8 @@ namespace BBDD_Clase_9._22.Productos
                 MaximumPoolSize = 10,
                 ConnectionTimeout = 30
             };
-            _cadenaConexion = builder.ConnectionString;        }
+            _cadenaConexion = builder.ConnectionString;        
+        }
 
         public MySqlConnection establecerConexion()
         {

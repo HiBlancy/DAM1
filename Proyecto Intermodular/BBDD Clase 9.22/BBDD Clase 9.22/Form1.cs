@@ -97,52 +97,30 @@ namespace BBDD_Clase_9._22
                 return;
             }
 
-            if (tablaActual == "Marcas")
+            if (!int.TryParse(txtID.Text, out int id))
             {
-                EliminarMarca();
-            }
-            else if (tablaActual == "Productos")
-            {
-                EliminarProducto();
-            }
-        }
-
-        private void EliminarMarca()
-        {
-            if (!int.TryParse(txtID.Text, out int idMarca))
-            {
-                MessageBox.Show("ID de marca no válido",
+                MessageBox.Show("ID no válido",
                               "Error",
                               MessageBoxButtons.OK,
                               MessageBoxIcon.Error);
                 return;
             }
 
-            var confirmacion = MessageBox.Show($"¿Está seguro que desea eliminar la marca con ID {idMarca} y TODOS sus productos asociados?",
-                                             "Confirmar eliminación",
-                                             MessageBoxButtons.YesNo,
-                                             MessageBoxIcon.Warning);
-
-            if (confirmacion == DialogResult.Yes)
+            if (tablaActual == "Marcas")
             {
                 using (var marcaManager = new Marcas.CMarcas())
                 {
-                    if (marcaManager.EliminarMarca(idMarca))
+                    if (marcaManager.EliminarMarca(id))
                     {
-                        MessageBox.Show("Marca y sus productos asociados eliminados correctamente",
-                                      "Éxito",
-                                      MessageBoxButtons.OK,
-                                      MessageBoxIcon.Information);
-
-                        // Actualizar la vista según lo que estaba mostrando
-                        if (tablaActual == "Marcas")
-                            btnVerMarcas_Click(null, null);
-                        else
-                            btnVerProductos_Click(null, null);
-
+                        // Actualizar la vista
+                        btnVerMarcas_Click(null, null);
                         LimpiarControles();
                     }
                 }
+            }
+            else if (tablaActual == "Productos")
+            {
+                EliminarProducto();
             }
         }
 
@@ -185,14 +163,66 @@ namespace BBDD_Clase_9._22
         {
             if (string.IsNullOrEmpty(txtID.Text))
             {
-                MessageBox.Show("Por favor, seleccione un producto para modificar.");
+                MessageBox.Show("Por favor, seleccione un elemento de la lista para modificar.");
                 return;
             }
 
-            Productos.CProductos objetoUsuarios = new Productos.CProductos();
-            //objetoUsuarios.ModificarClientes(txtID, txtNombre, txtFechaFundacion, txtPaisFundacion, txtTelefono);
-            objetoUsuarios.MostrarProductos(dgvTodosProductos);
-            LimpiarControles();
+            if (!int.TryParse(txtID.Text, out int id))
+            {
+                MessageBox.Show("ID no válido");
+                return;
+            }
+
+            bool resultado = false;
+
+            if (tablaActual == "Marcas")
+            {
+                using (var marcaManager = new Marcas.CMarcas())
+                {
+                    resultado = marcaManager.ModificarMarca(
+                        id,
+                        txtMarca.Text,
+                        txtFechaFundacion.Text,
+                        txtPaisFundacion.Text
+                    );
+                }
+            }
+            else if (tablaActual == "Productos")
+            {
+                if (!int.TryParse(txtMarca.Text, out int idMarca))
+                {
+                    MessageBox.Show("ID de marca no válido");
+                    return;
+                }
+
+                using (var productoManager = new Productos.CProductos())
+                {
+                    resultado = productoManager.ModificarProducto(
+                        txtNombre.Text,
+                        txtTipo.Text,
+                        txtLugar.Text,
+                        txtTipoPiel.Text,
+                        txtRutina.Text,
+                        txtComponentePrincipal.Text
+                    );
+                }
+            }
+
+            if (resultado)
+            {
+                MessageBox.Show("Registro actualizado correctamente",
+                              "Éxito",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Information);
+
+                // Actualizar la vista según lo que estaba mostrando
+                if (tablaActual == "Marcas")
+                    btnVerMarcas_Click(null, null);
+                else
+                    btnVerProductos_Click(null, null);
+
+                LimpiarControles();
+            }
         }
 
         private void btnVerProductos_Click(object sender, EventArgs e)

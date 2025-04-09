@@ -40,6 +40,12 @@ CREATE TABLE Productos (
     INDEX idx_marca (Marcas_idMarcas)
 );
 
+ALTER TABLE Productos
+ADD CONSTRAINT fk_productos_marcas
+FOREIGN KEY (Marcas_idMarcas) 
+REFERENCES Marcas(idMarcas)
+ON DELETE CASCADE;
+
 -- Tabla Componentes optimizada
 CREATE TABLE Componentes (
     idComponente INT AUTO_INCREMENT PRIMARY KEY,
@@ -130,27 +136,11 @@ JOIN Marcas m ON p.Marcas_idMarcas = m.idMarcas;
 DELIMITER //
 CREATE PROCEDURE EliminarMarcaConProductos(IN p_idMarca INT)
 BEGIN
-    DECLARE v_productos_afectados INT;
-    DECLARE EXIT HANDLER FOR SQLEXCEPTION
-    BEGIN
-        ROLLBACK;
-        RESIGNAL;
-    END;
+    -- Primero eliminar los productos asociados a la marca
+    DELETE FROM Productos WHERE idMarca = p_idMarca;
     
-    START TRANSACTION;
-    
-    -- Contar productos asociados a la marca
-    SELECT COUNT(*) INTO v_productos_afectados 
-    FROM Productos 
-    WHERE Marcas_idMarcas = p_idMarca;
-    
-    -- Eliminar la marca (los productos se eliminarán en cascada)
+    -- Luego eliminar la marca
     DELETE FROM Marcas WHERE idMarcas = p_idMarca;
-    
-    COMMIT;
-    
-    -- Devolver el número de productos eliminados
-    SELECT v_productos_afectados AS productos_eliminados;
 END //
 DELIMITER ;
 

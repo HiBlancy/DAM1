@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimulacroEntornos3ev", "SimulacroEntornos3ev\SimulacroEntornos3ev.csproj", "{41765C0F-2D25-417B-99E7-7A7F7508234E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41765C0F-2D25-417B-99E7-7A7F7508234E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41765C0F-2D25-417B-99E7-7A7F7508234E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41765C0F-2D25-417B-99E7-7A7F7508234E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41765C0F-2D25-417B-99E7-7A7F7508234E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F9CA028-02B6-4279-9831-DEBBDD31AE09}
+	EndGlobalSection
+EndGlobal

@@ -162,5 +162,41 @@ namespace BBDD_Clase_9._22.Productos
                 }
             }
         }
+        public bool ModificarProducto(string nombre, string tipo, string lugar,
+                            string tipoPiel, string rutina, string componentePrincipal)
+        {
+            try
+            {
+                using (var conn = _conexion.establecerConexion())
+                {
+                    if (conn == null) return false;
+
+                    using (var cmd = new MySqlCommand("UPDATE Productos SET " +
+                                                   "Nombre = @nombre, Tipo = @tipo, " +
+                                                   "Lugar = @lugar, Tipo_piel = @tipoPiel, " +
+                                                   "Rutina = @rutina, ComponentePrincipal = @componente", conn))
+                    {
+                        cmd.Parameters.AddWithValue("@nombre", nombre);
+                        cmd.Parameters.AddWithValue("@tipo", tipo);
+                        cmd.Parameters.AddWithValue("@lugar", lugar);
+                        cmd.Parameters.AddWithValue("@tipoPiel", tipoPiel);
+                        cmd.Parameters.AddWithValue("@rutina", rutina);
+                        cmd.Parameters.AddWithValue("@componente", componentePrincipal);
+
+                        int rowsAffected = cmd.ExecuteNonQuery();
+
+                        return rowsAffected > 0;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error al modificar producto: {ex.Message}",
+                              "Error",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
+                return false;
+            }
+        }
     }
 }

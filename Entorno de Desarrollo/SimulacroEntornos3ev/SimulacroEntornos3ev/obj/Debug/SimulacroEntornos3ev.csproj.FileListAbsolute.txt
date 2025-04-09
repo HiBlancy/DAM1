@@ -1,0 +1,10 @@
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\bin\Debug\SimulacroEntornos3ev.exe.config
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\bin\Debug\SimulacroEntornos3ev.exe
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\bin\Debug\SimulacroEntornos3ev.pdb
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\obj\Debug\SimulacroEntornos3ev.csproj.AssemblyReference.cache
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\obj\Debug\SimulacroEntornos3ev.Form1.resources
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\obj\Debug\SimulacroEntornos3ev.Properties.Resources.resources
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\obj\Debug\SimulacroEntornos3ev.csproj.GenerateResource.cache
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\obj\Debug\SimulacroEntornos3ev.csproj.CoreCompileInputs.cache
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\obj\Debug\SimulacroEntornos3ev.exe
+C:\Users\ievar\Desktop\SimulacroEntornos3ev\SimulacroEntornos3ev\obj\Debug\SimulacroEntornos3ev.pdb
