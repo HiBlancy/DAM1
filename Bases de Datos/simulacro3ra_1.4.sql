@@ -109,7 +109,7 @@ SELECT * FROM vista_clientes_con_pagos;
 DELIMITER //
 CREATE PROCEDURE calcular_ingresos_totales()
 BEGIN
-    SELECT SUM(monto) AS ingresos_totales FROM pagos;
+    SELECT SUM(total) AS ingresos_totales FROM pedidos;
 END //
 DELIMITER ;
 
@@ -179,11 +179,15 @@ BEFORE INSERT ON pedidos
 FOR EACH ROW
 BEGIN
     IF NEW.cantidad <= 0 THEN
-        SIGNAL SQLSTATE '45000'
-        SET MESSAGE_TEXT = 'La cantidad debe ser mayor que cero';
+        SIGNAL SQLSTATE '45000' 
+        SET MESSAGE_TEXT = 'Error: La cantidad debe ser mayor que 0';
     END IF;
-END;//
+END //
 DELIMITER ;
+
+-- Esto debería fallar
+INSERT INTO pedidos(id_cliente, id_producto, fecha_pedido, cantidad) 
+VALUES (1, 1, '2025-04-15', 0);
 
 -- Trigger actualizar_total_pedido: Al insertar un pedido, calcular el total multiplicando cantidad * precio del producto.
 
@@ -193,7 +197,17 @@ BEFORE INSERT ON pedidos
 FOR EACH ROW
 BEGIN
     DECLARE precio_producto DECIMAL(10,2);
-    SELECT precio INTO precio_producto FROM productos WHERE id_producto = NEW.id_producto;
+    
+    SELECT precio INTO precio_producto 
+    FROM productos 
+    WHERE id_producto = NEW.id_producto;
+    
     SET NEW.total = NEW.cantidad * precio_producto;
-END;//
+END //
 DELIMITER ;
+
+INSERT INTO pedidos(id_cliente, id_producto, fecha_pedido, cantidad) 
+VALUES (1, 1, '2025-04-15', 2);
+
+-- Verificar el resultado
+SELECT * FROM pedidos WHERE id_pedido = LAST_INSERT_ID();

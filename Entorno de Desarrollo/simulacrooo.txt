@@ -1,0 +1,5 @@
+programacion;3;False
+aa;3;True
+;3;False
+;1;False
+;4;False

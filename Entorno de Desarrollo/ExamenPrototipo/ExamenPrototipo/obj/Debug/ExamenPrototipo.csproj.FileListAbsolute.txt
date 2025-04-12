@@ -1,0 +1,20 @@
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\bin\Debug\ExamenPrototipo.exe.config
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\bin\Debug\ExamenPrototipo.exe
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\bin\Debug\ExamenPrototipo.pdb
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.csproj.AssemblyReference.cache
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.Form1.resources
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.Properties.Resources.resources
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.csproj.GenerateResource.cache
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.csproj.CoreCompileInputs.cache
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.exe
+C:\Users\ievar\Desktop\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.pdb
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\bin\Debug\ExamenPrototipo.exe.config
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\bin\Debug\ExamenPrototipo.exe
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\bin\Debug\ExamenPrototipo.pdb
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.csproj.AssemblyReference.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.Form1.resources
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.Properties.Resources.resources
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.csproj.GenerateResource.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.csproj.CoreCompileInputs.cache
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.exe
+C:\Users\ievar\Desktop\DAM\Entorno de Desarrollo\ExamenPrototipo\ExamenPrototipo\obj\Debug\ExamenPrototipo.pdb
