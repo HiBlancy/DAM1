@@ -15,11 +15,10 @@ public class Main {
             ResultSet rs = st.executeQuery("SELECT DEPTNO, DNAME  FROM DEPT");
 
             while (rs.next()){
-                int id = rs.getInt(1);
                 int numero = rs.getInt("DEPTNO");
                 String nombre = rs.getString("DNAME");
 
-                System.out.println(id + " " + nombre);
+                System.out.println(numero + " " + nombre);
             }
 
             con.close();
