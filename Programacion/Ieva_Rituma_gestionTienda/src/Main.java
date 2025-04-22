@@ -24,6 +24,8 @@ public class Main {
     private static Usuario usuarioActual;
 
     public static void main(String[] args) {
+        //se cargaan los usuarios de la base de datos para poder ver quien puede iniciar sesion y todos sus datos
+        cargarUsuarios();
         //iniciar sesion, se pide hasta que se deje
         while (!iniciarSesion()){
             System.out.println("Intentalo de nuevo");
@@ -62,7 +64,6 @@ public class Main {
                 //no tiene el break porque ejecutan todos la misma verificacion del permiso, ya que todos
                 //relizarian la misma accion, comprobar si el usuario tiene el rol de gerente
                 case 7: case 8: case 9: case 10: case 11:
-
                     if (usuarioActual.getRol().equals("gerente")){
                         switch (opcion){
                             case 7:
@@ -82,6 +83,7 @@ public class Main {
                                 break;
                         }
                     }
+                    break;
                 default:
                     System.out.println("Opcion no valida");
                     break;
@@ -99,7 +101,8 @@ public class Main {
         System.out.println("5. Modificar producto");
         System.out.println("6. Eliminar producto");
 
-        //esto sale solo si el usuario es gerente
+        //esto sale solo si el usuario es gerente, por lo que se comprueba si el usuarioActual que esta en la sesion
+        //tiene el rol que requiere para manejar estas opciones
         if (usuarioActual.getRol().equals("gerente")){
             System.out.println("7. Mostrar usuarios");
             System.out.println("8. Añadir usuario");
@@ -152,9 +155,10 @@ public class Main {
             return true;
         }
 
-        //comprobar si los datos introducidos coinicden con datos existentes
+        //comprobar si los datos introducidos coinicden con datos existentes, esto lo pilla desde la importacion
+        //inicial de los datos de los usuarios de la base de datos
         for (Usuario u: usuarios) {
-            if (u.getEmail().equals(email) && u.getContrasena().equals(password)) {
+            if (u.getEmail().equalsIgnoreCase(email) && u.getContrasena().equalsIgnoreCase(password)) {
                 //el usuario actual sera el que se ha introducido por consola y se ha comprobado que existe
                 usuarioActual = u;
                 System.out.println(u.getRol().toUpperCase());
@@ -165,7 +169,30 @@ public class Main {
         return false;
     }
 
-    //se pasa la arraylist por parametro para añadirlo aqui tambien
+    private static void cargarUsuarios(){
+        try{
+            //crear la conexion con la base de datos y pillar todos los datos necesarios para los usuarios
+            Connection con = crearConexion();
+            PreparedStatement ps = con.prepareStatement("SELECT nombre, email, contrasenia, rol FROM usuarios");
+            ResultSet rs = ps.executeQuery();
+            //recorrer todos los usuarios existentes y almacenarlos en la arraylist existente
+            while (rs.next()){
+                String nombre = rs.getString("nombre");
+                String email = rs.getString("email");
+                String contrasenia = rs.getString("contrasenia");
+                String rol = rs.getString("rol");
+                usuarios.add(new Usuario(nombre, email, contrasenia, rol));
+            }
+
+            //cerrar todas las conexiones para evitar perdidas de memoria
+            rs.close();
+            ps.close();
+            con.close();
+        }catch (Exception e){
+            e.printStackTrace();
+        }
+    }
+
     private static void addProducto(){
         //crear un try catch para contectarse a la base de datos, si no es posible conectarse salta el mensaje
         //en la consola
@@ -223,20 +250,19 @@ public class Main {
         }
     }
 
-    //devuelve la base de datos en forma de arraylist para ver los datos
-    private static ArrayList<Producto> mostrarAllProductos(){
-        ArrayList<Producto> listaProductos = new ArrayList<>();
+    private static void mostrarAllProductos(){
         try {
+            //se reliza la conexion y la consulta
             Connection conn = crearConexion();
             PreparedStatement ps = conn.prepareStatement("SELECT * FROM productos");
             ResultSet rs = ps.executeQuery();
 
+            //se recorre todos los productos y los muestra por consola
             while (rs.next()){
                 String nombre = rs.getString("nombre");
                 String descripcion = rs.getString("descripcion");
                 double precio = rs.getDouble("precio");
                 int cantidad = rs.getInt("cantidad");
-                listaProductos.add(new Producto(nombre, descripcion, precio, cantidad));
                 System.out.println(nombre + " " + descripcion + " " + precio + " " + cantidad);
             }
             //cerrar la conexion, preparedStatment y el resultset para evitar consumir memoria de mas
@@ -244,11 +270,9 @@ public class Main {
             rs.close();
             ps.close();
             conn.close();
-            return listaProductos;
 
         }catch (Exception e){
             e.printStackTrace();
-            return null;
         }
     }
 
@@ -326,6 +350,7 @@ public class Main {
     }
 
     private static void reponerProducto(){
+        //ESTE ES PRACITCAMENTE IGUAL QUE AL DE VENDER
         //pide el nombre y la cantidad de productos por consola, toLowerCase por si el usuario ingresa en mayuculas
         //ya que anteriormente se han introducido los datos en minuscula
         System.out.println("Dime el nombre del producto");
@@ -394,6 +419,7 @@ public class Main {
         String nombre = sc.nextLine().toLowerCase();
 
         try {
+            //se reliza la conexion y la consulta de Update para modificar los datos
             Connection conn = crearConexion();
             PreparedStatement ps = conn.prepareStatement("UPDATE productos SET descripcion = ?, precio = ?, " +
                     "cantidad = ? WHERE nombre = ? ");
@@ -426,6 +452,7 @@ public class Main {
                         p.setDescripcion(descripcion);
                         p.setPrecio(precio);
                         p.setCantidad(cantidad);
+                        //anade un elemeto de estos y sale
                         break;
                     }
                 }
@@ -463,7 +490,8 @@ public class Main {
                 for(int i = 0; i < productos.size(); i++){
                     if(productos.get(i).getNombre().equals(nombre)){
                         productos.remove(i);
-                        break;
+                        //borra todos los elementos con ese nombre
+                        //si se le anade un break pues solo eliminaria al primero que encuentre
                     }
                 }
             }else {
@@ -479,30 +507,28 @@ public class Main {
     }
 
     //devuelve la base de datos en forma de arraylist para ver los datos
-    private static ArrayList<Usuario> mostrarAllUsuarios(){
-        ArrayList<Usuario> listaUsuarios = new ArrayList<>();
+    private static void mostrarAllUsuarios(){
         try {
+            //se realiza la conexion y se crea la consulta para obtener los datos
             Connection conn = crearConexion();
             PreparedStatement ps = conn.prepareStatement("SELECT * FROM usuarios");
             ResultSet rs = ps.executeQuery();
 
+            //recorre todos los usuarios y los muestra por consola
             while (rs.next()){
                 String nombre = rs.getString("nombre");
                 String email = rs.getString("email");
                 String contrasenia = rs.getString("contrasenia");
                 String rol = rs.getString("rol");
-                listaUsuarios.add(new Usuario(nombre, email, contrasenia, rol));
                 System.out.println(nombre + " " + email + " " + contrasenia + " " + rol);
             }
             //cerrar todoo para evtiar problemas en la memoria
             rs.close();
             ps.close();
             conn.close();
-            return listaUsuarios;
 
         }catch (Exception e){
             e.printStackTrace();
-            return null;
         }
     }
 
@@ -596,8 +622,8 @@ public class Main {
                 for (int i = 0; i < usuarios.size(); i++){
                     if(usuarios.get(i).getEmail().equals(correo)){
                         usuarios.remove(i);
-                        //sale del bucle, supone que solo hay 1 correo asi
-                        break;
+                        //elimina a todos los usuarios con ese correo
+                        //si se quiere eliminar solo a 1 y al primero que se encontrase, se deberia anadir break
                     }
                 }
             }else {
@@ -617,6 +643,7 @@ public class Main {
         FileWriter fw = null;
         BufferedWriter bw = null;
 
+        //comprueba si la lista esta vacia, para no guardar nada vacio
         if (productos.isEmpty()){
             System.out.println("No hay productos para guardar");
             return;
@@ -637,7 +664,7 @@ public class Main {
             fw = new FileWriter(archivo);
             bw = new BufferedWriter(fw);
 
-            //escribir todos los productos de la array en el archivo separado por punto y coma
+            //escribir todos los productos de la array en el archivo separado por punto y coma, en una linea un producto
             for (Producto p : productos){
                 String linea = p.getNombre() + ";" +
                         p.getPrecio() + ";" +
@@ -685,7 +712,10 @@ public class Main {
             Connection conn = crearConexion();
 
             String linea;
+            //recorre el archivo hasta llegar al final
             while ((linea = br.readLine()) != null){
+                //las filas, los datos estan separados por un ; separar por ese elemento en una array de trozos
+                //y a cada trozo asignarle cierto nombre para poder usarlo a posterior
                 String[] trozos = linea.split(";");
                 String nombre = trozos[0].trim();
                 String descripcion = trozos[1].trim();
@@ -694,6 +724,7 @@ public class Main {
 
                 //verificar si el producto existe en la arraylist
                 try {
+                    //se crea la consulta necesaria para comprobar
                     PreparedStatement psCheck = conn.prepareStatement("SELECT * FROM productos WHERE nombre = ?");
                     psCheck.setString(1, nombre);
                     ResultSet rs = psCheck.executeQuery();
@@ -701,6 +732,7 @@ public class Main {
                     //si no existe un producto con ese nombre, insertarlo
                     if (!rs.next()){
                         try {
+                            //consulta necesaria para insertar los datos
                             PreparedStatement psInsert = conn.prepareStatement("INSERT INTO productos (nombre, descripcion, " +
                                     "precio, cantidad) VALUES (?, ?, ?, ?)");
                             psInsert.setString(1, nombre);
@@ -713,9 +745,11 @@ public class Main {
                             e.printStackTrace();
                         }
                     }
+                    //se anade a la arraylist si no esta, no realizo comprobacion ya que tengo tanto la arraylist
+                    //como la base de datos sincronizados
                     productos.add(new Producto(nombre, descripcion, precio, cantidad));
 
-                    //cerrar la conexion para evitar problemas
+                    //cerrar la conexion y el preparedstatment para evitar problemas
                     rs.close();
                     psCheck.close();
 
@@ -724,6 +758,7 @@ public class Main {
                 }
 
             }
+            //cerrarlo todoo para evitar perdidas de memoria
             conn.close();
             br.close();
             fr.close();
