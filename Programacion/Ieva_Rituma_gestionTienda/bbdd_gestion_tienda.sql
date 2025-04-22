@@ -16,3 +16,11 @@ CREATE TABLE productos(
     precio double(10,2),
     cantidad int(5)
 );
+
+select * from usuarios;
+select * from productos;
+
+delete from productos where nombre = "lapiz";
+delete from usuarios where nombre = "ieva";
+
+SET SQL_SAFE_UPDATES = 0;

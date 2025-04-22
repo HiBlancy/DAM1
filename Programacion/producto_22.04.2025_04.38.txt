@@ -1,0 +1,2 @@
+lapiz;rojo;1.2;5
+boli;azul;2.5;7
