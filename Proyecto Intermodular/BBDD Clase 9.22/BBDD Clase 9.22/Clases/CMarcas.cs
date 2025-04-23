@@ -14,6 +14,7 @@ namespace BBDD_Clase_9._22.Marcas
     {
         private readonly CConexion _conexion;
 
+        //gestion de conexion a la base de datos
         public CMarcas()
         {
             _conexion = new CConexion();
@@ -31,9 +32,11 @@ namespace BBDD_Clase_9._22.Marcas
                 {
                     if (conn != null && conn.State == ConnectionState.Open)
                     {
+                        //consulta sql para obtener la info necesaria
                         const string query = "SELECT idMarcas, Nombre_Marca, FechaFundacion, Pais FROM Marcas";
 
                         var adapter = new MySqlDataAdapter(query, conn);
+                        //llenar el datatable y lo asigna al datagirdview
                         var dt = new DataTable();
                         adapter.Fill(dt);
 
@@ -69,10 +72,12 @@ namespace BBDD_Clase_9._22.Marcas
             }
         }
 
+        //al hacer doble click a un elemento de la tabla de marcas, se rellenan los huecos correspondientes para su visualizacion
         public void SeleccionarMarca(DataGridView tablaClientes, TextBox Id, TextBox NombreMarca, TextBox FechaFundacion, TextBox Pais)
         {
             try
             {
+                //lo muestra en textbox individuales
                 Id.Text = tablaClientes.CurrentRow.Cells[0].Value.ToString();
                 NombreMarca.Text = tablaClientes.CurrentRow.Cells[1].Value.ToString();
                 FechaFundacion.Text = tablaClientes.CurrentRow.Cells[2].Value.ToString();
@@ -85,6 +90,7 @@ namespace BBDD_Clase_9._22.Marcas
             }
         }
 
+        //les pone un nombre mas comprensible, para que sea mas visual
         private void ConfigurarDataGridView(DataGridView dgv)
         {
             dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
@@ -94,8 +100,10 @@ namespace BBDD_Clase_9._22.Marcas
             dgv.Columns["FechaFundacion"].HeaderText = "Año Fundación";
             dgv.Columns["Pais"].HeaderText = "País";
         }
+        //para eliminar una marca
         public bool EliminarMarca(int idMarca)
         {
+            //confirmacion para que el usuario sepa que esta eliminando una marca y TODOS los productos asociados a esta marca
             var confirmacion = MessageBox.Show($"¿Está seguro que desea eliminar la marca con ID {idMarca} y todos sus productos asociados?",
                                            "Confirmar eliminación",
                                            MessageBoxButtons.YesNo,
@@ -110,6 +118,7 @@ namespace BBDD_Clase_9._22.Marcas
                 {
                     if (conn == null) return false;
 
+                    //ejecuta el comando, mirando el id. como en la base de datos ya tiene configurado el cascade delete, se ejecuta sin problemas
                     using (var cmd = new MySqlCommand("DELETE FROM Marcas WHERE idMarcas = @idMarca", conn))
                     {
                         cmd.Parameters.AddWithValue("@idMarca", idMarca);
@@ -145,6 +154,8 @@ namespace BBDD_Clase_9._22.Marcas
                 return false;
             }
         }
+
+        //modifica los datos de la marca
         public bool ModificarMarca(int idMarca, string nombre, string fechaFundacion, string pais)
         {
             try
@@ -153,10 +164,12 @@ namespace BBDD_Clase_9._22.Marcas
                 {
                     if (conn == null) return false;
 
+                    //comando de mysql para realizar el cambio
                     using (var cmd = new MySqlCommand("UPDATE Marcas SET Nombre_Marca = @nombre, " +
                                                    "FechaFundacion = @fecha, Pais = @pais " +
                                                    "WHERE idMarcas = @id", conn))
                     {
+                        //asignar los valores
                         cmd.Parameters.AddWithValue("@id", idMarca);
                         cmd.Parameters.AddWithValue("@nombre", nombre);
                         cmd.Parameters.AddWithValue("@fecha", fechaFundacion);

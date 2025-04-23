@@ -13,48 +13,18 @@ namespace BBDD_Clase_9._22
 {
     public partial class AddProducto: Form
     {
-        private readonly Productos.CConexion _conexion = new Productos.CConexion();
-
         public AddProducto()
         {
             InitializeComponent();
+            //nombre de la ventana
             this.Text = "Añadir Nuevo Producto";
             this.StartPosition = FormStartPosition.CenterParent;
-            CargarMarcas(); // Cargar las marcas al iniciar el formulario
-        }
-
-        private void CargarMarcas()
-        {
-            try
-            {
-                using (var conn = _conexion.establecerConexion())
-                {
-                    if (conn != null && conn.State == ConnectionState.Open)
-                    {
-                        string query = "SELECT idMarcas, Nombre_Marca FROM Marcas ORDER BY Nombre_Marca";
-                        var adapter = new MySqlDataAdapter(query, conn);
-                        var dt = new DataTable();
-                        adapter.Fill(dt);
-
-                        cbMarca.DataSource = dt;
-                        cbMarca.DisplayMember = "Nombre_Marca";
-                        cbMarca.ValueMember = "idMarcas";
-                        cbMarca.SelectedIndex = -1; // Sin selección inicial
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error al cargar marcas: {ex.Message}",
-                              "Error",
-                              MessageBoxButtons.OK,
-                              MessageBoxIcon.Error);
-            }
         }
 
         private void btnGuardar_Click(object sender, EventArgs e)
         {
             // Validar campos obligatorios
+            //las marcas aparecen ya las existentes en un dropdown
             if (cbMarca.SelectedIndex == -1)
             {
                 MessageBox.Show("Debe seleccionar una marca",

@@ -12,27 +12,50 @@ namespace BBDD_Clase_9._22
 {
     public partial class Form1 : Form
     {
+        //variable para controlar que tabla se esta mostrando
         private string tablaActual = ""; // Puede ser "Marcas" o "Productos"
         public Form1()
         {
             InitializeComponent();
-            // Establece el título del formulario
+            // Establece el titulo del formulario
             this.Text = "Productos Skincare";
-            this.dgvTodosProductos.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvTodosProductos_CellDoubleClick);
+            //asigna que al hacer doble click en el data grid haga una accion
+            //(pintar datos sobre los campos correspondientes)
+            this.dgvTodosProductos.CellDoubleClick += dgvTodosProductos_CellDoubleClick;
         }
 
-        private void button1_Click(object sender, EventArgs e)
-        {
-            Productos.CConexion objetoConexion = new Productos.CConexion();
-            objetoConexion.establecerConexion();
-        }
         private void dgvTodosProductos_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (e.RowIndex < 0) return; // Evitar clics en los encabezados
-
-            if (tablaActual == "Marcas")
+            try
             {
-                Marcas.CMarcas objetoMarca = new Marcas.CMarcas();
+                if (e.RowIndex < 0) return; // Ignorar clics en los encabezados
+
+                //click a la tabla y que pinte los datos
+                switch (tablaActual)
+                {
+                    case "Marcas":
+                        CargarDatosMarcaSeleccionada();
+                        break;
+                    case "Productos":
+                        CargarDatosProductoSeleccionado();
+                        break;
+                    default:
+                        MessageBox.Show("No se ha cargado ninguna tabla.", "Advertencia",
+                                      MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        break;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error al seleccionar registro {ex.Message}");
+            }
+        }
+
+        //carga los datos de una marca seleccionada en los controles
+        private void CargarDatosMarcaSeleccionada()
+        {
+            using (var objetoMarca = new Marcas.CMarcas())
+            {
                 objetoMarca.SeleccionarMarca(
                     dgvTodosProductos,
                     txtID,
@@ -41,9 +64,12 @@ namespace BBDD_Clase_9._22
                     txtPaisFundacion
                 );
             }
-            else if (tablaActual == "Productos")
+        }
+        //carga los datos de un producto seleccionada en los controles
+        private void CargarDatosProductoSeleccionado()
+        {
+            using (var objetoProducto = new Productos.CProductos())
             {
-                Productos.CProductos objetoProducto = new Productos.CProductos();
                 objetoProducto.SeleccionarProducto(
                     dgvTodosProductos,
                     txtID,
@@ -53,17 +79,12 @@ namespace BBDD_Clase_9._22
                     txtTipoPiel,
                     txtRutina,
                     txtComponentePrincipal,
-                    txtMarca,
-                    txtFechaFundacion,
-                    txtPaisFundacion
+                    txtMarca
                 );
-            }
-            else
-            {
-                MessageBox.Show("No se ha cargado ninguna tabla.");
             }
         }
 
+        //limpiar los campos a la hora de cambiar tablas o productos
         private void LimpiarControles()
         {
             txtID.Text = string.Empty;
@@ -76,16 +97,10 @@ namespace BBDD_Clase_9._22
             txtTipoPiel.Text = string.Empty;
             txtRutina.Text = string.Empty;
             txtComponentePrincipal.Text = string.Empty;
-
-        }
-        //el hecho de guardar ira separada para cada funcion de añadir
-        private void btnGuardar_Click(object sender, EventArgs e)
-        {
-            Productos.CProductos objetoUsuarios = new Productos.CProductos();
-            objetoUsuarios.MostrarProductos(dgvTodosProductos);
-            LimpiarControles();
         }
 
+        //elimina los datos de cierto producto o marca, llama a las funciones corresponientes
+        //en las clases propias
         private void btnEliminar_Click(object sender, EventArgs e)
         {
             if (dgvTodosProductos.CurrentRow == null)
@@ -120,37 +135,10 @@ namespace BBDD_Clase_9._22
             }
             else if (tablaActual == "Productos")
             {
-                EliminarProducto();
-            }
-        }
-
-        private void EliminarProducto()
-        {
-            if (!int.TryParse(txtID.Text, out int idProducto))
-            {
-                MessageBox.Show("ID de producto no válido",
-                              "Error",
-                              MessageBoxButtons.OK,
-                              MessageBoxIcon.Error);
-                return;
-            }
-
-            var confirmacion = MessageBox.Show($"¿Está seguro que desea eliminar el producto con ID {idProducto}?",
-                                             "Confirmar eliminación",
-                                             MessageBoxButtons.YesNo,
-                                             MessageBoxIcon.Question);
-
-            if (confirmacion == DialogResult.Yes)
-            {
                 using (var productoManager = new Productos.CProductos())
                 {
-                    if (productoManager.EliminarProducto(idProducto))
+                    if (productoManager.EliminarProducto(id))
                     {
-                        MessageBox.Show("Producto eliminado correctamente",
-                                      "Éxito",
-                                      MessageBoxButtons.OK,
-                                      MessageBoxIcon.Information);
-
                         // Actualizar la vista
                         btnVerProductos_Click(null, null);
                         LimpiarControles();
@@ -159,8 +147,10 @@ namespace BBDD_Clase_9._22
             }
         }
 
+        //modificar algun dato de la tabla que se tenga seleccionada
         private void btnModificar_Click_1(object sender, EventArgs e)
         {
+            //si no se tiene ningun elemento seleccionado, saca este mensaje en pantalla
             if (string.IsNullOrEmpty(txtID.Text))
             {
                 MessageBox.Show("Por favor, seleccione un elemento de la lista para modificar.");
@@ -175,6 +165,7 @@ namespace BBDD_Clase_9._22
 
             bool resultado = false;
 
+            //dependiendo de que tabla es, llama a su correpondiente metodo en su propia clase
             if (tablaActual == "Marcas")
             {
                 using (var marcaManager = new Marcas.CMarcas())
@@ -189,15 +180,10 @@ namespace BBDD_Clase_9._22
             }
             else if (tablaActual == "Productos")
             {
-                if (!int.TryParse(txtMarca.Text, out int idMarca))
-                {
-                    MessageBox.Show("ID de marca no válido");
-                    return;
-                }
-
                 using (var productoManager = new Productos.CProductos())
                 {
                     resultado = productoManager.ModificarProducto(
+                        id,
                         txtNombre.Text,
                         txtTipo.Text,
                         txtLugar.Text,
@@ -214,17 +200,10 @@ namespace BBDD_Clase_9._22
                               "Éxito",
                               MessageBoxButtons.OK,
                               MessageBoxIcon.Information);
-
-                // Actualizar la vista según lo que estaba mostrando
-                if (tablaActual == "Marcas")
-                    btnVerMarcas_Click(null, null);
-                else
-                    btnVerProductos_Click(null, null);
-
-                LimpiarControles();
             }
         }
 
+        //metodos para ver productos o marcas en el datagrid
         private void btnVerProductos_Click(object sender, EventArgs e)
         {
             tablaActual = "Productos";
@@ -253,8 +232,7 @@ namespace BBDD_Clase_9._22
                 // Si se guardó correctamente, actualizar la lista de marcas
                 if (result == DialogResult.OK)
                 {
-                    // Aquí puedes actualizar tu DataGridView si es necesario
-                    btnVerMarcas_Click(sender, e); // O llamar directamente a tu método de carga
+                    btnVerMarcas_Click(sender, e); //llamar directamente a tu método
                 }
             }
         }
@@ -269,10 +247,16 @@ namespace BBDD_Clase_9._22
                 // Si se guardó correctamente, actualizar la lista de marcas
                 if (result == DialogResult.OK)
                 {
-                    // Aquí puedes actualizar tu DataGridView si es necesario
-                    btnVerMarcas_Click(sender, e); // O llamar directamente a tu método de carga
+                    btnVerMarcas_Click(sender, e); //llamar directamente a tu método de carga
                 }
             }
+        }
+
+        private void btnVISTA1_Click(object sender, EventArgs e)
+        {
+            Manager.DatabaseManager objetoManager = new Manager.DatabaseManager();
+            objetoManager.ObtenerProductosCompletos();
+            LimpiarControles();
         }
     }
 }

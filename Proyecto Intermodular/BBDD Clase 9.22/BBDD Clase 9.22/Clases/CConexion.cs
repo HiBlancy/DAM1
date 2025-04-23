@@ -11,98 +11,48 @@ namespace BBDD_Clase_9._22.Productos
 {
     internal class CConexion : IDisposable
     {
-        private readonly string _cadenaConexion;
-        private MySqlConnection _conexion;
+        //readonly que almacena la conexion
+        private readonly MySqlConnection _conexion;
 
-        public CConexion() 
+        //Configura y crea la conexion
+        public CConexion()
         {
+            //constructor de cadenas de conexion para MySQL
             var builder = new MySqlConnectionStringBuilder
             {
                 Server = "localhost",
                 Port = 3306,
                 Database = "skincare",
                 UserID = "root",
-                Password = "BlancyIsHere9877",
-                //???
-                Pooling = true,
-                MinimumPoolSize = 1,
-                MaximumPoolSize = 10,
-                ConnectionTimeout = 30
+                Password = "BlancyIsHere9877"
             };
-            _cadenaConexion = builder.ConnectionString;        
+
+            //conexion MySQL con la cadena generada
+            _conexion = new MySqlConnection(builder.ConnectionString);
         }
 
+        //abrir y obtener la conexion
         public MySqlConnection establecerConexion()
         {
-            try
+            //Si la conexion no esta abierta, la abre
+            if (_conexion.State != ConnectionState.Open)
             {
-                if (_conexion == null)
-                {
-                    _conexion = new MySqlConnection(_cadenaConexion);
-                }
+                _conexion.Open();  // Abre la conexion
+            }
 
-                if (_conexion.State != ConnectionState.Open)
-                {
-                    _conexion.Open();
-                }
-
-                return _conexion;
-            }
-            catch (MySqlException ex)
-            {
-                MessageBox.Show($"Error MySQL ({ex.Number}): {ex.Message}",
-                                "Error de conexión",
-                                MessageBoxButtons.OK,
-                                MessageBoxIcon.Error);
-                return null;
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error general: {ex.Message}",
-                              "Error de conexión",
-                              MessageBoxButtons.OK,
-                              MessageBoxIcon.Error);
-                return null;
-            }
+            // Devuelve la conexion abierta
+            return _conexion;
         }
 
-        public void cerrarConexion()
-        {
-            try
-            {
-                if (_conexion != null && _conexion.State == ConnectionState.Open)
-                {
-                    _conexion.Close();
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error al cerrar conexión: {ex.Message}",
-                              "Advertencia",
-                              MessageBoxButtons.OK,
-                              MessageBoxIcon.Warning);
-            }
-        }
-
+        // Implementacion de IDisposable para liberar recursos
         public void Dispose()
         {
-            Dispose(true);
-            GC.SuppressFinalize(this);
-        }
+            // Si la conexion existe y esta abierta, la cierra
+            if (_conexion?.State == ConnectionState.Open)
+                _conexion.Close();
 
-        protected virtual void Dispose(bool disposing)
-        {
-            if (disposing)
-            {
-                cerrarConexion();
-                _conexion?.Dispose();
-                _conexion = null;
-            }
-        }
-
-        ~CConexion()
-        {
-            Dispose(false);
+            // Libera los recursos de la conexin
+            _conexion?.Dispose();
         }
     }
 }

@@ -3,82 +3,73 @@
   "WorkspaceRootPath": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\proyecto intermodular\\bbdd clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\proyecto intermodular\\bbdd clase 9.22\\bbdd clase 9.22\\clases\\cproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\clases\\cproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\bbdd clase 9.22\\clases\\cproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\clases\\cproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\clases\\cconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\bbdd clase 9.22\\addmarca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\addmarca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\bbdd clase 9.22\\clases\\cmarcas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\clases\\cmarcas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\bbdd clase 9.22\\addproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\addproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\proyecto intermodular\\bbdd clase 9.22\\bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\bbdd clase 9.22\\addproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\addproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|c:\\users\\ievar\\desktop\\dam\\proyecto intermodular\\bbdd clase 9.22\\bbdd clase 9.22\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8EC341-3608-4CF0-BD25-5A4B4544539C}|BBDD Clase 9.22\\BBDD Clase 9.22.csproj|solutionrelative:bbdd clase 9.22\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
     {
-      "Orientation": 0,
+      "Orientation": 1,
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 249,
-          "SelectedChildIndex": 5,
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Form1.Designer.cs",
+              "RelativeToolTip": "BBDD Clase 9.22\\Form1.Designer.cs",
+              "ViewState": "AgIAAB8BAAAAAAAAAAArwCQBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T01:46:28.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CProductos.cs",
+              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CProductos.cs",
+              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Clases\\CProductos.cs",
+              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CProductos.cs*",
+              "RelativeToolTip": "BBDD Clase 9.22\\Clases\\CProductos.cs*",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwGgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T01:37:40.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "CMarcas.cs",
               "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CMarcas.cs",
               "RelativeDocumentMoniker": "BBDD Clase 9.22\\Clases\\CMarcas.cs",
               "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CMarcas.cs",
               "RelativeToolTip": "BBDD Clase 9.22\\Clases\\CMarcas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-09T15:27:57.101Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CProductos.cs",
-              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CProductos.cs",
-              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Clases\\CProductos.cs",
-              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CProductos.cs",
-              "RelativeToolTip": "BBDD Clase 9.22\\Clases\\CProductos.cs",
-              "ViewState": "AgIAAIgAAAAAAAAAAAAwwLMAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-08T20:13:39.273Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CConexion.cs",
-              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CConexion.cs",
-              "RelativeDocumentMoniker": "BBDD Clase 9.22\\Clases\\CConexion.cs",
-              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Clases\\CConexion.cs",
-              "RelativeToolTip": "BBDD Clase 9.22\\Clases\\CConexion.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAQwCUAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-08T20:13:39.962Z"
+              "WhenOpened": "2025-04-09T15:27:57.101Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -88,26 +79,14 @@
               "RelativeDocumentMoniker": "BBDD Clase 9.22\\Form1.cs",
               "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Form1.cs",
               "RelativeToolTip": "BBDD Clase 9.22\\Form1.cs",
-              "ViewState": "AgIAAKoAAAAAAAAAAAAkwMsAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowE8AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-04-08T20:13:37.378Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AddProducto.cs",
-              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\AddProducto.cs",
-              "RelativeDocumentMoniker": "BBDD Clase 9.22\\AddProducto.cs",
-              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\AddProducto.cs",
-              "RelativeToolTip": "BBDD Clase 9.22\\AddProducto.cs",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAwwEUAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-08T20:13:31.784Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Form1.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\Form1.cs",
               "RelativeDocumentMoniker": "BBDD Clase 9.22\\Form1.cs",
@@ -116,28 +95,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-04-08T20:13:37.125Z",
               "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AddMarca.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\AddMarca.cs",
-              "RelativeDocumentMoniker": "BBDD Clase 9.22\\AddMarca.cs",
-              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\AddMarca.cs [Dise\u00F1o]",
-              "RelativeToolTip": "BBDD Clase 9.22\\AddMarca.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-08T20:13:34.148Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AddProducto.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\AddProducto.cs",
-              "RelativeDocumentMoniker": "BBDD Clase 9.22\\AddProducto.cs",
-              "ToolTip": "C:\\Users\\ievar\\Desktop\\DAM\\Proyecto Intermodular\\BBDD Clase 9.22\\BBDD Clase 9.22\\AddProducto.cs [Dise\u00F1o]",
-              "RelativeToolTip": "BBDD Clase 9.22\\AddProducto.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-08T20:13:28.626Z"
             }
           ]
         }

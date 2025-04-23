@@ -13,6 +13,7 @@ namespace BBDD_Clase_9._22.Productos
     {
         private readonly CConexion _conexion;
 
+        //gestion de conexion a la base de datos
         public CProductos()
         {
             _conexion = new CConexion();
@@ -30,13 +31,14 @@ namespace BBDD_Clase_9._22.Productos
                 {
                     if (conn != null && conn.State == ConnectionState.Open)
                     {
-                        const string query = @"SELECT p.idProductos, p.Nombre, p.Tipo, p.Lugar, p.Tipo_piel, 
-                                     p.Rutina, p.ComponentePrincipal, p.Marcas_idMarcas,
-                                     m.Nombre_Marca, m.FechaFundacion, m.Pais
+                        //comando para mostrar los datos deseados en el datagrid
+                        const string query = @"SELECT P.idProductos, p.Nombre, p.Tipo, p.Lugar, p.Tipo_piel, 
+                                     p.Rutina, p.ComponentePrincipal, m.Nombre_Marca
                                      FROM Productos p
                                      LEFT JOIN Marcas m ON p.Marcas_idMarcas = m.idMarcas";
 
                         var adapter = new MySqlDataAdapter(query, conn);
+                        //los obtiene y los pinta en la tabla
                         var dt = new DataTable();
                         adapter.Fill(dt);
 
@@ -76,7 +78,7 @@ namespace BBDD_Clase_9._22.Productos
         {
             dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
-            // Opcional: Configurar nombres de columnas más amigables
+            //Configurar nombres de columnas más amigables
             dgv.Columns["idProductos"].HeaderText = "ID";
             dgv.Columns["Nombre"].HeaderText = "Nombre Producto";
             dgv.Columns["Tipo"].HeaderText = "Tipo";
@@ -84,17 +86,14 @@ namespace BBDD_Clase_9._22.Productos
             dgv.Columns["Tipo_piel"].HeaderText = "Tipo de Piel";
             dgv.Columns["Rutina"].HeaderText = "Rutina";
             dgv.Columns["ComponentePrincipal"].HeaderText = "Componente Principal";
-            dgv.Columns["Marcas_idMarcas"].HeaderText = "ID Marca";
             dgv.Columns["Nombre_Marca"].HeaderText = "Marca";
-            dgv.Columns["FechaFundacion"].HeaderText = "Año Fundación";
-            dgv.Columns["Pais"].HeaderText = "País";
         }
 
-
+        //ver los datos del producto
         public void SeleccionarProducto(DataGridView tablaProductos,
              TextBox Id, TextBox Nombre, TextBox Tipo, TextBox Lugar,
              TextBox TipoPiel, TextBox Rutina, TextBox ComponentePrincipal,
-             TextBox txtMarca, TextBox txtFechaFundacion, TextBox txtPaisFundacion)
+             TextBox txtMarca)
         {
             try
             {
@@ -111,8 +110,6 @@ namespace BBDD_Clase_9._22.Productos
 
                 // Datos de la marca (pueden ser nulos)
                 txtMarca.Text = GetCellValue(tablaProductos, "Nombre_Marca");
-                txtFechaFundacion.Text = GetCellValue(tablaProductos, "FechaFundacion");
-                txtPaisFundacion.Text = GetCellValue(tablaProductos, "Pais");
             }
             catch (Exception ex)
             {
@@ -129,41 +126,58 @@ namespace BBDD_Clase_9._22.Productos
         }
         public bool EliminarProducto(int idProducto)
         {
-            using (var conn = _conexion.establecerConexion())
+            //asegura que el usuario quiera eliminar el producto
+            var confirmacion = MessageBox.Show($"¿Está seguro que desea eliminar el producto con ID {idProducto}?",
+                                           "Confirmar eliminación",
+                                           MessageBoxButtons.YesNo,
+                                           MessageBoxIcon.Warning);
+
+            if (confirmacion != DialogResult.Yes)
+                return false;
+
+            try
             {
-                if (conn == null) return false;
-
-                try
+                using (var conn = _conexion.establecerConexion())
                 {
-                    string query = "DELETE FROM Productos WHERE idProductos = @id";
+                    if (conn == null) return false;
 
-                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                    using (var cmd = new MySqlCommand("DELETE FROM Productos WHERE idProductos = @idProductos", conn))
                     {
-                        cmd.Parameters.AddWithValue("@id", idProducto);
+                        cmd.Parameters.AddWithValue("@idProductos", idProducto);
+
                         int rowsAffected = cmd.ExecuteNonQuery();
-                        return rowsAffected > 0;
+
+                        if (rowsAffected > 0)
+                        {
+                            MessageBox.Show("Producto eliminado correctamente",
+                                          "Éxito",
+                                          MessageBoxButtons.OK,
+                                          MessageBoxIcon.Information);
+                            return true;
+                        }
+                        return false;
                     }
                 }
-                catch (MySqlException ex)
-                {
-                    MessageBox.Show($"Error al eliminar producto (MySQL {ex.Number}): {ex.Message}",
-                                  "Error de base de datos",
-                                  MessageBoxButtons.OK,
-                                  MessageBoxIcon.Error);
-                    return false;
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show($"Error al eliminar producto: {ex.Message}",
-                                  "Error",
-                                  MessageBoxButtons.OK,
-                                  MessageBoxIcon.Error);
-                    return false;
-                }
+            }
+            catch (MySqlException ex)
+            {
+                MessageBox.Show($"Error de MySQL ({ex.Number}): {ex.Message}",
+                              "Error de base de datos",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
+                return false;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error al eliminar producto: {ex.Message}",
+                              "Error",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
+                return false;
             }
         }
-        public bool ModificarProducto(string nombre, string tipo, string lugar,
-                            string tipoPiel, string rutina, string componentePrincipal)
+        public bool ModificarProducto(int idProducto, string nombre, string tipo, string lugar,
+                     string tipoPiel, string rutina, string componentePrincipal)
         {
             try
             {
@@ -171,11 +185,19 @@ namespace BBDD_Clase_9._22.Productos
                 {
                     if (conn == null) return false;
 
-                    using (var cmd = new MySqlCommand("UPDATE Productos SET " +
-                                                   "Nombre = @nombre, Tipo = @tipo, " +
-                                                   "Lugar = @lugar, Tipo_piel = @tipoPiel, " +
-                                                   "Rutina = @rutina, ComponentePrincipal = @componente", conn))
+                    string query = @"UPDATE Productos SET 
+                          Nombre = @nombre, 
+                          Tipo = @tipo, 
+                          Lugar = @lugar, 
+                          Tipo_piel = @tipoPiel, 
+                          Rutina = @rutina, 
+                          ComponentePrincipal = @componente
+                          WHERE idProductos = @id";
+
+                    using (var cmd = new MySqlCommand(query, conn))
                     {
+                        // Parámetros del producto
+                        cmd.Parameters.AddWithValue("@id", idProducto);
                         cmd.Parameters.AddWithValue("@nombre", nombre);
                         cmd.Parameters.AddWithValue("@tipo", tipo);
                         cmd.Parameters.AddWithValue("@lugar", lugar);
@@ -184,10 +206,17 @@ namespace BBDD_Clase_9._22.Productos
                         cmd.Parameters.AddWithValue("@componente", componentePrincipal);
 
                         int rowsAffected = cmd.ExecuteNonQuery();
-
                         return rowsAffected > 0;
                     }
                 }
+            }
+            catch (MySqlException ex)
+            {
+                MessageBox.Show($"Error MySQL ({ex.Number}): {ex.Message}",
+                              "Error de base de datos",
+                              MessageBoxButtons.OK,
+                              MessageBoxIcon.Error);
+                return false;
             }
             catch (Exception ex)
             {

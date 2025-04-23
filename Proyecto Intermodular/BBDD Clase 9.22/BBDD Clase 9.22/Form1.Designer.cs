@@ -51,14 +51,12 @@
             this.txtID = new System.Windows.Forms.TextBox();
             this.lblId = new System.Windows.Forms.Label();
             this.lblNombre = new System.Windows.Forms.Label();
-            this.txtTelefono = new System.Windows.Forms.TextBox();
-            this.btnGuardar = new System.Windows.Forms.Button();
             this.dgvTodosProductos = new System.Windows.Forms.DataGridView();
-            this.button1 = new System.Windows.Forms.Button();
             this.btnAnadirMarca = new System.Windows.Forms.Button();
             this.btnAnadirProducto = new System.Windows.Forms.Button();
             this.btnVerMarcas = new System.Windows.Forms.Button();
             this.btnVerProductos = new System.Windows.Forms.Button();
+            this.btnVISTA1 = new System.Windows.Forms.Button();
             this.gbDatosProducto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTodosProductos)).BeginInit();
             this.SuspendLayout();
@@ -88,9 +86,9 @@
             this.gbDatosProducto.Controls.Add(this.lblId);
             this.gbDatosProducto.Controls.Add(this.lblNombre);
             this.gbDatosProducto.Location = new System.Drawing.Point(15, 21);
-            this.gbDatosProducto.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbDatosProducto.Margin = new System.Windows.Forms.Padding(2);
             this.gbDatosProducto.Name = "gbDatosProducto";
-            this.gbDatosProducto.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbDatosProducto.Padding = new System.Windows.Forms.Padding(2);
             this.gbDatosProducto.Size = new System.Drawing.Size(242, 459);
             this.gbDatosProducto.TabIndex = 0;
             this.gbDatosProducto.TabStop = false;
@@ -113,7 +111,7 @@
             // txtComponentePrincipal
             // 
             this.txtComponentePrincipal.Location = new System.Drawing.Point(108, 319);
-            this.txtComponentePrincipal.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtComponentePrincipal.Margin = new System.Windows.Forms.Padding(2);
             this.txtComponentePrincipal.Name = "txtComponentePrincipal";
             this.txtComponentePrincipal.Size = new System.Drawing.Size(101, 20);
             this.txtComponentePrincipal.TabIndex = 28;
@@ -131,7 +129,7 @@
             // txtRutina
             // 
             this.txtRutina.Location = new System.Drawing.Point(108, 279);
-            this.txtRutina.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtRutina.Margin = new System.Windows.Forms.Padding(2);
             this.txtRutina.Name = "txtRutina";
             this.txtRutina.Size = new System.Drawing.Size(101, 20);
             this.txtRutina.TabIndex = 26;
@@ -169,7 +167,7 @@
             // txtTipoPiel
             // 
             this.txtTipoPiel.Location = new System.Drawing.Point(108, 247);
-            this.txtTipoPiel.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtTipoPiel.Margin = new System.Windows.Forms.Padding(2);
             this.txtTipoPiel.Name = "txtTipoPiel";
             this.txtTipoPiel.Size = new System.Drawing.Size(101, 20);
             this.txtTipoPiel.TabIndex = 20;
@@ -187,7 +185,7 @@
             // txtMarca
             // 
             this.txtMarca.Location = new System.Drawing.Point(108, 49);
-            this.txtMarca.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtMarca.Margin = new System.Windows.Forms.Padding(2);
             this.txtMarca.Name = "txtMarca";
             this.txtMarca.Size = new System.Drawing.Size(101, 20);
             this.txtMarca.TabIndex = 18;
@@ -205,7 +203,7 @@
             // txtLugar
             // 
             this.txtLugar.Location = new System.Drawing.Point(108, 217);
-            this.txtLugar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtLugar.Margin = new System.Windows.Forms.Padding(2);
             this.txtLugar.Name = "txtLugar";
             this.txtLugar.Size = new System.Drawing.Size(101, 20);
             this.txtLugar.TabIndex = 16;
@@ -223,7 +221,7 @@
             // txtTipo
             // 
             this.txtTipo.Location = new System.Drawing.Point(108, 186);
-            this.txtTipo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtTipo.Margin = new System.Windows.Forms.Padding(2);
             this.txtTipo.Name = "txtTipo";
             this.txtTipo.Size = new System.Drawing.Size(101, 20);
             this.txtTipo.TabIndex = 14;
@@ -240,30 +238,32 @@
             // 
             // btnModificar
             // 
-            this.btnModificar.Location = new System.Drawing.Point(104, 429);
-            this.btnModificar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnModificar.BackColor = System.Drawing.Color.LightYellow;
+            this.btnModificar.Location = new System.Drawing.Point(127, 414);
+            this.btnModificar.Margin = new System.Windows.Forms.Padding(2);
             this.btnModificar.Name = "btnModificar";
-            this.btnModificar.Size = new System.Drawing.Size(71, 21);
+            this.btnModificar.Size = new System.Drawing.Size(81, 36);
             this.btnModificar.TabIndex = 8;
             this.btnModificar.Text = "Modificar";
-            this.btnModificar.UseVisualStyleBackColor = true;
+            this.btnModificar.UseVisualStyleBackColor = false;
             this.btnModificar.Click += new System.EventHandler(this.btnModificar_Click_1);
             // 
             // btnEliminar
             // 
-            this.btnEliminar.Location = new System.Drawing.Point(16, 429);
-            this.btnEliminar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnEliminar.BackColor = System.Drawing.Color.RosyBrown;
+            this.btnEliminar.Location = new System.Drawing.Point(16, 414);
+            this.btnEliminar.Margin = new System.Windows.Forms.Padding(2);
             this.btnEliminar.Name = "btnEliminar";
-            this.btnEliminar.Size = new System.Drawing.Size(69, 21);
+            this.btnEliminar.Size = new System.Drawing.Size(82, 36);
             this.btnEliminar.TabIndex = 7;
             this.btnEliminar.Text = "Eliminar";
-            this.btnEliminar.UseVisualStyleBackColor = true;
+            this.btnEliminar.UseVisualStyleBackColor = false;
             this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
             // 
             // txtNombre
             // 
             this.txtNombre.Location = new System.Drawing.Point(108, 149);
-            this.txtNombre.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtNombre.Margin = new System.Windows.Forms.Padding(2);
             this.txtNombre.Name = "txtNombre";
             this.txtNombre.Size = new System.Drawing.Size(101, 20);
             this.txtNombre.TabIndex = 4;
@@ -271,7 +271,7 @@
             // txtID
             // 
             this.txtID.Location = new System.Drawing.Point(108, 21);
-            this.txtID.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtID.Margin = new System.Windows.Forms.Padding(2);
             this.txtID.Name = "txtID";
             this.txtID.Size = new System.Drawing.Size(101, 20);
             this.txtID.TabIndex = 3;
@@ -296,26 +296,9 @@
             this.lblNombre.TabIndex = 0;
             this.lblNombre.Text = "Nombre";
             // 
-            // txtTelefono
-            // 
-            this.txtTelefono.Location = new System.Drawing.Point(728, 503);
-            this.txtTelefono.Name = "txtTelefono";
-            this.txtTelefono.Size = new System.Drawing.Size(100, 20);
-            this.txtTelefono.TabIndex = 17;
-            // 
-            // btnGuardar
-            // 
-            this.btnGuardar.Location = new System.Drawing.Point(31, 502);
-            this.btnGuardar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.btnGuardar.Name = "btnGuardar";
-            this.btnGuardar.Size = new System.Drawing.Size(152, 20);
-            this.btnGuardar.TabIndex = 6;
-            this.btnGuardar.Text = "Guardar";
-            this.btnGuardar.UseVisualStyleBackColor = true;
-            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
-            // 
             // dgvTodosProductos
             // 
+            this.dgvTodosProductos.BackgroundColor = System.Drawing.SystemColors.GradientInactiveCaption;
             this.dgvTodosProductos.ColumnHeadersHeight = 34;
             this.dgvTodosProductos.Location = new System.Drawing.Point(275, 24);
             this.dgvTodosProductos.Name = "dgvTodosProductos";
@@ -323,21 +306,10 @@
             this.dgvTodosProductos.Size = new System.Drawing.Size(790, 456);
             this.dgvTodosProductos.TabIndex = 3;
             // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(15, 597);
-            this.button1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(101, 28);
-            this.button1.TabIndex = 2;
-            this.button1.Text = "CONEXIÓN";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
-            // 
             // btnAnadirMarca
             // 
-            this.btnAnadirMarca.Location = new System.Drawing.Point(255, 587);
-            this.btnAnadirMarca.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAnadirMarca.Location = new System.Drawing.Point(31, 506);
+            this.btnAnadirMarca.Margin = new System.Windows.Forms.Padding(2);
             this.btnAnadirMarca.Name = "btnAnadirMarca";
             this.btnAnadirMarca.Size = new System.Drawing.Size(101, 28);
             this.btnAnadirMarca.TabIndex = 20;
@@ -347,8 +319,8 @@
             // 
             // btnAnadirProducto
             // 
-            this.btnAnadirProducto.Location = new System.Drawing.Point(381, 587);
-            this.btnAnadirProducto.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAnadirProducto.Location = new System.Drawing.Point(33, 553);
+            this.btnAnadirProducto.Margin = new System.Windows.Forms.Padding(2);
             this.btnAnadirProducto.Name = "btnAnadirProducto";
             this.btnAnadirProducto.Size = new System.Drawing.Size(101, 28);
             this.btnAnadirProducto.TabIndex = 21;
@@ -359,9 +331,9 @@
             // btnVerMarcas
             // 
             this.btnVerMarcas.Location = new System.Drawing.Point(275, 492);
-            this.btnVerMarcas.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnVerMarcas.Margin = new System.Windows.Forms.Padding(2);
             this.btnVerMarcas.Name = "btnVerMarcas";
-            this.btnVerMarcas.Size = new System.Drawing.Size(101, 28);
+            this.btnVerMarcas.Size = new System.Drawing.Size(138, 42);
             this.btnVerMarcas.TabIndex = 22;
             this.btnVerMarcas.Text = "Ver Marcas";
             this.btnVerMarcas.UseVisualStyleBackColor = true;
@@ -369,37 +341,46 @@
             // 
             // btnVerProductos
             // 
-            this.btnVerProductos.Location = new System.Drawing.Point(393, 492);
-            this.btnVerProductos.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnVerProductos.Location = new System.Drawing.Point(417, 492);
+            this.btnVerProductos.Margin = new System.Windows.Forms.Padding(2);
             this.btnVerProductos.Name = "btnVerProductos";
-            this.btnVerProductos.Size = new System.Drawing.Size(101, 28);
+            this.btnVerProductos.Size = new System.Drawing.Size(126, 42);
             this.btnVerProductos.TabIndex = 23;
             this.btnVerProductos.Text = "Ver Productos";
             this.btnVerProductos.UseVisualStyleBackColor = true;
             this.btnVerProductos.Click += new System.EventHandler(this.btnVerProductos_Click);
             // 
+            // btnVISTA1
+            // 
+            this.btnVISTA1.Location = new System.Drawing.Point(678, 492);
+            this.btnVISTA1.Margin = new System.Windows.Forms.Padding(2);
+            this.btnVISTA1.Name = "btnVISTA1";
+            this.btnVISTA1.Size = new System.Drawing.Size(126, 42);
+            this.btnVISTA1.TabIndex = 24;
+            this.btnVISTA1.Text = "VISTA1";
+            this.btnVISTA1.UseVisualStyleBackColor = true;
+            this.btnVISTA1.Click += new System.EventHandler(this.btnVISTA1_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1096, 649);
+            this.BackColor = System.Drawing.Color.MistyRose;
+            this.ClientSize = new System.Drawing.Size(1084, 598);
+            this.Controls.Add(this.btnVISTA1);
             this.Controls.Add(this.btnVerProductos);
             this.Controls.Add(this.btnVerMarcas);
             this.Controls.Add(this.btnAnadirProducto);
             this.Controls.Add(this.btnAnadirMarca);
-            this.Controls.Add(this.button1);
             this.Controls.Add(this.dgvTodosProductos);
             this.Controls.Add(this.gbDatosProducto);
-            this.Controls.Add(this.txtTelefono);
-            this.Controls.Add(this.btnGuardar);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "Form1";
             this.Text = "Form1";
             this.gbDatosProducto.ResumeLayout(false);
             this.gbDatosProducto.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTodosProductos)).EndInit();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -408,13 +389,10 @@
         private System.Windows.Forms.GroupBox gbDatosProducto;
         private System.Windows.Forms.Button btnModificar;
         private System.Windows.Forms.Button btnEliminar;
-        private System.Windows.Forms.Button btnGuardar;
         private System.Windows.Forms.TextBox txtNombre;
         private System.Windows.Forms.TextBox txtID;
         private System.Windows.Forms.Label lblNombre;
         private System.Windows.Forms.DataGridView dgvTodosProductos;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.TextBox txtTelefono;
         private System.Windows.Forms.TextBox txtLugar;
         private System.Windows.Forms.Label lblLugar;
         private System.Windows.Forms.TextBox txtTipo;
@@ -436,6 +414,7 @@
         private System.Windows.Forms.TextBox txtPaisFundacion;
         private System.Windows.Forms.Button btnVerMarcas;
         private System.Windows.Forms.Button btnVerProductos;
+        private System.Windows.Forms.Button btnVISTA1;
     }
 }
 

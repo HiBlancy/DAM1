@@ -17,6 +17,7 @@ namespace BBDD_Clase_9._22
         public AddMarca()
         {
             InitializeComponent();
+            //nombre de la ventana
             this.Text = "Añadir Nueva Marca";
             this.StartPosition = FormStartPosition.CenterParent;
         }
@@ -74,6 +75,7 @@ namespace BBDD_Clase_9._22
             }
         }
 
+        //insertar los datos puestos en la base de datos
         private int InsertarMarca(Productos.CConexion conexion, string nombre, string anoFundacion, string lugarFundacion)
         {
             var conn = conexion.establecerConexion();
